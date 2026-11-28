@@ -35,6 +35,44 @@ def parse(html,now):
   out.append(dict(id="gsc-"+ident,title=title,url=u,end=end.date().isoformat(),daily=a.get("data-taeglich")=="ja",source=SOURCE,review="Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"))
  print("Cards:",len(p.cards),"Accepted:",len(out))
  return list({x["id"]:x for x in out}.values())
+class AnswerPage(HTMLParser):
+ def __init__(self): super().__init__(); self.parts=[]; self.skip=0
+ def handle_starttag(self,tag,attrs):
+  if tag in ("script","style"): self.skip+=1
+  if tag in ("p","div","li","dt","dd","br","h2","h3","section"): self.parts.append("\n")
+ def handle_endtag(self,tag):
+  if tag in ("script","style"): self.skip=max(0,self.skip-1)
+  if tag in ("p","div","li","dt","dd","h2","h3","section"): self.parts.append("\n")
+ def handle_data(self,t):
+  if not self.skip: self.parts.append(t)
+def extract_answer(html):
+ p=AnswerPage(); p.feed(html)
+ lines=[" ".join(x.split()) for x in "".join(p.parts).splitlines() if x.strip()]
+ for i,line in enumerate(lines):
+  m=re.fullmatch(r"(?:richtige antwort|gewinnspiellösung|lösungswort|lösung des gewinnspiels)\s*:\s*(.{1,120})",line,re.I)
+  if m:
+   answer=m[1].strip()
+   if not re.search(r"\?|unbekannt|nicht bekannt|selbst|magazin|folgt|täglich|gesucht",answer,re.I): return answer
+ return None
+def enrich(items,robots,now):
+ import time
+ old=json.loads(Path("giveaways.json").read_text())
+ prior={x.get("id"):x for x in old.get("items",[]) if x.get("id")}
+ checked=0
+ for x in items:
+  prev=prior.get(x["id"],{})
+  if prev.get("answerChecked")==now.date().isoformat() and not x.get("daily"):
+   for k in ("answer","answerSource","answerChecked"):
+    if k in prev: x[k]=prev[k]
+   continue
+  if checked>=12 or not robots.can_fetch(AGENT,x["url"]): continue
+  try:
+   checked+=1
+   answer=extract_answer(get(x["url"]))
+   x["answerChecked"]=now.date().isoformat()
+   if answer: x.update(answer=answer,answerSource=x["url"])
+  except Exception as e: print("Answer lookup failed:",x["id"],type(e).__name__)
+  time.sleep(1)
 def get(u):
  req=urllib.request.Request(u,headers={"User-Agent":AGENT})
  with urllib.request.urlopen(req,timeout=25) as f: return f.read(4000000).decode("utf-8","replace")
@@ -43,5 +81,6 @@ if __name__=="__main__":
  if not robots.can_fetch(AGENT,SOURCE): raise RuntimeError("Source disallows crawling")
  now=datetime.datetime.now(ZoneInfo("Europe/Berlin")); items=parse(get(SOURCE),now)
  if not items: raise RuntimeError("No matching cards; keeping existing feed")
+ enrich(items,robots,now)
  path=Path("giveaways.json"); old=json.loads(path.read_text()); manual=[x for x in old["items"] if not x.get("id","").startswith("gsc-")]
  path.write_text(json.dumps({"updated":now.isoformat(),"items":manual+items},ensure_ascii=False,indent=2))
