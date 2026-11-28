@@ -78,6 +78,42 @@ def enrich(items,robots,now):
 def get(u):
  req=urllib.request.Request(u,headers={"User-Agent":AGENT})
  with urllib.request.urlopen(req,timeout=25) as f: return f.read(4000000).decode("utf-8","replace")
+class Twelve(HTMLParser):
+ def __init__(self): super().__init__(); self.parts=[]; self.link=None; self.links=[]
+ def handle_starttag(self,t,attrs):
+  a=dict(attrs)
+  if t=="a": self.link=[a.get("href",""),""]
+  if t in ("h2","h3","article","div","p","dt","dd","li"): self.parts.append("\n")
+ def handle_data(self,t):
+  self.parts.append(t)
+  if self.link is not None: self.link[1]+=t
+ def handle_endtag(self,t):
+  if t=="a" and self.link is not None:
+   self.links.append((len("".join(self.parts)),*self.link)); self.link=None
+def twelve(now):
+ base="https://www.12gewinn.de"; robots=urllib.robotparser.RobotFileParser(); robots.set_url(base+"/robots.txt"); robots.parse(get(robots.url).splitlines())
+ out={}
+ for page in ("/kostenlose-gewinnspiele","/adventskalender-gewinnspiele"):
+  source=base+page
+  if not robots.can_fetch(AGENT,source): continue
+  p=Twelve(); p.feed(get(source)); body="".join(p.parts); last=0
+  for pos,href,label in p.links:
+   u=urllib.parse.urljoin(base,href); path=urllib.parse.urlsplit(u).path
+   if not re.match(r"^/gewinnspiel/\d+",path) or urllib.parse.urlsplit(u).netloc!="www.12gewinn.de": continue
+   if not re.search(r"details|teilnahme",label,re.I): continue
+   block=body[last:pos]; last=pos
+   dates=re.findall(r"Einsendeschluss\s*(\d{2}\.\d{2}\.\d{4})",block)
+   if not dates or re.search(r"nur mit Kauf|Kaufpflicht|Social-Pflicht",block,re.I): continue
+   end=datetime.datetime.strptime(dates[-1],"%d.%m.%Y").date()
+   if end<now.date(): continue
+   lines=[" ".join(x.split()) for x in block.splitlines() if x.strip()]
+   titles=[x for x in lines if re.search(r"gewinnen|verlost|gewinnspiel|adventskalender",x,re.I) and len(x)>20 and not x.startswith(("1x","2x","3x","24x"))]
+   if not titles: continue
+   ident="12g-"+re.match(r"^/gewinnspiel/(\d+)",path)[1]
+   out[ident]=dict(id=ident,title=titles[0],url=u,end=end.isoformat(),daily=False,needsReview=True,source=source,review="Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen")
+ print("12Gewinn candidates:",len(out))
+ return list(out.values())
+
 if __name__=="__main__":
  robots=urllib.robotparser.RobotFileParser(); robots.set_url(urllib.parse.urljoin(SOURCE,"/robots.txt")); robots.parse(get(robots.url).splitlines())
  if not robots.can_fetch(AGENT,SOURCE): raise RuntimeError("Source disallows crawling")
@@ -85,4 +121,8 @@ if __name__=="__main__":
  if not items: raise RuntimeError("No matching cards; keeping existing feed")
  enrich(items,robots,now)
  path=Path("giveaways.json"); old=json.loads(path.read_text()); manual=[x for x in old["items"] if not x.get("id","").startswith("gsc-")]
+ try:
+  extra=twelve(now)
+  if extra: manual=[x for x in manual if not x.get("id","").startswith("12g-")]+extra
+ except Exception as e: print("12Gewinn source unavailable:",type(e).__name__,str(e))
  path.write_text(json.dumps({"updated":now.isoformat(),"items":manual+items},ensure_ascii=False,indent=2))
