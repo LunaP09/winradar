@@ -47,7 +47,11 @@ def parse(html,today):
 if __name__=="__main__":
  robots=urllib.robotparser.RobotFileParser(); robots.set_url(urllib.parse.urljoin(SOURCE,"/robots.txt")); robots.parse(get(robots.url).splitlines())
  if not robots.can_fetch(AGENT,SOURCE): raise RuntimeError("Source disallows crawling")
- now=datetime.datetime.now(ZoneInfo("Europe/Berlin")); items=parse(get(SOURCE),now.date())
+ now=datetime.datetime.now(ZoneInfo("Europe/Berlin")); html=get(SOURCE); items=parse(html,now.date())
+ print("Downloaded bytes:",len(html),"Matched contests:",len(items))
+ if not items:
+  Path("source-debug.html").write_text(html)
+  print("Heading count:",len(re.findall(r"<h[1-6]\\b",html,re.I)))
  if not items: raise RuntimeError("No matching cards; keeping existing feed")
  path=Path("giveaways.json"); old=json.loads(path.read_text()); manual=[x for x in old["items"] if not x.get("id","").startswith("gsc-")]
  path.write_text(json.dumps({"updated":now.isoformat(),"items":manual+items},ensure_ascii=False,indent=2))
