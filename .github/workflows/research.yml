@@ -21,3 +21,9 @@ jobs:
           git add giveaways.json
           git diff --cached --quiet || git commit -m "Refresh giveaway feed"
           git push
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: source-debug
+          path: source-debug.html
+          retention-days: 1
