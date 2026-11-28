@@ -123,10 +123,10 @@ def twelve(now):
    ident="12g-"+re.match(r"^/gewinnspiel/(\d+)",path)[1]
    out[ident]=dict(id=ident,title=headings[-1] if headings else titles[0],url=u,end=end.isoformat(),daily=False,needsReview=True,source=source,review="Wohnsitz und Teilnahmebedingungen noch prüfen")
    for label,key in (("Veranstalter","organizer"),("Hauptgewinn","prize"),("Gewinnwert","prizeValue")):
-    match=re.search(r"(?:^|\\n)\\s*"+label+r"\\s*[:]?\\s*([^\\n]+)",block,re.I)
+    match=re.search(r"(?:^|\n)\s*"+label+r"\s*[:]?\s*([^\n]+)",block,re.I)
     if match and match[1].strip(): out[ident][key]=match[1].strip()[:250]
     else:
-     m=re.search(r"(?:^|\\n)\\s*"+label+r"\\s*\\n+\\s*([^\\n]+)",block,re.I)
+     m=re.search(r"(?:^|\n)\s*"+label+r"\s*\n+\s*([^\n]+)",block,re.I)
      if m: out[ident][key]=m[1].strip()[:250]
  print("12Gewinn candidates:",len(out))
  return list(out.values())
@@ -205,6 +205,31 @@ def advent_table(now):
   out.append(dict(id=ident,title=title,url=u,end=end.isoformat(),daily=bool(re.search(r"täglich",method,re.I)),source=source,needsReview=True,review="Adventskalender-Verzeichnis: Teilnahmebedingungen und Wohnsitz beim Veranstalter prüfen"))
  print("Advent table candidates:",len(out)); return out
 
+def directory(now):
+ import hashlib
+ source="https://www.gewinnspielverzeichnis.de/aktuelle_gewinnspiele.html"
+ robots=urllib.robotparser.RobotFileParser(); robots.set_url(urllib.parse.urljoin(source,"/robots.txt")); robots.parse(get(robots.url).splitlines())
+ if not robots.can_fetch(AGENT,source): return []
+ p=Twelve(); p.feed(get(source)); body="".join(p.parts); last=0; out=[]
+ for pos,href,label in p.links:
+  if not re.search(r"zum gewinnspiel",label,re.I): continue
+  block=body[last:pos]; last=pos
+  m=re.search(r"Einsendeschluss\s*:?\s*(\d{2}\.\d{2}\.\d{4})",block)
+  prize=re.search(r"Preis:\s*([^\n]+)",block)
+  if not m or not prize: continue
+  end=datetime.datetime.strptime(m[1],"%d.%m.%Y").date()
+  if end<now.date(): continue
+  if re.search(r"Kaufpflicht|Kaufbeleg|Newsletter.*Pflicht|Freunde markieren|Story teilen|Account folgen",block,re.I): continue
+  u=urllib.parse.urljoin(source,href)
+  if urllib.parse.urlsplit(u).scheme not in ("https","http"): continue
+  title=prize[1].strip()[:250]
+  ident="gsv-"+hashlib.sha256((u+"|"+title).encode()).hexdigest()[:20]
+  x=dict(id=ident,title=title,prize=title,url=u,end=end.isoformat(),daily=False,source=source,needsReview=True,review="Teilnahmebedingungen beim Veranstalter prüfen")
+  a=re.search(r"Lösungsvorschlag:\s*([^\n]+)",block)
+  if a and not re.fullmatch(r"Eintragen|Abstimmen|Mitmachen|Teilnehmen|Kommentieren",a[1].strip(),re.I): x.update(answer=a[1].strip()[:160],answerSource=source)
+  out.append(x)
+ print("Directory candidates:",len(out)); return out
+
 if __name__=="__main__":
  robots=urllib.robotparser.RobotFileParser(); robots.set_url(urllib.parse.urljoin(SOURCE,"/robots.txt")); robots.parse(get(robots.url).splitlines())
  if not robots.can_fetch(AGENT,SOURCE): raise RuntimeError("Source disallows crawling")
@@ -226,5 +251,9 @@ if __name__=="__main__":
   advent=advent_table(now)
   if advent: manual=[x for x in manual if not x.get("id","").startswith("gad-")]+advent
  except Exception as e: print("Advent table unavailable:",type(e).__name__,str(e))
+ try:
+  directory_items=directory(now)
+  if directory_items: manual=[x for x in manual if not x.get("id","").startswith("gsv-")]+directory_items
+ except Exception as e: print("Directory unavailable:",type(e).__name__,str(e))
  manual=[x for x in manual if not x.get("excluded")]
  path.write_text(json.dumps({"updated":now.isoformat(),"items":manual+items},ensure_ascii=False,indent=2))
