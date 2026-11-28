@@ -127,8 +127,8 @@ def enrich_twelve(items,now,old):
  for x in items:
   if not x.get("id","").startswith("12g-"): continue
   prev=prior.get(x["id"],{})
-  if prev.get("detailChecked")==now.date().isoformat():
-   for k in ("detailChecked","directUrl","answer","answerSource","review","daily"):
+  if prev.get("detailChecked")==now.date().isoformat() and prev.get("detailSchema")==2:
+   for k in ("detailSchema","detailChecked","directUrl","answer","answerSource","review","daily","prize","organizer"):
     if k in prev: x[k]=prev[k]
    continue
   if checked>=20 or not robots.can_fetch(AGENT,x["url"]): continue
@@ -136,7 +136,13 @@ def enrich_twelve(items,now,old):
   try:
    html=get(x["url"]); p=AnswerPage(); p.feed(html)
    body=" ".join(" ".join(p.parts).split())
-   x["detailChecked"]=now.date().isoformat()
+   x["detailChecked"]=now.date().isoformat(); x["detailSchema"]=2
+   lines=[" ".join(v.split()) for v in "".join(p.parts).splitlines() if v.strip()]
+   for line in lines:
+    m=re.fullmatch(r"(?:Gewinn|Gewinne|Hauptgewinn|Preis|Veranstalter|Anbieter)\s*:\s*(.{3,250})",line,re.I)
+    if m:
+     key="organizer" if re.match(r"Veranstalter|Anbieter",line,re.I) else "prize"
+     x.setdefault(key,m[1])
    if "Teilnahme ohne Newsletter-Abo, Pflicht-Follow, Kauf und Anmeldung" in body: x["review"]="Quelle meldet keine Kauf-, Newsletter-, Follow- oder Anmeldepflicht; Wohnsitz noch prüfen"
    for href,label in p.links:
     if not re.search(r"jetzt kostenlos teilnehmen|direkt zum veranstalter",label,re.I): continue
