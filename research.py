@@ -137,7 +137,9 @@ def enrich_twelve(items,now,old):
  for x in items:
   if not x.get("id","").startswith("12g-"): continue
   prev=prior.get(x["id"],{})
-  if prev.get("detailChecked")==now.date().isoformat() and prev.get("detailSchema")==3:
+  for k in ("directUrl","prize","organizer","prizeValue","answer","answerSource"):
+   if prev.get(k): x.setdefault(k,prev[k])
+  if prev.get("detailChecked")==now.date().isoformat() and prev.get("detailSchema")==4:
    for k in ("detailSchema","detailChecked","directUrl","answer","answerSource","review","daily","prize","organizer","prizeValue","excluded"):
     if k in prev: x[k]=prev[k]
    continue
@@ -146,7 +148,7 @@ def enrich_twelve(items,now,old):
   try:
    html=get(x["url"]); p=AnswerPage(); p.feed(html)
    body=" ".join(" ".join(p.parts).split())
-   x["detailChecked"]=now.date().isoformat(); x["detailSchema"]=3
+   x["detailChecked"]=now.date().isoformat(); x["detailSchema"]=4
    lines=[" ".join(v.split()) for v in "".join(p.parts).splitlines() if v.strip()]
    for j,line in enumerate(lines):
     if line in ("Veranstalter","Gewinnwert","Hauptgewinn") and j+1<len(lines):
@@ -155,8 +157,6 @@ def enrich_twelve(items,now,old):
     if m:
      key="organizer" if re.match(r"Veranstalter|Anbieter",line,re.I) else "prize"
      x.setdefault(key,m[1])
-   if re.search(r"nur mit Kauf|Kauf erforderlich|Kaufbeleg (?:hochladen|einsenden)|Newsletter-Pflicht|Pflicht-Follow|Freunde markieren|Story teilen",body,re.I) and not re.search(r"Teilnahme ohne Newsletter-Abo, Pflicht-Follow, Kauf",body):
-    x["excluded"]=True
    if "Teilnahme ohne Newsletter-Abo, Pflicht-Follow, Kauf und Anmeldung" in body: x["review"]="Quelle meldet keine Kauf-, Newsletter-, Follow- oder Anmeldepflicht; Wohnsitz noch prüfen"
    for href,label in p.links:
     if not re.search(r"jetzt kostenlos teilnehmen|direkt zum veranstalter",label,re.I): continue
@@ -167,6 +167,7 @@ def enrich_twelve(items,now,old):
    if re.search(r"täglich(?:e|en)? (?:gewinnspiele|gewinnchancen|preise)|jeden tag ein türchen",x["title"],re.I): x["daily"]=True
   except Exception as e: print("12Gewinn detail:",type(e).__name__)
   time.sleep(1)
+ print("12Gewinn details checked:",checked,"direct links:",sum(bool(x.get("directUrl")) for x in items))
 
 def advent_table(now):
  import hashlib
