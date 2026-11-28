@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T19:31:25.348424+01:00",
+  "updated": "2026-11-28T19:48:32.605947+01:00",
   "items": [
     {
       "title": "Gaumenfreundin – Raclette-Paket",
@@ -17,13 +17,652 @@
       "daily": true
     },
     {
+      "id": "12g-67869",
+      "title": "Aktion Mensch: 3x einen 200-Euro-Wunschgutschein gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67869-aktion-mensch-3x-einen-200-euro-wunschgutschein-gewinnen",
+      "end": "2026-12-20",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-62840",
+      "title": "GewinnArena: 20.000 € bei Galileo gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/62840-gewinnarena-20-000-bei-galileo-gewinnen",
+      "end": "2026-12-20",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-65017",
+      "title": "ERGO Gewinnspiel 2026: 20 iPhone 18 Pro Max gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/65017-ergo-gewinnspiel-2026-20-iphone-18-pro-max-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67130",
+      "title": "Gewinnspiel · Ferrero ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/67130-ferrero-black-weeks-gewinnspiel-playstation-5-gewinnen",
+      "end": "2026-12-06",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67737",
+      "title": "Ferrero Gewinnspiel: VW T-Roc und Schokopakete gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67737-ferrero-gewinnspiel-vw-t-roc-und-schokopakete-gewinnen",
+      "end": "2026-12-27",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-65040",
+      "title": "Veranstalter mit mehreren laufenden Adventskalendern, sortiert nach Zahl der Türchen.",
+      "url": "https://www.12gewinn.de/gewinnspiel/65040-aldi-nord-adventskalender-2026-mini-cooper-gewinnen",
+      "end": "2026-12-24",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-63165",
+      "title": "Gewinnspiel · Gleam ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/63165-gleam-verlost-playstation-5-pro-mit-grand-theft-auto",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68452",
+      "title": "Gewinnspiel · POCO ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/68452-poco-gewinnspiel-komplette-traum-wohneinrichtung-im-wert-von-20-000-euro-gewinnen",
+      "end": "2026-11-28",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68598",
+      "title": "Gewinnspiel · Amazon ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/68598-amazon-black-friday-gewinnspiel-2-000-euro-gutschein-pro-gewinner",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67412",
+      "title": "Gewinnspiel · Uber Eats ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/67412-uber-eats-und-gq-playstation-5-digital-edition-gewinnen",
+      "end": "2026-12-19",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-65680",
+      "title": "Microsoft Rewards Gewinnspiel: 1 Mio. US-Dollar gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/65680-microsoft-rewards-gewinnspiel-1-mio-us-dollar-gewinnen",
+      "end": "2027-01-16",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67815",
+      "title": "MediaMarkt Black November Gewinnspiel: iPhone, PS5 und Samsung-Paket gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67815-mediamarkt-black-november-gewinnspiel-iphone-ps5-und-samsung-paket-gewinnen",
+      "end": "2026-12-07",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-66608",
+      "title": "Smilodox Gewinnspiel: Audi Q3 Neuwagen im Wert von 47.000 € gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/66608-smilodox-gewinnspiel-audi-q3-neuwagen-im-wert-von-47-000-gewinnen",
+      "end": "2026-12-16",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67616",
+      "title": "Gewinnspiel · Muc-Off ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/67616-muc-off-gewinnspiel-playstation-5-pro-und-gta-vi-gewinnen",
+      "end": "2026-11-28",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-66153",
+      "title": "Thalia Rubbellos-Gewinnspiel 2026: VW ID. Buzz gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/66153-thalia-rubbellos-gewinnspiel-2026-vw-id-buzz-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67633",
+      "title": "Gewinnspiel · AVerMedia ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/67633-avermedia-elena-gewinnspiel-ps5-slim-oder-nintendo-switch-2-gewinnen",
+      "end": "2026-12-03",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67587",
+      "title": "GMX Weihnachtsgewinnspiel: 300.000 Euro Jackpot und Technik gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67587-gmx-weihnachtsgewinnspiel-300-000-euro-jackpot-und-technik-gewinnen",
+      "end": "2026-12-13",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67257",
+      "title": "Bestware verlost XMG PRO 18 VE Gaming-Laptop im Wert über 3.000 Euro",
+      "url": "https://www.12gewinn.de/gewinnspiel/67257-bestware-verlost-xmg-pro-18-ve-gaming-laptop-im-wert-uber-3-000-euro",
+      "end": "2026-12-07",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68008",
+      "title": "mobile.de Purple Week: Hyundai Auto gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68008-mobile-de-purple-week-hyundai-auto-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68207",
+      "title": "Gewinnspiel · Samsung nur mit Anmeldung",
+      "url": "https://www.12gewinn.de/gewinnspiel/68207-samsung-smartthings-gewinnspiel-smarthome-paket-im-wert-von-uber-5-800-euro-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68279",
+      "title": "Web.de Weihnachtsgewinnspiel 2026: 300.000 € gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68279-web-de-weihnachtsgewinnspiel-2026-300-000-gewinnen",
+      "end": "2026-12-13",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68560",
+      "title": "Adventskalender · Guinness ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/68560-guinness-adventskalender-oled-fernseher-und-guinness-fanartikel-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68589",
+      "title": "Adventskalender · Computer Bild ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/68589-computer-bild-adventskalender-2026-smarte-technikpreise-gewinnen",
+      "end": "2027-01-01",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-65371",
+      "title": "Gewinnspiel · Club386 ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/65371-club386-gewinnspiel-sapphire-gaming-bundle-mit-grafikkarte-cpu-und-mainboard",
+      "end": "2026-12-01",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-59847",
+      "title": "E.ON Kombigewinnspiel: iPhone, iPad und MacBook gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/59847-e-on-kombigewinnspiel-iphone-ipad-und-macbook-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-65426",
+      "title": "Meine VRM Vorweihnachts-Gewinnspiel: Apple iPhone Duo und Bargeld gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/65426-meine-vrm-vorweihnachts-gewinnspiel-apple-iphone-duo-und-bargeld-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68486",
+      "title": "Adventskalender · Bauzentrum Kömpf Newsletter-Pflicht",
+      "url": "https://www.12gewinn.de/gewinnspiel/68486-adventskalender-2026-von-bauzentrum-kompf-24-gewinne-uber-27-000-euro",
+      "end": "2026-12-24",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-66658",
+      "title": "Samsung Gaming Challenge: Galaxy S26 Ultra und Galaxy Buds gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/66658-samsung-gaming-challenge-galaxy-s26-ultra-und-galaxy-buds-gewinnen",
+      "end": "2026-11-29",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68655",
+      "title": "Adventskalender · fliegermagazin ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/68655-fliegermagazin-adventskalender-2026-flugbuch-abos-und-museums-tickets-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68801",
+      "title": "Reise · Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/68801-b-z-adventskalender-familienurlaub-im-ahorn-hotel-gewinnen",
+      "end": "2026-11-28",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68808",
+      "title": "Gewinnspiel · Institut AllergoSan ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/68808-institut-allergosan-adventskalender-gewinnspiel-wohlfuhl-pakete-mit-probiotika-gewinnen",
+      "end": "2026-12-27",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68760",
+      "title": "BÜHNE Magazin verlost Konzertkarten für Brittens War Requiem in Wien",
+      "url": "https://www.12gewinn.de/gewinnspiel/68760-buhne-magazin-verlost-konzertkarten-fur-brittens-war-requiem-in-wien",
+      "end": "2026-12-05",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68637",
+      "title": "Adventskalender · Tiroler Tageszeitung",
+      "url": "https://www.12gewinn.de/gewinnspiel/68637-tiroler-tageszeitung-adventskalender-tagliche-gewinnchancen-im-wert-von-18-000-euro",
+      "end": "2026-12-24",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68757",
+      "title": "Reise · Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/68757-adventskalender-gewinnspiel-bei-reisen-exclusiv-zwei-nachte-im-hotel-jungbrunn-gewinnen",
+      "end": "2026-12-05",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67769",
+      "title": "Reise · Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/67769-suddeutsche-zeitung-adventskalender-2026-e-bike-reisen-und-technik-gewinnen",
+      "end": "2026-12-27",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-65814",
+      "title": "Adventskalender · Zelda/Zita Newsletter-Pflicht",
+      "url": "https://www.12gewinn.de/gewinnspiel/65814-zelda-zita-verlost-zwei-adventskalender-2026",
+      "end": "2026-11-28",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68488",
+      "title": "Adventskalender · Carlisle ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/68488-carlisle-adventskalender-2026-espressomaschine-und-weitere-preise-gewinnen",
+      "end": "2026-12-24",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68587",
+      "title": "Reise · Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/68587-adventskalender-gewinnspiel-winterwochenende-im-vitznauerhof-bei-reisen-exclusiv-gewinnen",
+      "end": "2026-12-05",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67864",
+      "title": "Reise · Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/67864-tv-spielfilm-adventskalender-kreuzfahrt-fur-zwei-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68014",
+      "title": "Gewinnspiel · Gaumenfreundin ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/68014-gaumenfreundin-adventsgewinnspiel-airfryer-raclette-grill-und-kuchensets-gewinnen",
+      "end": "2026-12-20",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68703",
+      "title": "Adventskalender · SPORT 2000 rent Newsletter-Pflicht",
+      "url": "https://www.12gewinn.de/gewinnspiel/68703-sport-2000-rent-adventskalender-ruckenprotektor-gewinnen",
+      "end": "2026-12-18",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68020",
+      "title": "Adventskalender · Funke ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/68020-funke-adventskalender-gewinnspiel-nikon-kamera-gewinnen",
+      "end": "2026-12-24",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67137",
+      "title": "Zaphira Games Adventskalender 2026 – 5.000 € Bargeld gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67137-zaphira-games-adventskalender-2026-5-000-bargeld-gewinnen",
+      "end": "2026-12-26",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68693",
+      "title": "Reise · Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/68693-hafnertec-adventskalender-2026-thermomix-tm7-gewinnen",
+      "end": "2026-12-24",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68302",
+      "title": "Adventskalender · Reisen Exclusiv ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/68302-reisen-exclusiv-verlost-drei-yves-rocher-premium-adventskalender",
+      "end": "2026-12-05",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68748",
+      "title": "Adventskalender · Gamers.plus",
+      "url": "https://www.12gewinn.de/gewinnspiel/68748-gamers-plus-xmas-adventskalender-zuru-spielwarenpaket-gewinnen",
+      "end": "2026-12-24",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68221",
+      "title": "Adventskalender · TV Digital Newsletter-Pflicht",
+      "url": "https://www.12gewinn.de/gewinnspiel/68221-tv-digital-verlost-marvel-pocket-pop-adventskalender-von-funko",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68015",
+      "title": "Reise · Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/68015-meteonews-adventskalender-gewinnspiel-reisegutschein-gewinnen",
+      "end": "2026-12-28",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68828",
+      "title": "Adventskalender · handball.net",
+      "url": "https://www.12gewinn.de/gewinnspiel/68828-handball-net-adventskalender-adventskranz-2026-tickets-und-fanartikel-gewinnen",
+      "end": "2026-12-24",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68682",
+      "title": "Sweet Family Gewinnspiel: Goldener Löffel im Wert von 1.000 Euro",
+      "url": "https://www.12gewinn.de/gewinnspiel/68682-sweet-family-gewinnspiel-goldener-loffel-im-wert-von-1-000-euro",
+      "end": "2026-12-20",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68742",
+      "title": "Adventskalender · Krone",
+      "url": "https://www.12gewinn.de/gewinnspiel/68742-krone-adventkalender-gewinnspiel-2026-taglich-preise-gewinnen",
+      "end": "2026-12-24",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67620",
+      "title": "Halti Gewinnspiel: Winterreise nach Levi in Lappland gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67620-halti-gewinnspiel-winterreise-nach-levi-in-lappland-gewinnen",
+      "end": "2026-12-16",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68519",
+      "title": "Adventskalender · HUOBER BREZEL Newsletter-Pflicht",
+      "url": "https://www.12gewinn.de/gewinnspiel/68519-huober-brezel-gewinnspiel-degusta-adventskalender-xxl-gewinnen",
+      "end": "2026-11-29",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-66203",
+      "title": "Gewinnspiel · Lecker ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/66203-lecker-gewinnspiel-zwei-prickelnde-genusspakete-mit-freixenet-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68583",
+      "title": "Adventskalender · Reisen Exclusiv ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/68583-reisen-exclusiv-adventskalender-dubarry-edenmore-set-gewinnen",
+      "end": "2026-12-05",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-66612",
+      "title": "touriDat Adventskalender 2026: Luxusreisen und Reisegutscheine gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/66612-touridat-adventskalender-2026-luxusreisen-und-reisegutscheine-gewinnen",
+      "end": "2026-12-24",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
       "id": "gsc-3662",
       "title": "3 CDs „Sherlock Holmes Folge 74 – Botschaft aus dem Jenseits“",
       "url": "https://gewinnspielchecker.de/gewinnspiel/3-cds-sherlock-holmes-folge-74-botschaft-aus-de-3662/",
       "end": "2026-11-28",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
+    },
+    {
+      "id": "gsc-686",
+      "title": "Food Pairing: Südtiroler-Apfel-Pakete",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/suedtiroler-apfel-pakete-686/",
+      "end": "2026-11-29",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
+    },
+    {
+      "id": "gsc-831",
+      "title": "DVD-Box Tatort: Team Ludwigshafen – Staffel 1",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/1x-dvd-box-tatort-team-ludwigshafen-staffel-1-831/",
+      "end": "2026-11-29",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
+    },
+    {
+      "id": "gsc-1180",
+      "title": "1x „Wilsberg“-DVD (Mogelpackung / Todsicherer Tipp)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/1x-wilsberg-dvd-2-filme-1180/",
+      "end": "2026-11-29",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
+    },
+    {
+      "id": "gsc-2710",
+      "title": "Gewinnen Sie ein Klimagerät von REMKO",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/klimageraet-von-remko-2710/",
+      "end": "2026-11-29",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
+    },
+    {
+      "id": "gsc-2711",
+      "title": "Gewinnen Sie eine Lampe von Zweibrüder",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/lampe-von-zweibrueder-2711/",
+      "end": "2026-11-29",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
+    },
+    {
+      "id": "gsc-3084",
+      "title": "10× EDEKA-Einkaufsgutschein 50 € (Sweet Sensation)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/10-50-gutschein-sweet-sensation-3084/",
+      "end": "2026-11-29",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
+    },
+    {
+      "id": "gsc-3323",
+      "title": "Hotelübernachtung und Theater (Wochenspiegel Weihnachten)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/wochenspiegel-weihnachten-hotel-3323/",
+      "end": "2026-11-29",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-3668",
@@ -32,7 +671,20 @@
       "end": "2026-11-29",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
+    },
+    {
+      "id": "gsc-3738",
+      "title": "3x2 Tickets Pferdeshow „Cavalluna – Die Farben des Lebens“ (Olympiahalle München, 20.02.2027)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3x2-tickets-cavalluna-olympiahalle-muenchen-3738/",
+      "end": "2026-11-29",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-4030",
@@ -41,6 +693,29 @@
       "end": "2026-11-29",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
+    },
+    {
+      "id": "gsc-3733",
+      "title": "7x2 Tickets RB Leipzig – Mainz 05 (Bundesliga, 12. Spieltag)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/7x2-tickets-rb-leipzig-mainz-05-3733/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
+    },
+    {
+      "id": "gsc-3736",
+      "title": "10x2 Tickets Leipziger Weihnachtssingen (Red Bull Arena, 13.12.2026)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/10x2-tickets-leipziger-weihnachtssingen-3736/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -50,6 +725,27 @@
       "end": "2026-11-30",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-5",
+      "title": "2 Nächte inkl. Halbpension im Biohotel Grafenast (Pill/Schwaz) für 2 Personen",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/avida-biohotel-grafenast-5/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-776",
+      "title": "Reisegutschein TIME OUT Tours Motorradtour 2027",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/1-reisegutschein-fuer-eine-time-out-motorradtour-776/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -59,6 +755,27 @@
       "end": "2026-11-30",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1005",
+      "title": "Kaufland Adventskalender-Erinnerungsservice: 3 Reisen zu den Polarlichtern (je 10.000 €) + 333 nutella-Sets",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3-reisen-zu-den-polarlichtern-333-nutella-sets-1005/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1257",
+      "title": "3x Jim-Beam-RTD-Probierpaket (Suntory) – Leserumfrage",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3x-jim-beam-rtd-probierpaket-suntory-1257/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -68,6 +785,27 @@
       "end": "2026-11-30",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1404",
+      "title": "1 Woche Familienurlaub Ruka-Kuusamo (Flug ab Berlin)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/1-woche-familienurlaub-ruka-kuusamo-1404/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1631",
+      "title": "1x Magic Majestic Windeleimer + 1 Packung Magic Windelbeutel",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/magic-majestic-windeleimer-1631/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -77,6 +815,7 @@
       "end": "2026-11-30",
       "daily": true,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -86,6 +825,17 @@
       "end": "2026-11-30",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1720",
+      "title": "CONNETIX Magnetbausteine Pastell-Set 120 Teile",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/connetix-magnetbausteine-120-teile-1720/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -95,6 +845,7 @@
       "end": "2026-11-30",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -104,6 +855,7 @@
       "end": "2026-11-30",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -113,6 +865,7 @@
       "end": "2026-11-30",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -122,6 +875,7 @@
       "end": "2026-11-30",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -131,6 +885,17 @@
       "end": "2026-11-30",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1929",
+      "title": "10 PAW-Patrol-Dino-Fanpakete",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/10-paw-patrol-fanpakete-bei-toggo-1929/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -140,6 +905,7 @@
       "end": "2026-11-30",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -149,6 +915,37 @@
       "end": "2026-11-30",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-2051",
+      "title": "IN München verlost VIP-Tickets Futsal Deutschland gegen Brasilien",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/vip-tickets-futsal-deutschland-gegen-2051/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-2053",
+      "title": "planet radio Insider: 100 Euro Bargeld im November",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/100-euro-bargeld-im-november-2053/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-2101",
+      "title": "Rila Ramen Gewinnspiel",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/moritz-moritz-ramen-schalen-set-50x-2101/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -158,6 +955,17 @@
       "end": "2026-11-30",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-2774",
+      "title": "ECE Center-Newsletter: 1.000 Euro Shopping-Budget",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/1-000-euro-shopping-budget-2774/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -167,6 +975,27 @@
       "end": "2026-11-30",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-2807",
+      "title": "sonoro Newsletter-Gewinnspiel (monatlich)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/sonoro-newsletter-gewinnspiel-monatlich-2807/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3153",
+      "title": "3 ACOTAR Funko-POP!-Figuren-Sets (je 82 €)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/astrowoche-acotar-funko-sets-3153/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -176,6 +1005,47 @@
       "end": "2026-11-30",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3395",
+      "title": "ALDI Vorfreude (ALDI Nord × Ferrero): tägliches Rubbellos, über 10.000 Sofortgewinne",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/aldi-vorfreude-rubbellos-3395/",
+      "end": "2026-11-30",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3396",
+      "title": "3 Longhetti-Snackpakete (Aoste Newsletter-Gewinnspiel)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/longhetti-snackpakete-aoste-3396/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3600",
+      "title": "Kollagen-Set Sunday Natural (Shaker, SunGlow Luxe Plus, Sachets)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/kollagen-set-sunday-natural-3600/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3713",
+      "title": "Landhaus „Zu den Rothen Forellen“ (Harz) – Wintermärchen",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/landhaus-zu-den-rothen-forellen-harz-winterm-3713/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -185,6 +1055,97 @@
       "end": "2026-11-30",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3873",
+      "title": "Valensina Gewinnspiel zum 60. Geburtstag: 6 von Joshua Kimmich handsignierte Trikots oder 60 Fußbälle, jeweils mit Spor+ Probierpaket",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/66-kimmich-trikots-und-fussbaelle-bei-valensina-3873/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3942",
+      "title": "3x professionelle Mundhygiene inkl. Beratung (H4O, 1210 Wien)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3x-professionelle-mundhygiene-bei-h4o-in-wien-3942/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-4031",
+      "title": "4x KLIPP Geschenkkarte à 50 €",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/4x-klipp-frisoer-geschenkkarte-50-4031/",
+      "end": "2026-11-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-796",
+      "title": "42 Kalender 2027 (Kalender-Verlosung, je Kalender eigene Verlosung)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/42-kalender-fuer-2027-bei-der-kalender-verlosung-796/",
+      "end": "2026-12-01",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1281",
+      "title": "Tickets Best of Black Gospel Taufkirchen (11.12.)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/tickets-best-of-black-gospel-taufkirchen-1281/",
+      "end": "2026-12-01",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3295",
+      "title": "3× 25-Euro-Kaufland-Gutscheine (Scharnberg.de)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/scharnberg-kaufland-gutschein-3295/",
+      "end": "2026-12-01",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3586",
+      "title": "2x2 Freikarten „Unholy Night“ (Kinostart 03.12.2026)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2x2-freikarten-unholy-night-3586/",
+      "end": "2026-12-02",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-562",
+      "title": "Mittelmeer-Kreuzfahrt Celebrity Xcel (Balkonkabine, Flug)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/mittelmeer-kreuzfahrt-celebrity-xcel-562/",
+      "end": "2026-12-03",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-832",
+      "title": "Buch „Verbrechen von nebenan“ (Philipp Fleiter)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/1x-buch-verbrechen-von-nebenan-832/",
+      "end": "2026-12-03",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -194,6 +1155,17 @@
       "end": "2026-12-03",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3890",
+      "title": "2 x 2 Tickets für Oehl am 10.12.26 im Silbersaal des Deutschen Theaters",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-fuer-oehl-im-deutschen-theater-3890/",
+      "end": "2026-12-03",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -203,6 +1175,87 @@
       "end": "2026-12-04",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3883",
+      "title": "China Lights im Kölner Zoo: 10x4 Eintrittskarten mit freier Tageswahl",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/10x4-tickets-fuer-china-lights-im-koelner-zoo-3883/",
+      "end": "2026-12-04",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3885",
+      "title": "1x2 Tickets für 1. FC Köln gegen RB Leipzig am 12.12.2026 im RheinEnergieSTADION (zur Verfügung gestellt von der Telekom)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-fuer-1-fc-koeln-gegen-rb-leipzig-3885/",
+      "end": "2026-12-04",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3255",
+      "title": "Familotel-Reisegutschein zum Film „Das Geheimnis der gestohlenen Maske“",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/farbfilm-familotel-gutschein-3255/",
+      "end": "2026-12-04",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3888",
+      "title": "3×1 1000things Kulinarikbuch 2027 (Stadt nach Wahl) – Newsletter-Gewinnspiel",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3-kulinarikbuecher-2027-bei-1000things-3888/",
+      "end": "2026-12-04",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-2067",
+      "title": "reisen EXCLUSIV Adventskalender Türchen 1: Karthäuserhof Brut",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/karthaeuserhof-brut-2067/",
+      "end": "2026-12-05",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-2068",
+      "title": "reisen EXCLUSIV Adventskalender Türchen 7: Die Schöne und das Biest Berlin",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/musical-tickets-die-schoene-und-das-biest-berlin-2068/",
+      "end": "2026-12-05",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-2069",
+      "title": "reisen EXCLUSIV Adventskalender Türchen 8: LA MAISON hotel Saarlouis",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/la-maison-hotel-saarlouis-2069/",
+      "end": "2026-12-05",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3686",
+      "title": "Adventskalender Türchen 19: 3 Premium-Adventskalender Yves Rocher (je 99 €)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/adventskalender-tuerchen-19-3-premium-adventskalen-3686/",
+      "end": "2026-12-05",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -212,6 +1265,177 @@
       "end": "2026-12-05",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3898",
+      "title": "Adventskalender Türchen 26: 3 Tischfeuer SPIN air 900 von höfats (je 139,95 €) inkl. Bioethanol",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3-hoefats-tischfeuer-spin-air-bei-reisen-exclusiv-3898/",
+      "end": "2026-12-05",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3899",
+      "title": "Adventskalender Türchen 18: Winterwochenende im Vitznauerhof (2 Nächte für 2 Personen mit Halbpension)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2-naechte-fuer-2-im-vitznauerhof-vierwaldstaettersee-3899/",
+      "end": "2026-12-05",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3900",
+      "title": "Adventskalender Türchen 23: Kabinenkoffer Core Carry-on X von Carl Friedrik x Hackett London (475 €)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/carl-friedrik-x-hackett-kabinenkoffer-3900/",
+      "end": "2026-12-05",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3901",
+      "title": "Adventskalender Türchen 24: Auszeit im Matill in Latsch (2 Nächte für 2 Personen mit Halbpension)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2-naechte-fuer-2-im-matill-in-latsch-vinschgau-3901/",
+      "end": "2026-12-05",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3902",
+      "title": "Adventskalender Türchen 25: 3 Edenmore Geschenksets (Schal und Mütze) von Dubarry of Ireland",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3-dubarry-edenmore-sets-aus-schal-und-muetze-3902/",
+      "end": "2026-12-05",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3903",
+      "title": "Adventskalender Türchen 22: 2 Sets aus Cabin Trolley und Beauty Case von Mandarina Duck (je 275 €)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2-mandarina-duck-trolley-sets-logo-duck-3903/",
+      "end": "2026-12-05",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3904",
+      "title": "Adventskalender Türchen 21: Auszeit im Parkhotel Oberstaufen (2 Nächte mit Frühstück, 30 € Verzehrguthaben p. P./Tag, 3 Std. Private Spa)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2-naechte-im-parkhotel-oberstaufen-mit-private-spa-3904/",
+      "end": "2026-12-05",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-2712",
+      "title": "Gewinnen Sie einen Reifensatz von NEXEN TIRE",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/reifensatz-von-nexen-tire-2712/",
+      "end": "2026-12-06",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3072",
+      "title": "PAIDI-Bodenbett und 30 Bioblo-Sets (glückskind „Schönster Engel“)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/paidi-bodenbett-30-bioblo-sets-3072/",
+      "end": "2026-12-06",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3895",
+      "title": "3 x 2 Tickets für Das wird schon Zukunft am 11.12.26 im TamS Theater",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3x2-tickets-fuer-das-wird-schon-zukunft-im-tams-3895/",
+      "end": "2026-12-06",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3884",
+      "title": "2 Tickets für PUR am 13.12.2026 in der Kölner LANXESS arena",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-fuer-pur-in-der-lanxess-arena-3884/",
+      "end": "2026-12-07",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3595",
+      "title": "8 Büchersets MERRY MURDLE & MURDLE MYSTERY (Gesamtwert 224 €)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/8-buechersets-merry-murdle-murdle-mystery-3595/",
+      "end": "2026-12-07",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-689",
+      "title": "Geliebte Katze: Kreuzworträtsel",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/10-happy-cat-pakete-inkl-kuscheldecke-689/",
+      "end": "2026-12-08",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-4028",
+      "title": "1x Gewinnpaket: Perwoll Renew 7 + mydays-Gutschein 300 €",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/perwoll-renew-7-mydays-gutschein-300-4028/",
+      "end": "2026-12-08",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3589",
+      "title": "3x Paket Berchtesgadener Land (Brotzeitbox, SIGG-Flasche, Maloja-Stirnband, Socken, Protein-Milch)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3x-paket-berchtesgadener-land-3589/",
+      "end": "2026-12-09",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3591",
+      "title": "Interliving Nackenstützkissen (UVP 109 €) + Einkaufsgutschein 150 €",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/interliving-nackenstuetzkissen-uvp-109-3591/",
+      "end": "2026-12-09",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3870",
+      "title": "2 Karten für TVB Stuttgart gegen HC Erlangen am 20.12.2026 (Porsche Arena)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-fuer-tvb-stuttgart-gegen-hc-erlangen-3870/",
+      "end": "2026-12-10",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -221,6 +1445,107 @@
       "end": "2026-12-10",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3889",
+      "title": "5 x 2 Tickets für Kat Frankie „Bodies“ am 14.2.27 in der Isarphilharmonie",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/5x2-tickets-fuer-kat-frankie-isarphilharmonie-3889/",
+      "end": "2026-12-10",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3891",
+      "title": "10 x 2 Tickets für Meisterkonzert: Bachs Brandenburgische Konzerte am 22.12.26 im Herkulessaal",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/10x2-tickets-fuer-bach-im-herkulessaal-3891/",
+      "end": "2026-12-10",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3892",
+      "title": "3 x 2 Tickets für Der Nussknacker am 26.12.26 im Prinzregententheater",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3x2-tickets-fuer-nussknacker-prinzregententheater-3892/",
+      "end": "2026-12-10",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3893",
+      "title": "5 x 2 Tickets für Philipp Poisel am 10.5.27 im Circus Krone",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/5x2-tickets-fuer-philipp-poisel-im-circus-krone-3893/",
+      "end": "2026-12-10",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3894",
+      "title": "3 x 2 Tickets für Breakin’ Circus im Prinzregententheater",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3x2-tickets-fuer-breakin-circus-in-muenchen-3894/",
+      "end": "2026-12-10",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3896",
+      "title": "3 x 2 Tickets für Accept am 20.12.26 im Zenith",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3x2-tickets-fuer-accept-im-zenith-3896/",
+      "end": "2026-12-10",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3897",
+      "title": "2 x 1 Premium Geschenk Set „Prosecco“ für den Mathäser Filmpalast",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2-premium-geschenksets-prosecco-fuer-mathaeser-kino-3897/",
+      "end": "2026-12-10",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1938",
+      "title": "3 Fan-Pakete Folge 241",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3-fan-pakete-die-drei-folge-241-1938/",
+      "end": "2026-12-11",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3587",
+      "title": "3x Eberhofer-Package „Fleischpflanzerlmisere“ (signiertes Buch, Hörbuch, Trachten-Gutschein 100 €)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3x-eberhofer-package-fleischpflanzerlmisere-3587/",
+      "end": "2026-12-11",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-383",
+      "title": "Apple iPhone 18 Pro (Quiz)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/apple-iphone-18-pro-383/",
+      "end": "2026-12-13",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -230,6 +1555,127 @@
       "end": "2026-12-13",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-2076",
+      "title": "Duden-SZ-Gewinnspiel: Duden Premium Plus und SZ Plus Jahres-Abo",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/premium-plus-und-sz-plus-jahres-abo-2076/",
+      "end": "2026-12-13",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-2706",
+      "title": "Gewinnen Sie ein BOXIO Bundle",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/boxio-bundle-2706/",
+      "end": "2026-12-13",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3371",
+      "title": "WEB.DE/GMX Gewinnspiel (Jackpot 300.000 €, MacBook Air, LG OLED, Nintendo Switch 2 u. a.)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/web-de-gmx-gewinnspiel-3371/",
+      "end": "2026-12-13",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3906",
+      "title": "Gorenje Markenumfrage: 1 Gorenje Heißluftfritteuse AF1350DWB",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/gorenje-heissluftfritteuse-bei-gorenje-umfrage-3906/",
+      "end": "2026-12-13",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-721",
+      "title": "2 Blu-rays „Speed Demon“",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2-blu-rays-speed-demon-fuers-heimkino-721/",
+      "end": "2026-12-15",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-791",
+      "title": "1x DVD + 1x Blu-ray „The Florist – Sein letzter Auftrag“",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/1x-dvd-1x-blu-ray-the-florist-791/",
+      "end": "2026-12-15",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-894",
+      "title": "DVD/Blu-ray „The Invite“",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2-blu-rays-2-dvds-the-invite-894/",
+      "end": "2026-12-15",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-2161",
+      "title": "RELAX Guide Wellness-Gewinnspiel: Gmachl Genussdorf",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/gmachl-genussdorf-2161/",
+      "end": "2026-12-15",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3907",
+      "title": "3 x 1 Gutscheinbuch.de Schlemmerblock 2026/2027",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3-schlemmerbloecke-2026-2027-bei-myheimat-3907/",
+      "end": "2026-12-16",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3869",
+      "title": "5 x 2 Karten für MHP RIESEN Ludwigsburg gegen Frankfurt Skyliners am 26.12.2026",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/5x2-tickets-fuer-mhp-riesen-gegen-skyliners-3869/",
+      "end": "2026-12-17",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1318",
+      "title": "Takko-Shopping-Gutschein 250 € (zweite Verlosung)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/takko-shopping-gutschein-250-1318/",
+      "end": "2026-12-17",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1939",
+      "title": "Weber-Grill („Merry Grillmas“)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/weber-grill-im-auto-bild-club-1939/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -239,6 +1685,27 @@
       "end": "2026-12-20",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3687",
+      "title": "Champagner-Abo (ein Halbjahr, Wert 285 €) von „einfach geniessen“",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/champagner-abo-ein-halbjahr-wert-285-von-ein-3687/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3859",
+      "title": "VEGAN.AT-Wintergewinnspiel: 1 Übernachtung für 2 inkl. veganer Halbpension im Naturidyll Hotel Steinschalerhof, veganes 3-Gänge-Menü im Haus26, Monatskarten Wien Taekwondo Centre, Vegan-Ball-Karten, Produktpakete (unverschwendet, Recheis, Sonnentor, Lorenz)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/hotelnacht-fuer-2-im-steinschalerhof-u-a-3859/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -248,6 +1715,7 @@
       "end": "2026-12-22",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -257,6 +1725,7 @@
       "end": "2026-12-22",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -266,6 +1735,7 @@
       "end": "2026-12-22",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -275,6 +1745,7 @@
       "end": "2026-12-22",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -284,6 +1755,47 @@
       "end": "2026-12-24",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-844",
+      "title": "FIT SEVEN ELEVEN Adventskalender 2026 (Instagram)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/tagespreise-im-instagram-adventskalender-844/",
+      "end": "2026-12-24",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3331",
+      "title": "Adventskalender 2026 (Holiday Extras, u. a. Apple AirPods Max und Gutscheine)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/holiday-extras-adventskalender-2026-3331/",
+      "end": "2026-12-24",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1895",
+      "title": "Weihnachtsgewinnspiel: BMW X3 20 xDrive",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/bmw-x3-lidl-weihnachtsgewinnspiel-1895/",
+      "end": "2026-12-26",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3250",
+      "title": "BMW X3 (Lidl Weihnachtsgewinnspiel 2026)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/lidl-bmw-x3-weihnachten-3250/",
+      "end": "2026-12-26",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -293,6 +1805,27 @@
       "end": "2026-12-27",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-2705",
+      "title": "Gewinnen Sie DxO Lizenzen",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/sie-dxo-lizenzen-2705/",
+      "end": "2026-12-27",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-2708",
+      "title": "Gewinnen Sie einen Europa-Park Gutschein",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/europa-park-gutschein-2708/",
+      "end": "2026-12-27",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -302,6 +1835,7 @@
       "end": "2026-12-31",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -311,6 +1845,57 @@
       "end": "2026-12-31",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-771",
+      "title": "1 Flasche Aberfeldy 21 Jahre Malbec (ca. 200 €)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/1-flasche-aberfeldy-21-jahre-malbec-771/",
+      "end": "2026-12-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1154",
+      "title": "Lechuza „Wintermomente“",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/lechuza-preis-bei-zuhausewohnen-de-1154/",
+      "end": "2026-12-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1170",
+      "title": "Übernachtung für 2 in Locarno inkl. SPA (Bucket List)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/uebernachtung-fuer-2-in-locarno-inkl-spa-1170/",
+      "end": "2026-12-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1203",
+      "title": "2 Bücher aus dem aktuellen Programm (quartalsweise)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2-buecher-aus-dem-aktuellen-programm-1203/",
+      "end": "2026-12-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1292",
+      "title": "3x SONAX WinterSet (8-teilig, je ca. 115 €)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3x-sonax-winterset-1292/",
+      "end": "2026-12-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -320,6 +1905,7 @@
       "end": "2026-12-31",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -329,6 +1915,7 @@
       "end": "2026-12-31",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -338,6 +1925,37 @@
       "end": "2026-12-31",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1822",
+      "title": "Familienurlaub 5 Nächte in einem Familotel nach Wahl",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/familienurlaub-5-naechte-familotel-1822/",
+      "end": "2026-12-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1888",
+      "title": "Mit 2care4 gewinnen",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2care4-gewinnspiel-apotheke-com-1888/",
+      "end": "2026-12-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1889",
+      "title": "Mit Abacus Medicine gewinnen",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/abacus-gewinnspiel-apotheke-com-1889/",
+      "end": "2026-12-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -347,6 +1965,7 @@
       "end": "2026-12-31",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -356,6 +1975,17 @@
       "end": "2026-12-31",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-2211",
+      "title": "Gästebefragung Bad Bevensen mit Verlosung",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/uebernachtung-therme-kurhaus-gutschein-2211/",
+      "end": "2026-12-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -365,6 +1995,17 @@
       "end": "2026-12-31",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-2540",
+      "title": "Elements of Perfection Gewinnspiel",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/1-von-10-design-paketen-im-wert-von-bis-zu-750-2540/",
+      "end": "2026-12-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -374,6 +2015,27 @@
       "end": "2026-12-31",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3060",
+      "title": "200× ALDI-Nord-Einkaufsgutschein 5 € (wöchentlich in der App)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/200-5-gutschein-in-der-aldi-nord-app-3060/",
+      "end": "2026-12-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3182",
+      "title": "250-Euro-Gutschein für SAAL-Fotoprodukte",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/braut-de-saal-gutschein-250-3182/",
+      "end": "2026-12-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -383,6 +2045,7 @@
       "end": "2026-12-31",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -392,6 +2055,17 @@
       "end": "2026-12-31",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3450",
+      "title": "Disneyland Paris: 1 von 3 Aufenthalten (4 Pers., 2 Nächte Newport Bay Club, 3-Tage-Tickets)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/mueller-at-disneyland-paris-3450/",
+      "end": "2026-12-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -401,6 +2075,27 @@
       "end": "2026-12-31",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3867",
+      "title": "6-tägige Flusskreuzfahrt „Frühling in Holland 2027“ für 2 Personen ab/bis Düsseldorf (März 2027), ca. 1.800–2.000 €",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/1-flussreise-fuer-2-durch-holland-3867/",
+      "end": "2026-12-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3874",
+      "title": "Genussreise in die Pfalz für 2: 2 Übernachtungen im Gästehaus des Schockelgaul in Forst inkl. Frühstück, 2 Abendessen, Weinprobe (ca. 2.000 €)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/genussreise-fuer-2-in-die-pfalz-3874/",
+      "end": "2026-12-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -410,6 +2105,7 @@
       "end": "2026-12-31",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -419,6 +2115,17 @@
       "end": "2026-12-31",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3911",
+      "title": "Wertgutschein über 5.000 € für eine Reise mit Hapag-Lloyd Cruises",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/5-000-reisegutschein-von-hapag-lloyd-cruises-3911/",
+      "end": "2026-12-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -428,6 +2135,47 @@
       "end": "2027-01-04",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3879",
+      "title": "ELTERN Weihnachtsgewinnspiel: Play-Doh Brutzelspaß-Küche von Hasbro",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/play-doh-brutzelspass-kueche-fuer-weihnachten-3879/",
+      "end": "2027-01-06",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3880",
+      "title": "ELTERN Weihnachtsgewinnspiel: Aldiana Merchandise-Paket",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/aldiana-merchandise-paket-fuer-familien-3880/",
+      "end": "2027-01-06",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3881",
+      "title": "ELTERN Weihnachtsgewinnspiel: Großes Landwirtschaft-Set von BRUDER (DEUTZ-FAHR Traktor mit Frontlader, Horsch Sämaschine, Schäffer Hoflader, bworld Landwirt)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/bruder-landwirtschaft-set-fuer-weihnachten-3881/",
+      "end": "2027-01-06",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3882",
+      "title": "ELTERN Weihnachtsgewinnspiel: Gutschein für 2 Nächte (Nebensaison) für 2 Erwachsene und eigene Kinder im Oberjoch – Familux Resort, Wert 1.300 €",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2-naechte-familienurlaub-im-oberjoch-allgaeu-3882/",
+      "end": "2027-01-06",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -437,6 +2185,27 @@
       "end": "2027-01-07",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-622",
+      "title": "Treuepromo Spiegelau: Wellnesswochenende Scheiblhofer THE RESORT / Weinpakete",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/wellnesswochenende-scheiblhofer-the-resort-622/",
+      "end": "2027-01-09",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1695",
+      "title": "Weihnachtsverlosung 2026/27 (Uhren-Preise)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/weihnachtsverlosung-watchguide-net-1695/",
+      "end": "2027-01-11",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -446,6 +2215,7 @@
       "end": "2027-01-13",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -455,6 +2225,87 @@
       "end": "2027-01-15",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3916",
+      "title": "Auszeit in Jordan's Untermühle: 2 Nächte für 2 Personen mit Dreiviertelpension und Aroma-Anwendung",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2-naechte-fuer-2-in-jordan-s-untermuehle-bei-dtv-3916/",
+      "end": "2027-01-15",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1224",
+      "title": "15-tägige Hurtigruten-Seereise für 2 ab Hamburg + 5 Räucherlachs-Pakete",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/15-taegige-hurtigruten-seereise-fuer-2-ab-hamburg-1224/",
+      "end": "2027-01-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1880",
+      "title": "Gewinnspiel Robby Bubble (für Kinder)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/robby-bubble-gewinnspiel-1880/",
+      "end": "2027-01-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1878",
+      "title": "2x Jahresvorrat „Die gute Schokolade“ (je 56 Tafeln)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/jahresvorrat-die-gute-schokolade-1878/",
+      "end": "2027-02-15",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1879",
+      "title": "7 Übernachtungen für 2 im Cocoon Hotel Theresienwiese (München)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/7-naechte-cocoon-hotel-theresienwiese-1879/",
+      "end": "2027-02-15",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1204",
+      "title": "1 Woche Hausbooturlaub für 4 (Riverly, Niederlande)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/1-woche-hausbooturlaub-1204/",
+      "end": "2027-02-26",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1952",
+      "title": "CUPRA Raval oder smart #2 (Imagestudie)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/cupra-raval-oder-smart-2-bei-auto-bild-1952/",
+      "end": "2027-02-28",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-2227",
+      "title": "ARTE Magazin TV-Umfrage mit Verlosung",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/tv-umfrage-mit-verlosung-2227/",
+      "end": "2027-02-28",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -464,6 +2315,57 @@
       "end": "2027-03-28",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-1953",
+      "title": "Astronomie-Buchpaket",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/astronomie-buchpaket-bei-kosmos-1953/",
+      "end": "2027-04-01",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3308",
+      "title": "Champions-League-Reise und Trikots (BVB-Tippspiel)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/bvb-tippspiel-cl-reise-3308/",
+      "end": "2027-05-22",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-609",
+      "title": "Hauptgewinn + monatliche Nebengewinne",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/einkaufsgutscheine-ueber-1-000-und-10-000-609/",
+      "end": "2027-05-28",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-2284",
+      "title": "Gewinnspiel: Gewinne dein Schierker Unikat",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/unikat-555x-2284/",
+      "end": "2027-06-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-3189",
+      "title": "Jubiläumspreise zum 70-jährigen Bestehen (DAV Summit Club, u. a. Reisen)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/dav-summit-club-70-jahre-3189/",
+      "end": "2027-09-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": true,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
@@ -473,6 +2375,7 @@
       "end": "2028-01-31",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "needsReview": false,
       "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     }
   ]
