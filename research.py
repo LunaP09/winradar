@@ -39,15 +39,19 @@ def parse(html,now):
  print("Cards:",len(p.cards),"Accepted:",len(out))
  return list({x["id"]:x for x in out}.values())
 class AnswerPage(HTMLParser):
- def __init__(self): super().__init__(); self.parts=[]; self.skip=0
+ def __init__(self): super().__init__(); self.parts=[]; self.skip=0; self.links=[]; self.link=None
  def handle_starttag(self,tag,attrs):
+  if tag=="a": self.link=[dict(attrs).get("href",""),""]
   if tag in ("script","style"): self.skip+=1
   if tag in ("p","div","li","dt","dd","br","h2","h3","section"): self.parts.append("\n")
  def handle_endtag(self,tag):
+  if tag=="a" and self.link is not None: self.links.append(self.link); self.link=None
   if tag in ("script","style"): self.skip=max(0,self.skip-1)
   if tag in ("p","div","li","dt","dd","h2","h3","section"): self.parts.append("\n")
  def handle_data(self,t):
-  if not self.skip: self.parts.append(t)
+  if not self.skip:
+   self.parts.append(t)
+   if self.link is not None: self.link[1]+=t
 def extract_answer(html):
  p=AnswerPage(); p.feed(html)
  lines=[" ".join(x.split()) for x in "".join(p.parts).splitlines() if x.strip()]
@@ -94,7 +98,7 @@ class Twelve(HTMLParser):
 def twelve(now):
  base="https://www.12gewinn.de"; robots=urllib.robotparser.RobotFileParser(); robots.set_url(base+"/robots.txt"); robots.parse(get(robots.url).splitlines())
  out={}
- for page in ("/kostenlose-gewinnspiele","/adventskalender-gewinnspiele"):
+ for page in ("/kostenlose-gewinnspiele","/adventskalender-gewinnspiele","/gewinnspiele"):
   source=base+page
   if not robots.can_fetch(AGENT,source): continue
   p=Twelve(); p.feed(get(source)); body="".join(p.parts); last=0
@@ -104,7 +108,7 @@ def twelve(now):
    if not re.search(r"details|teilnahme",label,re.I): continue
    block=body[last:pos]; last=pos
    dates=re.findall(r"Einsendeschluss\s*(\d{2}\.\d{2}\.\d{4})",block)
-   if not dates or re.search(r"nur mit Kauf|Kaufpflicht|Social-Pflicht",block,re.I): continue
+   if not dates or re.search(r"nur mit Kauf|Kaufpflicht|Social-Pflicht|Newsletter-Pflicht|Pflicht-Follow",block,re.I): continue
    end=datetime.datetime.strptime(dates[-1],"%d.%m.%Y").date()
    if end<now.date(): continue
    lines=[" ".join(x.split()) for x in block.splitlines() if x.strip()]
@@ -114,6 +118,35 @@ def twelve(now):
    out[ident]=dict(id=ident,title=titles[0],url=u,end=end.isoformat(),daily=False,needsReview=True,source=source,review="Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen")
  print("12Gewinn candidates:",len(out))
  return list(out.values())
+
+def enrich_twelve(items,now,old):
+ import time
+ prior={x.get("id"):x for x in old}
+ robots=urllib.robotparser.RobotFileParser(); robots.set_url("https://www.12gewinn.de/robots.txt"); robots.parse(get(robots.url).splitlines())
+ checked=0
+ for x in items:
+  if not x.get("id","").startswith("12g-"): continue
+  prev=prior.get(x["id"],{})
+  if prev.get("detailChecked")==now.date().isoformat():
+   for k in ("detailChecked","directUrl","answer","answerSource","review","daily"):
+    if k in prev: x[k]=prev[k]
+   continue
+  if checked>=20 or not robots.can_fetch(AGENT,x["url"]): continue
+  checked+=1
+  try:
+   html=get(x["url"]); p=AnswerPage(); p.feed(html)
+   body=" ".join(" ".join(p.parts).split())
+   x["detailChecked"]=now.date().isoformat()
+   if "Teilnahme ohne Newsletter-Abo, Pflicht-Follow, Kauf und Anmeldung" in body: x["review"]="Quelle meldet keine Kauf-, Newsletter-, Follow- oder Anmeldepflicht; Wohnsitz noch prüfen"
+   for href,label in p.links:
+    if not re.search(r"jetzt kostenlos teilnehmen|direkt zum veranstalter",label,re.I): continue
+    u=urllib.parse.urljoin(x["url"],href); q=urllib.parse.urlsplit(u)
+    if q.scheme=="https" and q.hostname and not q.username and not q.password and q.hostname not in ("www.12gewinn.de","12gewinn.de"): x["directUrl"]=u; break
+   a=extract_answer(html)
+   if a: x.update(answer=a,answerSource=x["url"])
+   if re.search(r"täglich(?:e|en)? (?:gewinnspiele|gewinnchancen|preise)|jeden tag ein türchen",x["title"],re.I): x["daily"]=True
+  except Exception as e: print("12Gewinn detail:",type(e).__name__)
+  time.sleep(1)
 
 if __name__=="__main__":
  robots=urllib.robotparser.RobotFileParser(); robots.set_url(urllib.parse.urljoin(SOURCE,"/robots.txt")); robots.parse(get(robots.url).splitlines())
@@ -130,4 +163,6 @@ if __name__=="__main__":
   extra=twelve(now)
   if extra: manual=[x for x in manual if not x.get("id","").startswith("12g-")]+extra
  except Exception as e: print("12Gewinn source unavailable:",type(e).__name__,str(e))
+ try: enrich_twelve(manual,now,old["items"])
+ except Exception as e: print("Detail enrichment unavailable:",type(e).__name__)
  path.write_text(json.dumps({"updated":now.isoformat(),"items":manual+items},ensure_ascii=False,indent=2))
