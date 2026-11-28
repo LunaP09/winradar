@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T19:48:32.605947+01:00",
+  "updated": "2026-11-28T20:54:01.326656+01:00",
   "items": [
     {
       "title": "Gaumenfreundin – Raclette-Paket",
@@ -257,6 +257,26 @@
       "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
+      "id": "12g-68486",
+      "title": "Adventskalender · Bauzentrum Kömpf Newsletter-Pflicht",
+      "url": "https://www.12gewinn.de/gewinnspiel/68486-adventskalender-2026-von-bauzentrum-kompf-24-gewinne-uber-27-000-euro",
+      "end": "2026-12-24",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68757",
+      "title": "Reise · Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/68757-adventskalender-gewinnspiel-bei-reisen-exclusiv-zwei-nachte-im-hotel-jungbrunn-gewinnen",
+      "end": "2026-12-05",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
       "id": "12g-59847",
       "title": "E.ON Kombigewinnspiel: iPhone, iPad und MacBook gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/59847-e-on-kombigewinnspiel-iphone-ipad-und-macbook-gewinnen",
@@ -271,26 +291,6 @@
       "title": "Meine VRM Vorweihnachts-Gewinnspiel: Apple iPhone Duo und Bargeld gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/65426-meine-vrm-vorweihnachts-gewinnspiel-apple-iphone-duo-und-bargeld-gewinnen",
       "end": "2026-11-30",
-      "daily": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
-    },
-    {
-      "id": "12g-68486",
-      "title": "Adventskalender · Bauzentrum Kömpf Newsletter-Pflicht",
-      "url": "https://www.12gewinn.de/gewinnspiel/68486-adventskalender-2026-von-bauzentrum-kompf-24-gewinne-uber-27-000-euro",
-      "end": "2026-12-24",
-      "daily": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
-    },
-    {
-      "id": "12g-66658",
-      "title": "Samsung Gaming Challenge: Galaxy S26 Ultra und Galaxy Buds gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/66658-samsung-gaming-challenge-galaxy-s26-ultra-und-galaxy-buds-gewinnen",
-      "end": "2026-11-29",
       "daily": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/kostenlose-gewinnspiele",
@@ -347,20 +347,20 @@
       "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
-      "id": "12g-68757",
+      "id": "12g-67769",
       "title": "Reise · Adventskalender",
-      "url": "https://www.12gewinn.de/gewinnspiel/68757-adventskalender-gewinnspiel-bei-reisen-exclusiv-zwei-nachte-im-hotel-jungbrunn-gewinnen",
-      "end": "2026-12-05",
+      "url": "https://www.12gewinn.de/gewinnspiel/67769-suddeutsche-zeitung-adventskalender-2026-e-bike-reisen-und-technik-gewinnen",
+      "end": "2026-12-27",
       "daily": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
       "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
-      "id": "12g-67769",
+      "id": "12g-68587",
       "title": "Reise · Adventskalender",
-      "url": "https://www.12gewinn.de/gewinnspiel/67769-suddeutsche-zeitung-adventskalender-2026-e-bike-reisen-und-technik-gewinnen",
-      "end": "2026-12-27",
+      "url": "https://www.12gewinn.de/gewinnspiel/68587-adventskalender-gewinnspiel-winterwochenende-im-vitznauerhof-bei-reisen-exclusiv-gewinnen",
+      "end": "2026-12-05",
       "daily": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
@@ -387,10 +387,10 @@
       "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
-      "id": "12g-68587",
-      "title": "Reise · Adventskalender",
-      "url": "https://www.12gewinn.de/gewinnspiel/68587-adventskalender-gewinnspiel-winterwochenende-im-vitznauerhof-bei-reisen-exclusiv-gewinnen",
-      "end": "2026-12-05",
+      "id": "12g-68014",
+      "title": "Gewinnspiel · Gaumenfreundin ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/68014-gaumenfreundin-adventsgewinnspiel-airfryer-raclette-grill-und-kuchensets-gewinnen",
+      "end": "2026-12-20",
       "daily": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
@@ -401,16 +401,6 @@
       "title": "Reise · Adventskalender",
       "url": "https://www.12gewinn.de/gewinnspiel/67864-tv-spielfilm-adventskalender-kreuzfahrt-fur-zwei-gewinnen",
       "end": "2026-12-31",
-      "daily": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
-    },
-    {
-      "id": "12g-68014",
-      "title": "Gewinnspiel · Gaumenfreundin ohne Newsletter/Social",
-      "url": "https://www.12gewinn.de/gewinnspiel/68014-gaumenfreundin-adventsgewinnspiel-airfryer-raclette-grill-und-kuchensets-gewinnen",
-      "end": "2026-12-20",
       "daily": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
@@ -451,6 +441,16 @@
       "title": "Reise · Adventskalender",
       "url": "https://www.12gewinn.de/gewinnspiel/68693-hafnertec-adventskalender-2026-thermomix-tm7-gewinnen",
       "end": "2026-12-24",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67620",
+      "title": "Halti Gewinnspiel: Winterreise nach Levi in Lappland gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67620-halti-gewinnspiel-winterreise-nach-levi-in-lappland-gewinnen",
+      "end": "2026-12-16",
       "daily": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
@@ -527,16 +527,6 @@
       "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
-      "id": "12g-67620",
-      "title": "Halti Gewinnspiel: Winterreise nach Levi in Lappland gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/67620-halti-gewinnspiel-winterreise-nach-levi-in-lappland-gewinnen",
-      "end": "2026-12-16",
-      "daily": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
-    },
-    {
       "id": "12g-68519",
       "title": "Adventskalender · HUOBER BREZEL Newsletter-Pflicht",
       "url": "https://www.12gewinn.de/gewinnspiel/68519-huober-brezel-gewinnspiel-degusta-adventskalender-xxl-gewinnen",
@@ -570,6 +560,16 @@
       "id": "12g-66612",
       "title": "touriDat Adventskalender 2026: Luxusreisen und Reisegutscheine gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/66612-touridat-adventskalender-2026-luxusreisen-und-reisegutscheine-gewinnen",
+      "end": "2026-12-24",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68005",
+      "title": "Adventskalender · Harzer Tourismusverband nur mit Anmeldung",
+      "url": "https://www.12gewinn.de/gewinnspiel/68005-harzer-tourismusverband-adventskalender-2026-24-tagesgewinne-gewinnen",
       "end": "2026-12-24",
       "daily": false,
       "needsReview": true,
@@ -716,7 +716,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-3106",
@@ -726,7 +727,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-5",
@@ -736,7 +738,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-776",
@@ -746,7 +749,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-899",
@@ -756,7 +760,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1005",
@@ -766,7 +771,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1257",
@@ -776,17 +782,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
-    },
-    {
-      "id": "gsc-1289",
-      "title": "Comic-Gutscheine 200 € + 100 € + 3 Überraschungspakete (Postkarten-Sammelspiel)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/comic-gutscheine-200-100-1289/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1404",
@@ -796,7 +793,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1631",
@@ -806,7 +804,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1633",
@@ -816,7 +815,8 @@
       "daily": true,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1719",
@@ -826,7 +826,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1720",
@@ -836,7 +837,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1725",
@@ -846,7 +848,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1751",
@@ -856,7 +859,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1752",
@@ -866,7 +870,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1786",
@@ -876,7 +881,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1809",
@@ -886,7 +892,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1929",
@@ -896,7 +903,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-2023",
@@ -906,7 +914,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-2024",
@@ -916,7 +925,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-2051",
@@ -926,7 +936,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-2053",
@@ -936,7 +947,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-2101",
@@ -946,7 +958,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-2191",
@@ -956,7 +969,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-2774",
