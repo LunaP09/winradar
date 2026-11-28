@@ -18,6 +18,6 @@ jobs:
       - run: |
           git config user.name "WinRadar Research"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add discovery.json
-          git diff --cached --quiet || git commit -m "Refresh discovery candidates"
+          git add giveaways.json
+          git diff --cached --quiet || git commit -m "Refresh giveaway feed"
           git push
