@@ -84,21 +84,25 @@ def get(u):
  req=urllib.request.Request(u,headers={"User-Agent":AGENT})
  with urllib.request.urlopen(req,timeout=25) as f: return f.read(4000000).decode("utf-8","replace")
 class Twelve(HTMLParser):
- def __init__(self): super().__init__(); self.parts=[]; self.link=None; self.links=[]
+ def __init__(self): super().__init__(); self.parts=[]; self.link=None; self.links=[]; self.headings=[]; self.heading=None
  def handle_starttag(self,t,attrs):
   a=dict(attrs)
+  if t in ("h2","h3"): self.heading=""
   if t=="a": self.link=[a.get("href",""),""]
   if t in ("h2","h3","article","div","p","dt","dd","li"): self.parts.append("\n")
  def handle_data(self,t):
   self.parts.append(t)
+  if self.heading is not None: self.heading+=t
   if self.link is not None: self.link[1]+=t
  def handle_endtag(self,t):
+  if t in ("h2","h3") and self.heading is not None:
+   self.headings.append((len("".join(self.parts)),self.heading.strip())); self.heading=None
   if t=="a" and self.link is not None:
    self.links.append((len("".join(self.parts)),*self.link)); self.link=None
 def twelve(now):
  base="https://www.12gewinn.de"; robots=urllib.robotparser.RobotFileParser(); robots.set_url(base+"/robots.txt"); robots.parse(get(robots.url).splitlines())
  out={}
- for page in ("/kostenlose-gewinnspiele","/adventskalender-gewinnspiele","/gewinnspiele"):
+ for page in ("/kostenlose-gewinnspiele","/adventskalender-gewinnspiele","/gewinnspiele","/gewinnspiele-ohne-newsletter"):
   source=base+page
   if not robots.can_fetch(AGENT,source): continue
   p=Twelve(); p.feed(get(source)); body="".join(p.parts); last=0
@@ -106,7 +110,7 @@ def twelve(now):
    u=urllib.parse.urljoin(base,href); path=urllib.parse.urlsplit(u).path
    if not re.match(r"^/gewinnspiel/\d+",path) or urllib.parse.urlsplit(u).netloc!="www.12gewinn.de": continue
    if not re.search(r"details|teilnahme",label,re.I): continue
-   block=body[last:pos]; last=pos
+   block=body[last:pos]; headings=[h for offset,h in p.headings if last<offset<=pos]; last=pos
    dates=re.findall(r"Einsendeschluss\s*(\d{2}\.\d{2}\.\d{4})",block)
    if not dates or re.search(r"nur mit Kauf|Kaufpflicht|Social-Pflicht|Newsletter-Pflicht|Pflicht-Follow",block,re.I): continue
    end=datetime.datetime.strptime(dates[-1],"%d.%m.%Y").date()
@@ -115,7 +119,10 @@ def twelve(now):
    titles=[x for x in lines if re.search(r"gewinnen|verlost|gewinnspiel|adventskalender",x,re.I) and len(x)>20 and not x.startswith(("1x","2x","3x","24x"))]
    if not titles: continue
    ident="12g-"+re.match(r"^/gewinnspiel/(\d+)",path)[1]
-   out[ident]=dict(id=ident,title=titles[0],url=u,end=end.isoformat(),daily=False,needsReview=True,source=source,review="Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen")
+   out[ident]=dict(id=ident,title=headings[-1] if headings else titles[0],url=u,end=end.isoformat(),daily=False,needsReview=True,source=source,review="Wohnsitz und Teilnahmebedingungen noch prüfen")
+   for label,key in (("Veranstalter","organizer"),("Hauptgewinn","prize"),("Gewinnwert","prizeValue")):
+    match=re.search(r"(?:^|\\n)\\s*"+label+r"\\s*[:]?\\s*([^\\n]+)",block,re.I)
+    if match and match[1].strip(): out[ident][key]=match[1].strip()[:250]
  print("12Gewinn candidates:",len(out))
  return list(out.values())
 
