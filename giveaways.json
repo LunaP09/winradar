@@ -1,1 +1,20 @@
-{"updated":null,"items":[]}
+{
+  "updated": "2026-11-28",
+  "items": [
+    {
+      "title": "Gaumenfreundin – Raclette-Paket",
+      "url": "https://www.gaumenfreundin.de/adventsgewinnspiel-2026/",
+      "end": "2026-11-29",
+      "start": "2026-11-23",
+      "daily": false,
+      "source": "https://www.12gewinn.de/gewinnspiel/68014-gaumenfreundin-adventsgewinnspiel-airfryer-raclette-grill-und-kuchensets-gewinnen"
+    },
+    {
+      "title": "Spielplatz.de – täglicher Adventskalender (ab 1.12.)",
+      "url": "https://spielplatz.de/adventskalender",
+      "start": "2026-12-01",
+      "end": "2026-12-24",
+      "daily": true
+    }
+  ]
+}
