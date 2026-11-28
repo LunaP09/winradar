@@ -24,18 +24,20 @@ def parse(html,now):
  p=Cards(); p.feed(html); out=[]
  for c in p.cards:
   a=c["attrs"]; title=c["title"]; ident=a.get("data-id","")
-  if not ident.isdigit() or not title or a.get("data-kauf")!="nein" or "de" not in re.split(r"[,;\s]+",a.get("data-laender","")): continue
-  if a.get("data-ampel") not in ("g","y","gelb"): continue
-  review=a.get("data-ampel")!="g"
-  if re.search(r"abo nötig|kaufbeleg|sammelpostkarten|kaufaktion",c["text"],re.I): continue
+  if not ident.isdigit() or not title or a.get("data-kauf","").lower() in ("ja","yes","1") or "de" not in re.split(r"[,;\s]+",a.get("data-laender","")): continue
+  if a.get("data-ampel") in ("r","rot","red"): continue
+  review=a.get("data-ampel")!="g" or a.get("data-kauf")!="nein"
+  if re.search(r"abo nötig|kaufbeleg|sammelpostkarten|kaufaktion|pflicht-newsletter|newsletter nötig|newsletter-anmeldung",c["text"],re.I): continue
   if re.search(r"werbeeinwilligung|adresshändler|freunde markieren|story teilen|account folgen",a.get("data-suche","")+" "+c["text"],re.I): continue
   if re.search(r"instagram|facebook|tiktok",a.get("data-suche","")+" "+c["text"],re.I): review=True
   try: end=datetime.datetime.fromisoformat(c["deadline"].replace("Z","+00:00")).astimezone(ZoneInfo("Europe/Berlin"))
-  except (KeyError,ValueError,OverflowError): continue
-  if end<now: continue
+  except (KeyError,ValueError,OverflowError):
+   if not re.search(r"frist:\s*laufend",c["text"],re.I): continue
+   end=None; review=True
+  if end is not None and end<now: continue
   u=urllib.parse.urljoin(SOURCE,c["href"])
   if urllib.parse.urlsplit(u).netloc!="gewinnspielchecker.de" or not urllib.parse.urlsplit(u).path.startswith("/gewinnspiel/"): continue
-  out.append(dict(id="gsc-"+ident,title=title,url=u,end=end.date().isoformat(),daily=a.get("data-taeglich")=="ja",source=SOURCE,needsReview=review,review="Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"))
+  out.append(dict(id="gsc-"+ident,title=title,url=u,end=end.date().isoformat() if end else "",daily=a.get("data-taeglich")=="ja",source=SOURCE,needsReview=review,review="Kaufpflicht oder weitere Bedingungen noch prüfen" if review else "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"))
  print("Cards:",len(p.cards),"Accepted:",len(out))
  return list({x["id"]:x for x in out}.values())
 class AnswerPage(HTMLParser):
