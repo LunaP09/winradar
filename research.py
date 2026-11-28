@@ -27,6 +27,7 @@ def parse(html,now):
   if not ident.isdigit() or not title or a.get("data-kauf")!="nein" or "de" not in re.split(r"[,;\s]+",a.get("data-laender","")): continue
   if a.get("data-ampel") not in ("g","y","gelb"): continue
   review=a.get("data-ampel")!="g"
+  if re.search(r"abo nötig|kaufbeleg|sammelpostkarten|kaufaktion",c["text"],re.I): continue
   if re.search(r"werbeeinwilligung|adresshändler|freunde markieren|story teilen|account folgen",a.get("data-suche","")+" "+c["text"],re.I): continue
   if re.search(r"instagram|facebook|tiktok",a.get("data-suche","")+" "+c["text"],re.I): review=True
   try: end=datetime.datetime.fromisoformat(c["deadline"].replace("Z","+00:00")).astimezone(ZoneInfo("Europe/Berlin"))
@@ -67,7 +68,7 @@ def enrich(items,robots,now):
    for k in ("answer","answerSource","answerChecked"):
     if k in prev: x[k]=prev[k]
    continue
-  if checked>=12 or not robots.can_fetch(AGENT,x["url"]): continue
+  if checked>=24 or not robots.can_fetch(AGENT,x["url"]): continue
   try:
    checked+=1
    answer=extract_answer(get(x["url"]))
@@ -118,6 +119,10 @@ if __name__=="__main__":
  robots=urllib.robotparser.RobotFileParser(); robots.set_url(urllib.parse.urljoin(SOURCE,"/robots.txt")); robots.parse(get(robots.url).splitlines())
  if not robots.can_fetch(AGENT,SOURCE): raise RuntimeError("Source disallows crawling")
  now=datetime.datetime.now(ZoneInfo("Europe/Berlin")); items=parse(get(SOURCE),now)
+ full=urllib.parse.urljoin(SOURCE,"/gewinnspiele/")
+ if robots.can_fetch(AGENT,full):
+  try: items=list({x["id"]:x for x in items+parse(get(full),now)}.values())
+  except Exception as e: print("Full list unavailable:",type(e).__name__)
  if not items: raise RuntimeError("No matching cards; keeping existing feed")
  enrich(items,robots,now)
  path=Path("giveaways.json"); old=json.loads(path.read_text()); manual=[x for x in old["items"] if not x.get("id","").startswith("gsc-")]
