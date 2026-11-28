@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T21:09:45.354941+01:00",
+  "updated": "2026-11-28T21:40:17.848586+01:00",
   "items": [
     {
       "title": "Gaumenfreundin – Raclette-Paket",
@@ -23,9 +23,10 @@
       "end": "2026-12-20",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28"
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "detailChecked": "2026-11-28",
+      "detailSchema": 2
     },
     {
       "id": "12g-65017",
@@ -34,21 +35,23 @@
       "end": "2026-12-31",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "detailChecked": "2026-11-28",
+      "detailSchema": 2,
       "directUrl": "https://start.ergo.de/altersvorsorge-reform"
     },
     {
       "id": "12g-67130",
-      "title": "Gewinnspiel · Ferrero ohne Newsletter/Social",
+      "title": "Ferrero Black Weeks Gewinnspiel: PlayStation 5 gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67130-ferrero-black-weeks-gewinnspiel-playstation-5-gewinnen",
       "end": "2026-12-06",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "detailChecked": "2026-11-28",
+      "detailSchema": 2,
       "directUrl": "https://www.ferrero-handzettel.de/rewe-ferrero-blackweeks"
     },
     {
@@ -58,69 +61,75 @@
       "end": "2026-12-27",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "detailChecked": "2026-11-28",
+      "detailSchema": 2,
       "directUrl": "https://www.doppelte-freude-rewe.de/"
     },
     {
       "id": "12g-65040",
-      "title": "Auto · Reise · Smartphone · Adventskalender",
+      "title": "ALDI Nord Adventskalender 2026: MINI Cooper gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/65040-aldi-nord-adventskalender-2026-mini-cooper-gewinnen",
       "end": "2026-12-24",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "detailChecked": "2026-11-28",
+      "detailSchema": 2,
       "directUrl": "https://www.aldiventskalender.de/nord"
     },
     {
       "id": "12g-63165",
-      "title": "Gewinnspiel · Gleam ohne Newsletter/Social",
+      "title": "Gleam verlost PlayStation 5 Pro mit Grand Theft Auto",
       "url": "https://www.12gewinn.de/gewinnspiel/63165-gleam-verlost-playstation-5-pro-mit-grand-theft-auto",
       "end": "2026-11-30",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "detailChecked": "2026-11-28",
+      "detailSchema": 2,
       "directUrl": "https://gleam.io/giveaways/gB6Mc"
     },
     {
       "id": "12g-68452",
-      "title": "Gewinnspiel · POCO ohne Newsletter/Social",
+      "title": "POCO Gewinnspiel: komplette Traum-Wohneinrichtung im Wert von 20.000 Euro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68452-poco-gewinnspiel-komplette-traum-wohneinrichtung-im-wert-von-20-000-euro-gewinnen",
       "end": "2026-11-28",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "detailChecked": "2026-11-28",
+      "detailSchema": 2,
       "directUrl": "https://www.tag24.de/anzeige/poco-in-kaufbeuren-neueroeffnung-ab-samstag-28-11-2026-gewinnspiel-gluecksrad-kinderschminken-angebote-3550652"
     },
     {
       "id": "12g-68598",
-      "title": "Gewinnspiel · Amazon ohne Newsletter/Social",
+      "title": "Amazon Black-Friday-Gewinnspiel: 2.000-Euro-Gutschein pro Gewinner",
       "url": "https://www.12gewinn.de/gewinnspiel/68598-amazon-black-friday-gewinnspiel-2-000-euro-gutschein-pro-gewinner",
       "end": "2026-11-30",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "detailChecked": "2026-11-28",
+      "detailSchema": 2,
       "directUrl": "https://www.pcwelt.de/article/3298571/amazon-black-friday-gewinnspiel-gluecksrad-2000-euro-gutscheine.html"
     },
     {
       "id": "12g-67412",
-      "title": "Gewinnspiel · Uber Eats ohne Newsletter/Social",
+      "title": "Uber Eats und GQ: PlayStation 5 Digital Edition gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67412-uber-eats-und-gq-playstation-5-digital-edition-gewinnen",
       "end": "2026-12-19",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "detailChecked": "2026-11-28",
+      "detailSchema": 2,
       "directUrl": "https://www.gq-magazin.de/artikel/gamers-deserve-a-deal-uber-eats-verlost-eine-playstation-5"
     },
     {
@@ -130,9 +139,10 @@
       "end": "2027-01-16",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "detailChecked": "2026-11-28",
+      "detailSchema": 2,
       "directUrl": "https://rewards.bing.com/sweeps/promotion?mkt=de-DE"
     },
     {
@@ -142,33 +152,36 @@
       "end": "2026-12-07",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "detailChecked": "2026-11-28",
+      "detailSchema": 2,
       "directUrl": "https://tarife.mediamarkt.de/gewinnspiel-blacknovember/"
     },
     {
       "id": "12g-67616",
-      "title": "Gewinnspiel · Muc-Off ohne Newsletter/Social",
+      "title": "Muc-Off Gewinnspiel: PlayStation 5 Pro und GTA VI gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67616-muc-off-gewinnspiel-playstation-5-pro-und-gta-vi-gewinnen",
       "end": "2026-11-28",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "detailChecked": "2026-11-28",
+      "detailSchema": 2,
       "directUrl": "https://eu.muc-off.com/de/pages/vicecityiscalling"
     },
     {
       "id": "12g-67633",
-      "title": "Gewinnspiel · AVerMedia ohne Newsletter/Social",
+      "title": "AVerMedia ELENA-Gewinnspiel: PS5 Slim oder Nintendo Switch 2 gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67633-avermedia-elena-gewinnspiel-ps5-slim-oder-nintendo-switch-2-gewinnen",
       "end": "2026-12-03",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "detailChecked": "2026-11-28",
+      "detailSchema": 2,
       "directUrl": "https://www.avermedia.com/event/best-game-capture-card/de/"
     },
     {
@@ -178,9 +191,10 @@
       "end": "2026-12-13",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "detailChecked": "2026-11-28",
+      "detailSchema": 2,
       "directUrl": "https://gewinnspiel.gmx.net/"
     },
     {
@@ -191,8 +205,9 @@
       "daily": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "detailChecked": "2026-11-28",
+      "detailSchema": 2,
       "directUrl": "https://bestware.com/pages/gewinnspiel"
     },
     {
@@ -202,21 +217,23 @@
       "end": "2026-11-30",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "detailChecked": "2026-11-28",
+      "detailSchema": 2,
       "directUrl": "https://www.mobile.de/lp/purple-week"
     },
     {
       "id": "12g-68207",
-      "title": "Gewinnspiel · Samsung nur mit Anmeldung",
+      "title": "Samsung SmartThings Gewinnspiel: SmartHome-Paket im Wert von über 5.800 Euro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68207-samsung-smartthings-gewinnspiel-smarthome-paket-im-wert-von-uber-5-800-euro-gewinnen",
       "end": "2026-12-31",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "detailChecked": "2026-11-28",
+      "detailSchema": 2,
       "directUrl": "https://hptotosamsung.com/de/smartthings/"
     },
     {
@@ -226,58 +243,57 @@
       "end": "2026-12-13",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "detailChecked": "2026-11-28",
+      "detailSchema": 2,
       "directUrl": "https://gewinnspiel.web.de/"
     },
     {
       "id": "12g-68560",
-      "title": "Adventskalender · Guinness ohne Newsletter/Social",
+      "title": "Guinness Adventskalender: OLED-Fernseher und Guinness-Fanartikel gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68560-guinness-adventskalender-oled-fernseher-und-guinness-fanartikel-gewinnen",
       "end": "2026-12-31",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "detailChecked": "2026-11-28",
+      "detailSchema": 2,
       "directUrl": "https://www.spektr-apps.com/spektr/"
     },
     {
       "id": "12g-68589",
-      "title": "Adventskalender · Computer Bild ohne Newsletter/Social",
+      "title": "Computer Bild Adventskalender 2026: smarte Technikpreise gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68589-computer-bild-adventskalender-2026-smarte-technikpreise-gewinnen",
       "end": "2027-01-01",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "detailChecked": "2026-11-28",
+      "detailSchema": 2,
       "directUrl": "https://www.computerbild.de/artikel/cb-News-Internet-Adventskalender-Gewinnspiel-2026-12-21-smarte-Technikpreise-gewinnen-42444493.html"
     },
     {
       "id": "12g-65371",
-      "title": "Gewinnspiel · Club386 ohne Newsletter/Social",
+      "title": "Club386-Gewinnspiel: Sapphire Gaming-Bundle mit Grafikkarte, CPU und Mainboard",
       "url": "https://www.12gewinn.de/gewinnspiel/65371-club386-gewinnspiel-sapphire-gaming-bundle-mit-grafikkarte-cpu-und-mainboard",
       "end": "2026-12-01",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://www.club386.com/win-sapphire-gaming-bundle/"
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68757",
-      "title": "Reise · Adventskalender",
+      "title": "Adventskalender-Gewinnspiel bei Reisen Exclusiv: zwei Nächte im Hotel Jungbrunn gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68757-adventskalender-gewinnspiel-bei-reisen-exclusiv-zwei-nachte-im-hotel-jungbrunn-gewinnen",
       "end": "2026-12-05",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://reisenexclusiv.com/gewinnspiel-hotel-jungbrunn-tannheimer-tal/"
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-59847",
@@ -287,45 +303,37 @@
       "daily": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://www.eon.de/de/pk/landingpage/gewinnspiel/kombigewinnspiel.html"
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68655",
-      "title": "Adventskalender · fliegermagazin ohne Newsletter/Social",
+      "title": "Fliegermagazin Adventskalender 2026: Flugbuch-Abos und Museums-Tickets gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68655-fliegermagazin-adventskalender-2026-flugbuch-abos-und-museums-tickets-gewinnen",
       "end": "2026-12-31",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://www.fliegermagazin.de/news/adventsaktion2026/"
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68801",
-      "title": "Reise · Adventskalender",
+      "title": "B.Z. Adventskalender: Familienurlaub im AHORN Hotel gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68801-b-z-adventskalender-familienurlaub-im-ahorn-hotel-gewinnen",
       "end": "2026-11-28",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://www.bz-berlin.de/ich-und-berlin/advents-gewinnspiel-familienurlaub-zu-gewinnen-6b056f736c27b799309d05e6"
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68808",
-      "title": "Gewinnspiel · Institut AllergoSan ohne Newsletter/Social",
+      "title": "Institut AllergoSan Adventskalender Gewinnspiel: Wohlfühl-Pakete mit Probiotika gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68808-institut-allergosan-adventskalender-gewinnspiel-wohlfuhl-pakete-mit-probiotika-gewinnen",
       "end": "2026-12-27",
       "daily": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://www.omni-biotic.com/de-de/adventkalender/"
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68760",
@@ -335,93 +343,77 @@
       "daily": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://www.buehne-magazin.com/news/gewinnspiel-1-adventssonntag-brittens-war-requiem-im-musikverein"
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68637",
-      "title": "Adventskalender · Tiroler Tageszeitung",
+      "title": "Tiroler Tageszeitung Adventskalender – tägliche Gewinnchancen im Wert von 18.000 Euro",
       "url": "https://www.12gewinn.de/gewinnspiel/68637-tiroler-tageszeitung-adventskalender-tagliche-gewinnchancen-im-wert-von-18-000-euro",
       "end": "2026-12-24",
       "daily": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://www.tt.com/artikel/30947774/24-tage-24-gewinnchancen-jetzt-zum-tt-adventkalender-anmelden"
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-67769",
-      "title": "Reise · Adventskalender",
+      "title": "Süddeutsche Zeitung Adventskalender 2026: E-Bike, Reisen und Technik gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67769-suddeutsche-zeitung-adventskalender-2026-e-bike-reisen-und-technik-gewinnen",
       "end": "2026-12-27",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://adventskalender.sueddeutsche.de/"
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68587",
-      "title": "Reise · Adventskalender",
+      "title": "Adventskalender-Gewinnspiel: Winterwochenende im Vitznauerhof bei reisen EXCLUSIV gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68587-adventskalender-gewinnspiel-winterwochenende-im-vitznauerhof-bei-reisen-exclusiv-gewinnen",
       "end": "2026-12-05",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://reisenexclusiv.com/gewinnspiel-vitznauerhof-vierwaldstaettersee/"
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68488",
-      "title": "Adventskalender · Carlisle ohne Newsletter/Social",
+      "title": "Carlisle Adventskalender 2026: Espressomaschine und weitere Preise gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68488-carlisle-adventskalender-2026-espressomaschine-und-weitere-preise-gewinnen",
       "end": "2026-12-24",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://carlisle.happymo.re/adventskalender-2026.html"
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68014",
-      "title": "Gewinnspiel · Gaumenfreundin ohne Newsletter/Social",
+      "title": "Gaumenfreundin Adventsgewinnspiel: Airfryer, Raclette-Grill und Küchensets gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68014-gaumenfreundin-adventsgewinnspiel-airfryer-raclette-grill-und-kuchensets-gewinnen",
       "end": "2026-12-20",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://www.gaumenfreundin.de/adventsgewinnspiel-2026/"
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-67864",
-      "title": "Reise · Adventskalender",
+      "title": "TV Spielfilm Adventskalender: Kreuzfahrt für zwei gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67864-tv-spielfilm-adventskalender-kreuzfahrt-fur-zwei-gewinnen",
       "end": "2026-12-31",
       "daily": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://www.tvspielfilm.de/news/tv/die-aufgaben-advents-gewinnspiel,3514571,ApplicationArticle.html"
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68020",
-      "title": "Adventskalender · Funke ohne Newsletter/Social",
+      "title": "Funke Adventskalender-Gewinnspiel: Nikon-Kamera gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68020-funke-adventskalender-gewinnspiel-nikon-kamera-gewinnen",
       "end": "2026-12-24",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://www.funke.fun/gewinnspiele/adventskalender"
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-67137",
@@ -430,22 +422,18 @@
       "end": "2026-12-26",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://zaphira.games/adventskalender/"
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68693",
-      "title": "Reise · Adventskalender",
+      "title": "Hafnertec Adventskalender 2026: Thermomix TM7 gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68693-hafnertec-adventskalender-2026-thermomix-tm7-gewinnen",
       "end": "2026-12-24",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://hafnertec.com/adventkalender/"
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-67620",
@@ -454,58 +442,48 @@
       "end": "2026-12-16",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://haltiworld.de/pages/winter-adventure-giveaway"
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68302",
-      "title": "Adventskalender · Reisen Exclusiv ohne Newsletter/Social",
+      "title": "Reisen Exclusiv verlost drei Yves Rocher Premium-Adventskalender",
       "url": "https://www.12gewinn.de/gewinnspiel/68302-reisen-exclusiv-verlost-drei-yves-rocher-premium-adventskalender",
       "end": "2026-12-05",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://reisenexclusiv.com/gewinnspiel-yves-rocher-adventskalender-premium/"
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68748",
-      "title": "Adventskalender · Gamers.plus",
+      "title": "Gamers.plus XMAS Adventskalender: ZURU-Spielwarenpaket gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68748-gamers-plus-xmas-adventskalender-zuru-spielwarenpaket-gewinnen",
       "end": "2026-12-24",
       "daily": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://www.gamers.plus/category/xmas2026/"
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68015",
-      "title": "Reise · Adventskalender",
+      "title": "MeteoNews Adventskalender-Gewinnspiel: Reisegutschein gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68015-meteonews-adventskalender-gewinnspiel-reisegutschein-gewinnen",
       "end": "2026-12-28",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://meteonews.ch/de/Wettbewerb"
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68828",
-      "title": "Adventskalender · handball.net",
+      "title": "handball.net Adventskalender Adventskranz 2026: Tickets und Fanartikel gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68828-handball-net-adventskalender-adventskranz-2026-tickets-und-fanartikel-gewinnen",
       "end": "2026-12-24",
       "daily": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://www.handball.net/news/11223/handball-net-adventskranz-2026-exklusive-preise-gewinnen"
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68682",
@@ -514,69 +492,1228 @@
       "end": "2026-12-20",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://www.sweet-family.de/service-tipps-tools/advents-gewinnspiel-goldener-loeffel"
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68742",
-      "title": "Adventskalender · Krone",
+      "title": "Krone Adventkalender-Gewinnspiel 2026: täglich Preise gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68742-krone-adventkalender-gewinnspiel-2026-taglich-preise-gewinnen",
       "end": "2026-12-24",
       "daily": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://www.krone.at/4380687"
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-66203",
-      "title": "Gewinnspiel · Lecker ohne Newsletter/Social",
+      "title": "Lecker Gewinnspiel: Zwei prickelnde Genusspakete mit Freixenet gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/66203-lecker-gewinnspiel-zwei-prickelnde-genusspakete-mit-freixenet-gewinnen",
       "end": "2026-11-30",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://www.lecker.de/gewinnspiele/genussvoll-prickelnder-advent-mit-freixenet"
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68583",
-      "title": "Adventskalender · Reisen Exclusiv ohne Newsletter/Social",
+      "title": "Reisen Exclusiv Adventskalender: Dubarry Edenmore Set gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68583-reisen-exclusiv-adventskalender-dubarry-edenmore-set-gewinnen",
       "end": "2026-12-05",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://reisenexclusiv.com/gewinnspiel-dubarry-edenmore-set/"
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68005",
-      "title": "Adventskalender · Harzer Tourismusverband nur mit Anmeldung",
+      "title": "Harzer Tourismusverband Adventskalender 2026 – 24 Tagesgewinne gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68005-harzer-tourismusverband-adventskalender-2026-24-tagesgewinne-gewinnen",
       "end": "2026-12-24",
       "daily": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28",
-      "directUrl": "https://adventskalender.harzinfo.de/"
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-63750",
-      "title": "Alle Gewinnspiele im November 2026 – 2.966 Chancen | 12Gewinn",
+      "title": "eismann Jahresflatrate: 1.700 € in Einkaufsgutscheinen",
       "url": "https://www.12gewinn.de/gewinnspiel/63750-eismann-jahresflatrate-1-700-in-einkaufsgutscheinen",
       "end": "2026-12-31",
       "daily": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Kostenlose Liste; Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "detailChecked": "2026-11-28"
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68798",
+      "title": "Amazon-Gewinnspiel: 10 Gutscheine über 2.000 Euro",
+      "url": "https://www.12gewinn.de/gewinnspiel/68798-amazon-gewinnspiel-10-gutscheine-uber-2-000-euro",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-66658",
+      "title": "Samsung Gaming Challenge: Galaxy S26 Ultra und Galaxy Buds gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/66658-samsung-gaming-challenge-galaxy-s26-ultra-und-galaxy-buds-gewinnen",
+      "end": "2026-11-29",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68699",
+      "title": "HardwareDealz verlost Gaming-PC mit RTX 5080",
+      "url": "https://www.12gewinn.de/gewinnspiel/68699-hardwaredealz-verlost-gaming-pc-mit-rtx-5080",
+      "end": "2026-12-24",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68765",
+      "title": "CENTERSHOP Gewinnspiel zur 100. Filiale: Ampelschirm und 200 Gewinne",
+      "url": "https://www.12gewinn.de/gewinnspiel/68765-centershop-gewinnspiel-zur-100-filiale-ampelschirm-und-200-gewinne",
+      "end": "2026-12-13",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67297",
+      "title": "Eneba Gewinnspiel: 10 PlayStation 5 und 3 Nintendo Switch 2 gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67297-eneba-gewinnspiel-10-playstation-5-und-3-nintendo-switch-2-gewinnen",
+      "end": "2026-12-23",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68594",
+      "title": "go.Rheinland Gewinnspiel: iPhone Duo und Deutschlandtickets gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68594-go-rheinland-gewinnspiel-iphone-duo-und-deutschlandtickets-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-65397",
+      "title": "Kinowetter Gewinnspiel: Nintendo Switch 2 mit Sports Resort gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/65397-kinowetter-gewinnspiel-nintendo-switch-2-mit-sports-resort-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68220",
+      "title": "LVM Season Pass 2026: Gaming PC und Steam-Gutscheine gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68220-lvm-season-pass-2026-gaming-pc-und-steam-gutscheine-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68613",
+      "title": "Radio Frankfurt und United Airlines: Flug nach New York gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68613-radio-frankfurt-und-united-airlines-flug-nach-new-york-gewinnen",
+      "end": "2026-12-09",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67379",
+      "title": "PFAFF Weihnachtsgewinnspiel 2026: Nähmaschine mit Stickmodul gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67379-pfaff-weihnachtsgewinnspiel-2026-nahmaschine-mit-stickmodul-gewinnen",
+      "end": "2026-11-29",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68819",
+      "title": "Rotkäppchen Gewinnspiel: limitierte Jubiläumssekt-Pakete gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68819-rotkappchen-gewinnspiel-limitierte-jubilaumssekt-pakete-gewinnen",
+      "end": "2026-12-08",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68379",
+      "title": "Ferrero Puzzle-Gewinnspiel: kinder Überraschung Puzzle gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68379-ferrero-puzzle-gewinnspiel-kinder-uberraschung-puzzle-gewinnen",
+      "end": "2026-12-09",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-65864",
+      "title": "AUDIO+stereoplay Leserwahl 2027: Verstärker gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/65864-audio-stereoplay-leserwahl-2027-verstarker-gewinnen",
+      "end": "2027-01-11",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67595",
+      "title": "RADIO PSR verlost 50.000 Euro zum Teilen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67595-radio-psr-verlost-50-000-euro-zum-teilen",
+      "end": "2026-12-15",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68498",
+      "title": "DASDING Gewinnspiel: Reise nach Disneyland Paris für zwei gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68498-dasding-gewinnspiel-reise-nach-disneyland-paris-fur-zwei-gewinnen",
+      "end": "2026-12-11",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68174",
+      "title": "RHEINPFALZ verlost Eintrittsgutscheine für den Ludwigshafener Weihnachtscircus",
+      "url": "https://www.12gewinn.de/gewinnspiel/68174-rheinpfalz-verlost-eintrittsgutscheine-fur-den-ludwigshafener-weihnachtscircus",
+      "end": "2026-11-29",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68529",
+      "title": "Microsoft Rewards Gewinnspiel: 1.000.000 US-Dollar und zwei Mercedes-Benz",
+      "url": "https://www.12gewinn.de/gewinnspiel/68529-microsoft-rewards-gewinnspiel-1-000-000-us-dollar-und-zwei-mercedes-benz",
+      "end": "2027-01-15",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68790",
+      "title": "Weekend Gewinnspiel: Chur-Reise mit Bernina Express und RAUSCH-Sets gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68790-weekend-gewinnspiel-chur-reise-mit-bernina-express-und-rausch-sets-gewinnen",
+      "end": "2026-12-16",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68779",
+      "title": "PC-WELT verlost ZOTAC GeForce RTX 5080 Grafikkarte",
+      "url": "https://www.12gewinn.de/gewinnspiel/68779-pc-welt-verlost-zotac-geforce-rtx-5080-grafikkarte",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-66126",
+      "title": "AUTO BILD Markencheck: zwei Neuwagen im Wert von fast 70.000 Euro gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/66126-auto-bild-markencheck-zwei-neuwagen-im-wert-von-fast-70-000-euro-gewinnen",
+      "end": "2027-02-28",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-58377",
+      "title": "Falken sagt Tanke: Gewinnspiel mit vier BULLS Bikes",
+      "url": "https://www.12gewinn.de/gewinnspiel/58377-falken-sagt-tanke-gewinnspiel-mit-vier-bulls-bikes",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67158",
+      "title": "Ferrero Gewinnspiel: Ferrero Küsschen bei Edeka Nordbayern gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67158-ferrero-gewinnspiel-ferrero-kusschen-bei-edeka-nordbayern-gewinnen",
+      "end": "2026-12-06",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67170",
+      "title": "Kaufland Gewinnspiel: 2× VW ID.3 Elektroauto gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67170-kaufland-gewinnspiel-2x-vw-id-3-elektroauto-gewinnen",
+      "end": "2026-11-29",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68202",
+      "title": "INTERSPAR Gewinnspiel: Wellnesswochenende für zwei gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68202-interspar-gewinnspiel-wellnesswochenende-fur-zwei-gewinnen",
+      "end": "2027-01-09",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68791",
+      "title": "Sagasser Weihnachtsgewinnspiel: Gasgrill, PS5 und Gutscheine gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68791-sagasser-weihnachtsgewinnspiel-gasgrill-ps5-und-gutscheine-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-64001",
+      "title": "Auto Motor Sport Leserwahl BEST CARS 2027: Drei Elektroautos gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/64001-auto-motor-sport-leserwahl-best-cars-2027-drei-elektroautos-gewinnen",
+      "end": "2027-01-14",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68183",
+      "title": "Faber-Castell Malwettbewerb: Künstlerpaket, Familienurlaub und mehr gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68183-faber-castell-malwettbewerb-kunstlerpaket-familienurlaub-und-mehr-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67529",
+      "title": "Technik zu Hause verlost Jura E10 Kaffeevollautomat im Wert von 1.399 Euro",
+      "url": "https://www.12gewinn.de/gewinnspiel/67529-technik-zu-hause-verlost-jura-e10-kaffeevollautomat-im-wert-von-1-399-euro",
+      "end": "2026-12-13",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68553",
+      "title": "Soester Anzeiger Weihnachtsrätsel – Citroën C3 gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68553-soester-anzeiger-weihnachtsratsel-citroen-c3-gewinnen",
+      "end": "2026-12-14",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68776",
+      "title": "Kaufland-Gewinnspiel: zwei viertägige Erlebnisreisen nach Lappland",
+      "url": "https://www.12gewinn.de/gewinnspiel/68776-kaufland-gewinnspiel-zwei-viertagige-erlebnisreisen-nach-lappland",
+      "end": "2026-12-13",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-60762",
+      "title": "Wiesehoff Gewinnspiel: Kinderfahrrad und Fanpakete gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/60762-wiesehoff-gewinnspiel-kinderfahrrad-und-fanpakete-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68023",
+      "title": "Brompton Black Friday Verlosung: VIP-Reise nach London gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68023-brompton-black-friday-verlosung-vip-reise-nach-london-gewinnen",
+      "end": "2026-12-13",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67246",
+      "title": "Homeplaza Gewinnspiel: Apple iPhone 18 Pro gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67246-homeplaza-gewinnspiel-apple-iphone-18-pro-gewinnen",
+      "end": "2026-12-13",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-65311",
+      "title": "AIDA Gewinnspiel – gewinne einen 4.000-Euro-Reisegutschein",
+      "url": "https://www.12gewinn.de/gewinnspiel/65311-aida-gewinnspiel-gewinne-einen-4-000-euro-reisegutschein",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68477",
+      "title": "WDR 4 Weihnachtsbonus: 1.000 Euro EDEKA NORDWEST Gutschein gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68477-wdr-4-weihnachtsbonus-1-000-euro-edeka-nordwest-gutschein-gewinnen",
+      "end": "2026-12-24",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68006",
+      "title": "Zillertal Tourismus Gewinnspiel: THE GREEN Resort-Urlaub und Skipässe gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68006-zillertal-tourismus-gewinnspiel-the-green-resort-urlaub-und-skipasse-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67788",
+      "title": "MANIAC.de verlost Nintendo Switch 2 mit Spielen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67788-maniac-de-verlost-nintendo-switch-2-mit-spielen",
+      "end": "2026-11-28",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67785",
+      "title": "Patriot Weihnachtsgewinnspiel: Fernseher, Mountainbike und Gravel-Bike gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67785-patriot-weihnachtsgewinnspiel-fernseher-mountainbike-und-gravel-bike-gewinnen",
+      "end": "2026-12-15",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-66887",
+      "title": "Klassik Radio Gewinnspiel: Silversea-Mittelmeer-Kreuzfahrt gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/66887-klassik-radio-gewinnspiel-silversea-mittelmeer-kreuzfahrt-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67478",
+      "title": "Finkbeiner Gewinnspiel: 2 VIP-Tickets für VfB Stuttgart Heimspiel",
+      "url": "https://www.12gewinn.de/gewinnspiel/67478-finkbeiner-gewinnspiel-2-vip-tickets-fur-vfb-stuttgart-heimspiel",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67739",
+      "title": "KURIER Black Week Gewinnspiel: Nespresso-Kapselmaschine und weitere Preise gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67739-kurier-black-week-gewinnspiel-nespresso-kapselmaschine-und-weitere-preise-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68612",
+      "title": "Amazon Glücksrad-Game: 2.000-Euro-Gutschein gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68612-amazon-glucksrad-game-2-000-euro-gutschein-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68729",
+      "title": "WeihnachtsWünsche Gewinnspiel: Spielwaren und Kaffeemaschine gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68729-weihnachtswunsche-gewinnspiel-spielwaren-und-kaffeemaschine-gewinnen",
+      "end": "2026-12-13",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-63925",
+      "title": "KANZI Power-Suche: 5.000 Euro und AirPods Pro 3 gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/63925-kanzi-power-suche-5-000-euro-und-airpods-pro-3-gewinnen",
+      "end": "2026-11-28",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-62593",
+      "title": "Heumilch Gewinnspiel: 3 KitchenAid Küchenmaschinen gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/62593-heumilch-gewinnspiel-3-kitchenaid-kuchenmaschinen-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-58385",
+      "title": "Microsoft Rewards Gewinnspiel: Xbox Series X gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/58385-microsoft-rewards-gewinnspiel-xbox-series-x-gewinnen",
+      "end": "2027-09-01",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68683",
+      "title": "Guinness Weihnachtsgewinnspiel: 100 GUINNESS Duffle Bags gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68683-guinness-weihnachtsgewinnspiel-100-guinness-duffle-bags-gewinnen",
+      "end": "2026-11-29",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67577",
+      "title": "Gilmore Car Museum verlost Corvette Stingray 1965 oder 100.000 US-Dollar",
+      "url": "https://www.12gewinn.de/gewinnspiel/67577-gilmore-car-museum-verlost-corvette-stingray-1965-oder-100-000-us-dollar",
+      "end": "2026-12-20",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68754",
+      "title": "FARO Shopping Gewinnspiel: Reiseprämie im Wert von 3.000 € gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68754-faro-shopping-gewinnspiel-reisepramie-im-wert-von-3-000-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68689",
+      "title": "Secret Escapes Black Friday Gewinnspiel: 1.000 EUR Reiseguthaben gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68689-secret-escapes-black-friday-gewinnspiel-1-000-eur-reiseguthaben-gewinnen",
+      "end": "2026-12-02",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67931",
+      "title": "Aurimentum Goldquiz: 1-Gramm-Goldbarren gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67931-aurimentum-goldquiz-1-gramm-goldbarren-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68775",
+      "title": "Klassik Radio Gewinnspiel: Mittelmeer-Kreuzfahrt für zwei gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68775-klassik-radio-gewinnspiel-mittelmeer-kreuzfahrt-fur-zwei-gewinnen",
+      "end": "2026-12-13",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-58700",
+      "title": "DVAG Gewinnspiel: E-Bike, iPhones und Wellness-Wochenenden gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/58700-dvag-gewinnspiel-e-bike-iphones-und-wellness-wochenenden-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-65975",
+      "title": "Wohnmobil-Gewinnspiel bei Crabstone: Luxus-Wohnmobil gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/65975-wohnmobil-gewinnspiel-bei-crabstone-luxus-wohnmobil-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-65845",
+      "title": "EWE Gewinnspiel: iPhone 18 Pro mit 256 GB gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/65845-ewe-gewinnspiel-iphone-18-pro-mit-256-gb-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68033",
+      "title": "Radio Hamburg: Centergutscheine im Wert von 1.800 Euro gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68033-radio-hamburg-centergutscheine-im-wert-von-1-800-euro-gewinnen",
+      "end": "2026-11-28",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68620",
+      "title": "Wandkalender 2027 Gewinnspiel bei Hendrik Dekkers: 50 Kalender gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68620-wandkalender-2027-gewinnspiel-bei-hendrik-dekkers-50-kalender-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68636",
+      "title": "Moviebreak Nikolaus-Gewinnspiel: Nintendo-Spielepaket gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68636-moviebreak-nikolaus-gewinnspiel-nintendo-spielepaket-gewinnen",
+      "end": "2026-12-06",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-38373",
+      "title": "Stadt Bad Mergentheim Gewinnspiel: Hotelübernachtung gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/38373-stadt-bad-mergentheim-gewinnspiel-hotelubernachtung-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68179",
+      "title": "ENERGY Gewinnspiel: Wocheneinkauf-Gutschein bei Denns BioMarkt gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68179-energy-gewinnspiel-wocheneinkauf-gutschein-bei-denns-biomarkt-gewinnen",
+      "end": "2026-12-19",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67777",
+      "title": "Lavazza Gewinnspiel: drei Assoluta Kaffeevollautomaten plus Espresso-Maestro-Bohnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67777-lavazza-gewinnspiel-drei-assoluta-kaffeevollautomaten-plus-espresso-maestro-bohnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68756",
+      "title": "Homeplaza Gewinnspiel: Apple AirPods Pro 3 gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68756-homeplaza-gewinnspiel-apple-airpods-pro-3-gewinnen",
+      "end": "2027-01-08",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68764",
+      "title": "Almdudler Rätselgaudi Gewinnspiel: Dudel-Paket mit Comic und Kuscheldecke gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68764-almdudler-ratselgaudi-gewinnspiel-dudel-paket-mit-comic-und-kuscheldecke-gewinnen",
+      "end": "2027-01-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-61970",
+      "title": "dein-gewinnspiel.ch Gewinnspiel: CHF-1000-IKEA-Gutschein, Apple Watch und Reisen gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/61970-dein-gewinnspiel-ch-gewinnspiel-chf-1000-ikea-gutschein-apple-watch-und-reisen-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-65934",
+      "title": "Müller verlost eine Reise für bis zu 4 Personen nach Disneyland Paris",
+      "url": "https://www.12gewinn.de/gewinnspiel/65934-muller-verlost-eine-reise-fur-bis-zu-4-personen-nach-disneyland-paris",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-65607",
+      "title": "Couch Gewinnspiel: Kaffeevollautomat mit Farmkaffee im Wert von 410 € gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/65607-couch-gewinnspiel-kaffeevollautomat-mit-farmkaffee-im-wert-von-410-gewinnen",
+      "end": "2026-11-29",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68215",
+      "title": "Samsung SmartThings Registrierung: SmartHome-Paket gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68215-samsung-smartthings-registrierung-smarthome-paket-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-64674",
+      "title": "Amigo Wintergewinnspiel: Familienurlaub im Familotel gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/64674-amigo-wintergewinnspiel-familienurlaub-im-familotel-gewinnen",
+      "end": "2026-12-21",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67693",
+      "title": "TeeFee Gewinnspiel: iPhone 17 Pro gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67693-teefee-gewinnspiel-iphone-17-pro-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-66888",
+      "title": "Stadtwerke Kiel Gewinnspiel: 4.000-Euro-E-Bike-Gutschein gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/66888-stadtwerke-kiel-gewinnspiel-4-000-euro-e-bike-gutschein-gewinnen",
+      "end": "2026-12-16",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68712",
+      "title": "Amazon Black-Friday-Glücksrad: 10 Gutscheine zu 2.000 Euro gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68712-amazon-black-friday-glucksrad-10-gutscheine-zu-2-000-euro-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68211",
+      "title": "Funke verlost fünf Netto-Einkaufsgutscheine à 50 Euro",
+      "url": "https://www.12gewinn.de/gewinnspiel/68211-funke-verlost-funf-netto-einkaufsgutscheine-a-50-euro",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68770",
+      "title": "Krauß Event Gewinnspiel: VIP-Tickets für Classics unter Sternen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68770-krauss-event-gewinnspiel-vip-tickets-fur-classics-unter-sternen",
+      "end": "2026-11-29",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68625",
+      "title": "Bioland Gewinnspiel: Insektenfanpaket Schmetterling gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68625-bioland-gewinnspiel-insektenfanpaket-schmetterling-gewinnen",
+      "end": "2027-01-08",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68516",
+      "title": "TV Movie verlost Tchibo Gutschein im Wert von 100 Euro",
+      "url": "https://www.12gewinn.de/gewinnspiel/68516-tv-movie-verlost-tchibo-gutschein-im-wert-von-100-euro",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68074",
+      "title": "Octopus Energy Octo City Gewinnspiel: Elektroauto-Wochenende gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68074-octopus-energy-octo-city-gewinnspiel-elektroauto-wochenende-gewinnen",
+      "end": "2026-12-13",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68503",
+      "title": "Canson Gewinnspiel: Künstlerbedarf-Paket im Wert von 300 Euro gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68503-canson-gewinnspiel-kunstlerbedarf-paket-im-wert-von-300-euro-gewinnen",
+      "end": "2026-12-06",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-56712",
+      "title": "ERGO Gewinnspiel: Yamaha MT‑07 zu gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/56712-ergo-gewinnspiel-yamaha-mt-07-zu-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68036",
+      "title": "Element Gewinnspiel: 1.000-€-Gutschein gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68036-element-gewinnspiel-1-000-gutschein-gewinnen",
+      "end": "2027-03-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67251",
+      "title": "Reiseplaza Gewinnspiel: Apple Mac mini M5 Pro gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67251-reiseplaza-gewinnspiel-apple-mac-mini-m5-pro-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-64905",
+      "title": "KAWAI Hamburg verlost 200-Euro-Gutschein, Kopfhörer und Pflegesets",
+      "url": "https://www.12gewinn.de/gewinnspiel/64905-kawai-hamburg-verlost-200-euro-gutschein-kopfhorer-und-pflegesets",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68065",
+      "title": "Efteling Gewinnspiel: 6 Tickets für Winter Efteling gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68065-efteling-gewinnspiel-6-tickets-fur-winter-efteling-gewinnen",
+      "end": "2026-12-06",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68180",
+      "title": "AOK Baden-Württemberg: Wellnessreise in die Schweiz gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68180-aok-baden-wurttemberg-wellnessreise-in-die-schweiz-gewinnen",
+      "end": "2027-01-28",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-66440",
+      "title": "famila Gewinnspiel: Sonos Arc Ultra Soundbar gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/66440-famila-gewinnspiel-sonos-arc-ultra-soundbar-gewinnen",
+      "end": "2026-11-28",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-61708",
+      "title": "CARELINE verlost 3 Küchengutscheine im Gesamtwert von 20.000 Euro",
+      "url": "https://www.12gewinn.de/gewinnspiel/61708-careline-verlost-3-kuchengutscheine-im-gesamtwert-von-20-000-euro",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68710",
+      "title": "Morgenpost-Weihnachtsgewinnspiel: LOTTO-Schein für 558,85 Euro gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68710-morgenpost-weihnachtsgewinnspiel-lotto-schein-fur-558-85-euro-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68597",
+      "title": "Brigitte-Gewinnspiel: Familienurlaub im Familux Resort Oberjoch gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68597-brigitte-gewinnspiel-familienurlaub-im-familux-resort-oberjoch-gewinnen",
+      "end": "2026-12-25",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-61338",
+      "title": "Twinner Gewinnspiel: Elektro-Zweirad gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/61338-twinner-gewinnspiel-elektro-zweirad-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68335",
+      "title": "O2 Priority Gewinnspiel: tolino vision color eReader gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68335-o2-priority-gewinnspiel-tolino-vision-color-ereader-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68624",
+      "title": "AI.OnAir Gewinnspiel: Kopfhörer und ein Jahr Artist-Tarif gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68624-ai-onair-gewinnspiel-kopfhorer-und-ein-jahr-artist-tarif-gewinnen",
+      "end": "2026-12-16",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68696",
+      "title": "Hugo Frosch Gewinnspiel: BLACK WEEK-Wärme-Set gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68696-hugo-frosch-gewinnspiel-black-week-warme-set-gewinnen",
+      "end": "2026-11-29",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67756",
+      "title": "Salzburg24 Christkindlmarkt-Gewinnspiel: Saisonkarten, Führungen und Gutscheine gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67756-salzburg24-christkindlmarkt-gewinnspiel-saisonkarten-fuhrungen-und-gutscheine-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67268",
+      "title": "SWR4 Hit-Marathon: 4 Digitalradios gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67268-swr4-hit-marathon-4-digitalradios-gewinnen",
+      "end": "2026-11-28",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67780",
+      "title": "PC Welt verlost ZOTAC GeForce RTX 5080 Grafikkarte",
+      "url": "https://www.12gewinn.de/gewinnspiel/67780-pc-welt-verlost-zotac-geforce-rtx-5080-grafikkarte",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67226",
+      "title": "Enkelkind.de verlost 3 Doro Aurora Smartphones",
+      "url": "https://www.12gewinn.de/gewinnspiel/67226-enkelkind-de-verlost-3-doro-aurora-smartphones",
+      "end": "2026-11-29",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-63730",
+      "title": "Hitradio antenne 1 Gewinnspiel 2026: iPhone 18 Pro",
+      "url": "https://www.12gewinn.de/gewinnspiel/63730-hitradio-antenne-1-gewinnspiel-2026-iphone-18-pro",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68702",
+      "title": "Juwelo Gewinnspiel: Opal-Silbercollier im Wert von 249 Euro gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68702-juwelo-gewinnspiel-opal-silbercollier-im-wert-von-249-euro-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-65384",
+      "title": "Cycle Collective verlost FARA F/Road Rennrad",
+      "url": "https://www.12gewinn.de/gewinnspiel/65384-cycle-collective-verlost-fara-f-road-rennrad",
+      "end": "2026-12-04",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-44488",
+      "title": "REWE Gewinnspiel: 100 Einkaufsgutscheine zu je 25 Euro",
+      "url": "https://www.12gewinn.de/gewinnspiel/44488-rewe-gewinnspiel-100-einkaufsgutscheine-zu-je-25-euro",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68769",
+      "title": "Climax Magazine Adventskalender-Gewinnspiel: Kletter- und Outdoor-Ausrüstung gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68769-climax-magazine-adventskalender-gewinnspiel-kletter-und-outdoor-ausrustung-gewinnen",
+      "end": "2026-12-24",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68345",
+      "title": "Mondo Möbel Gewinnspiel: 3 Plaid Savia gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68345-mondo-mobel-gewinnspiel-3-plaid-savia-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-66151",
+      "title": "Crabstone Gewinnspiel: Tesla Model 3 Performance gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/66151-crabstone-gewinnspiel-tesla-model-3-performance-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-39340",
+      "title": "Quicksilver Gewinnspiel: VIP-Urlaubspaket gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/39340-quicksilver-gewinnspiel-vip-urlaubspaket-gewinnen",
+      "end": "2026-11-29",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68631",
+      "title": "Suppligator Ninja Winter-Diner Gewinnspiel: Eismaschine und Küchengeräte gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68631-suppligator-ninja-winter-diner-gewinnspiel-eismaschine-und-kuchengerate-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67742",
+      "title": "NDR 1 Radio MV Urlaubswochen: 4 Reisegutscheine über 3.000 Euro gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67742-ndr-1-radio-mv-urlaubswochen-4-reisegutscheine-uber-3-000-euro-gewinnen",
+      "end": "2026-12-11",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-64908",
+      "title": "connect professional: Gewinnspiel – Acer Notebook TravelMate P6 gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/64908-connect-professional-gewinnspiel-acer-notebook-travelmate-p6-gewinnen",
+      "end": "2027-02-28",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-66164",
+      "title": "Bosch My Insurance Gewinnspiel: Bosch Saugroboter und Haushaltsgeräte gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/66164-bosch-my-insurance-gewinnspiel-bosch-saugroboter-und-haushaltsgerate-gewinnen",
+      "end": "2026-12-05",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68360",
+      "title": "BOXEN1 Gewinnspiel: Kinokarten-Pakete zum Film I Play Rocky",
+      "url": "https://www.12gewinn.de/gewinnspiel/68360-boxen1-gewinnspiel-kinokarten-pakete-zum-film-i-play-rocky",
+      "end": "2026-12-06",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-61714",
+      "title": "SWICA Gewinnspiel: JURA Kaffeevollautomat und Wellnessreise gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/61714-swica-gewinnspiel-jura-kaffeevollautomat-und-wellnessreise-gewinnen",
+      "end": "2026-12-15",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68000",
+      "title": "Hallo München: Ninja CRISPi DualZone Air Fryer gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68000-hallo-munchen-ninja-crispi-dualzone-air-fryer-gewinnen",
+      "end": "2026-12-01",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-65063",
+      "title": "Microsoft Gewinnspiel: Surface Laptop 13,8 Zoll mit 365-Abo gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/65063-microsoft-gewinnspiel-surface-laptop-13-8-zoll-mit-365-abo-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68515",
+      "title": "Gewinnspiel: TVdirekt verlost 5 MARVEL Pocket POP! Adventskalender von Funko",
+      "url": "https://www.12gewinn.de/gewinnspiel/68515-gewinnspiel-tvdirekt-verlost-5-marvel-pocket-pop-adventskalender-von-funko",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68467",
+      "title": "Heute Ansage Gewinnspiel – 5 Skipass-Pakete für den Semmering gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68467-heute-ansage-gewinnspiel-5-skipass-pakete-fur-den-semmering-gewinnen",
+      "end": "2026-11-28",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-67598",
+      "title": "Charivari Gewinnspiel: 500-Euro-Gutschein und Tickets fürs Snow Festival Flachau",
+      "url": "https://www.12gewinn.de/gewinnspiel/67598-charivari-gewinnspiel-500-euro-gutschein-und-tickets-furs-snow-festival-flachau",
+      "end": "2026-11-28",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68334",
+      "title": "Berliner Morgenpost Club: 100 € Aral-Gutschein gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68334-berliner-morgenpost-club-100-aral-gutschein-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68060",
+      "title": "e-fellows.net Campus-Rallye: 300-Euro-Amazon-Gutschein gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68060-e-fellows-net-campus-rallye-300-euro-amazon-gutschein-gewinnen",
+      "end": "2026-11-29",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68011",
+      "title": "Prisma-Gewinnspiel: Aachener Spezialitäten-Truhen gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68011-prisma-gewinnspiel-aachener-spezialitaten-truhen-gewinnen",
+      "end": "2026-12-04",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "gsc-3662",
@@ -1719,7 +2856,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-3907",
@@ -1729,7 +2867,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-3869",
@@ -1739,7 +2878,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1318",
@@ -1749,7 +2889,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1939",
@@ -1759,7 +2900,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-3410",
@@ -1769,7 +2911,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-3687",
@@ -1779,7 +2922,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-3859",
@@ -1789,7 +2933,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1305",
@@ -1799,7 +2944,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1306",
@@ -1809,7 +2955,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1307",
@@ -1819,7 +2966,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1308",
@@ -1829,7 +2977,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-3914",
@@ -1839,7 +2988,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-844",
@@ -1849,7 +2999,8 @@
       "daily": true,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-3331",
@@ -1859,7 +3010,8 @@
       "daily": true,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1895",
@@ -1869,7 +3021,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-3250",
@@ -1879,7 +3032,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-1563",
@@ -1889,7 +3043,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-2705",
@@ -1899,7 +3054,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-2708",
@@ -1909,7 +3065,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-446",
@@ -1919,7 +3076,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-581",
@@ -1929,7 +3087,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-28"
     },
     {
       "id": "gsc-771",
