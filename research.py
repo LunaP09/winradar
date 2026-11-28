@@ -148,6 +148,40 @@ def enrich_twelve(items,now,old):
   except Exception as e: print("12Gewinn detail:",type(e).__name__)
   time.sleep(1)
 
+def advent_table(now):
+ import hashlib
+ source="https://www.gute-adventskalender.de/adventskalender-gewinnspiele/"
+ robots=urllib.robotparser.RobotFileParser(); robots.set_url(urllib.parse.urljoin(source,"/robots.txt")); robots.parse(get(robots.url).splitlines())
+ if not robots.can_fetch(AGENT,source): return []
+ class Rows(HTMLParser):
+  def __init__(self): super().__init__(); self.rows=[]; self.row=None; self.cell=None
+  def handle_starttag(self,t,a):
+   if t=="tr": self.row=[]
+   if t=="td" and self.row is not None: self.cell=["",[]]
+   if t=="a" and self.cell is not None: self.cell[1].append(dict(a).get("href",""))
+  def handle_data(self,t):
+   if self.cell is not None: self.cell[0]+=t+" "
+  def handle_endtag(self,t):
+   if t=="td" and self.cell is not None and self.row is not None: self.row.append(self.cell); self.cell=None
+   if t=="tr" and self.row is not None: self.rows.append(self.row); self.row=None
+ p=Rows(); p.feed(get(source)); out=[]
+ for row in p.rows:
+  if len(row)<5: continue
+  title=row[0][0].strip(); period=row[1][0]; method=row[3][0]
+  dates=re.findall(r"(\d{1,2})\s*\.\s*(\d{1,2})\s*\.",period)
+  if len(dates)<2 or "2026" not in period or not title: continue
+  if re.search(r"kaufpflicht|mit kauf|kassenbon|pflicht.*newsletter|markieren|teilen|folgen",method,re.I): continue
+  try:
+   start=datetime.date(2026,int(dates[0][1]),int(dates[0][0])); end=datetime.date(2026,int(dates[-1][1]),int(dates[-1][0]))
+  except ValueError: continue
+  if not start<=now.date()<=end: continue
+  links=[urllib.parse.urljoin(source,u) for cell in row[-2:] for u in cell[1]]
+  links=[u for u in links if urllib.parse.urlsplit(u).scheme=="https" and urllib.parse.urlsplit(u).hostname not in (None,"www.gute-adventskalender.de","gute-adventskalender.de")]
+  if not links: continue
+  u=links[0]; ident="gad-"+hashlib.sha256(u.encode()).hexdigest()[:20]
+  out.append(dict(id=ident,title=title,url=u,end=end.isoformat(),daily=bool(re.search(r"täglich",method,re.I)),source=source,needsReview=True,review="Adventskalender-Verzeichnis: Teilnahmebedingungen und Wohnsitz beim Veranstalter prüfen"))
+ print("Advent table candidates:",len(out)); return out
+
 if __name__=="__main__":
  robots=urllib.robotparser.RobotFileParser(); robots.set_url(urllib.parse.urljoin(SOURCE,"/robots.txt")); robots.parse(get(robots.url).splitlines())
  if not robots.can_fetch(AGENT,SOURCE): raise RuntimeError("Source disallows crawling")
@@ -165,4 +199,8 @@ if __name__=="__main__":
  except Exception as e: print("12Gewinn source unavailable:",type(e).__name__,str(e))
  try: enrich_twelve(manual,now,old["items"])
  except Exception as e: print("Detail enrichment unavailable:",type(e).__name__)
+ try:
+  advent=advent_table(now)
+  if advent: manual=[x for x in manual if not x.get("id","").startswith("gad-")]+advent
+ except Exception as e: print("Advent table unavailable:",type(e).__name__,str(e))
  path.write_text(json.dumps({"updated":now.isoformat(),"items":manual+items},ensure_ascii=False,indent=2))
