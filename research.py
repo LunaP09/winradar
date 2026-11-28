@@ -112,7 +112,7 @@ def twelve(now):
    if not re.search(r"details|teilnahme",label,re.I): continue
    block=body[last:pos]; headings=[h for offset,h in p.headings if last<offset<=pos]; last=pos
    dates=re.findall(r"Einsendeschluss\s*(\d{2}\.\d{2}\.\d{4})",block)
-   if not dates or re.search(r"nur mit Kauf|Kaufpflicht|Social-Pflicht|Newsletter-Pflicht|Pflicht-Follow",block,re.I): continue
+   if not dates or re.search(r"nur mit Kauf|Kaufpflicht|Newsletter-Pflicht|Pflicht-Follow",block,re.I): continue
    end=datetime.datetime.strptime(dates[-1],"%d.%m.%Y").date()
    if end<now.date(): continue
    lines=[" ".join(x.split()) for x in block.splitlines() if x.strip()]
@@ -123,6 +123,9 @@ def twelve(now):
    for label,key in (("Veranstalter","organizer"),("Hauptgewinn","prize"),("Gewinnwert","prizeValue")):
     match=re.search(r"(?:^|\\n)\\s*"+label+r"\\s*[:]?\\s*([^\\n]+)",block,re.I)
     if match and match[1].strip(): out[ident][key]=match[1].strip()[:250]
+    else:
+     m=re.search(r"(?:^|\\n)\\s*"+label+r"\\s*\\n+\\s*([^\\n]+)",block,re.I)
+     if m: out[ident][key]=m[1].strip()[:250]
  print("12Gewinn candidates:",len(out))
  return list(out.values())
 
@@ -134,8 +137,8 @@ def enrich_twelve(items,now,old):
  for x in items:
   if not x.get("id","").startswith("12g-"): continue
   prev=prior.get(x["id"],{})
-  if prev.get("detailChecked")==now.date().isoformat() and prev.get("detailSchema")==2:
-   for k in ("detailSchema","detailChecked","directUrl","answer","answerSource","review","daily","prize","organizer"):
+  if prev.get("detailChecked")==now.date().isoformat() and prev.get("detailSchema")==3:
+   for k in ("detailSchema","detailChecked","directUrl","answer","answerSource","review","daily","prize","organizer","prizeValue","excluded"):
     if k in prev: x[k]=prev[k]
    continue
   if checked>=20 or not robots.can_fetch(AGENT,x["url"]): continue
@@ -143,13 +146,17 @@ def enrich_twelve(items,now,old):
   try:
    html=get(x["url"]); p=AnswerPage(); p.feed(html)
    body=" ".join(" ".join(p.parts).split())
-   x["detailChecked"]=now.date().isoformat(); x["detailSchema"]=2
+   x["detailChecked"]=now.date().isoformat(); x["detailSchema"]=3
    lines=[" ".join(v.split()) for v in "".join(p.parts).splitlines() if v.strip()]
-   for line in lines:
+   for j,line in enumerate(lines):
+    if line in ("Veranstalter","Gewinnwert","Hauptgewinn") and j+1<len(lines):
+     x[{"Veranstalter":"organizer","Gewinnwert":"prizeValue","Hauptgewinn":"prize"}[line]]=lines[j+1][:250]
     m=re.fullmatch(r"(?:Gewinn|Gewinne|Hauptgewinn|Preis|Veranstalter|Anbieter)\s*:\s*(.{3,250})",line,re.I)
     if m:
      key="organizer" if re.match(r"Veranstalter|Anbieter",line,re.I) else "prize"
      x.setdefault(key,m[1])
+   if re.search(r"nur mit Kauf|Kauf erforderlich|Kaufbeleg (?:hochladen|einsenden)|Newsletter-Pflicht|Pflicht-Follow|Freunde markieren|Story teilen",body,re.I) and not re.search(r"Teilnahme ohne Newsletter-Abo, Pflicht-Follow, Kauf",body):
+    x["excluded"]=True
    if "Teilnahme ohne Newsletter-Abo, Pflicht-Follow, Kauf und Anmeldung" in body: x["review"]="Quelle meldet keine Kauf-, Newsletter-, Follow- oder Anmeldepflicht; Wohnsitz noch prüfen"
    for href,label in p.links:
     if not re.search(r"jetzt kostenlos teilnehmen|direkt zum veranstalter",label,re.I): continue
@@ -216,4 +223,5 @@ if __name__=="__main__":
   advent=advent_table(now)
   if advent: manual=[x for x in manual if not x.get("id","").startswith("gad-")]+advent
  except Exception as e: print("Advent table unavailable:",type(e).__name__,str(e))
+ manual=[x for x in manual if not x.get("excluded")]
  path.write_text(json.dumps({"updated":now.isoformat(),"items":manual+items},ensure_ascii=False,indent=2))
