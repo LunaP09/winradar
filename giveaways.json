@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T00:00:10.339327+01:00",
+  "updated": "2026-11-29T00:59:48.511142+01:00",
   "items": [
     {
       "title": "Gaumenfreundin – Raclette-Paket",
@@ -28,8 +28,8 @@
       "organizer": "Web.de",
       "prize": "Geldgewinn",
       "prizeValue": "305.559 €",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
     },
     {
       "id": "12g-65017",
@@ -44,8 +44,8 @@
       "prize": "Smartphone",
       "prizeValue": "1.449 €",
       "directUrl": "https://start.ergo.de/altersvorsorge-reform",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
     },
     {
       "id": "12g-67130",
@@ -60,8 +60,8 @@
       "prize": "Spielkonsole",
       "prizeValue": "3.010 €",
       "directUrl": "https://www.ferrero-handzettel.de/rewe-ferrero-blackweeks",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
     },
     {
       "id": "12g-67737",
@@ -76,8 +76,8 @@
       "prize": "Auto",
       "prizeValue": "101.145 €",
       "directUrl": "https://www.doppelte-freude-rewe.de/",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
     },
     {
       "id": "12g-65040",
@@ -92,8 +92,8 @@
       "prize": "Elektroauto",
       "directUrl": "https://www.aldiventskalender.de/nord",
       "prizeValue": "400.000 €",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
     },
     {
       "id": "12g-63165",
@@ -108,24 +108,8 @@
       "prize": "Konsole",
       "prizeValue": "750 €",
       "directUrl": "https://gleam.io/giveaways/gB6Mc",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
-    },
-    {
-      "id": "12g-68598",
-      "title": "Amazon Black-Friday-Gewinnspiel: 2.000-Euro-Gutschein pro Gewinner",
-      "url": "https://www.12gewinn.de/gewinnspiel/68598-amazon-black-friday-gewinnspiel-2-000-euro-gutschein-pro-gewinner",
-      "end": "2026-11-30",
-      "daily": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "MLP",
-      "prize": "Amazon-Gutschein",
-      "prizeValue": "2.480 €",
-      "directUrl": "https://www.pcwelt.de/article/3298571/amazon-black-friday-gewinnspiel-gluecksrad-2000-euro-gutscheine.html",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
     },
     {
       "id": "12g-67412",
@@ -140,8 +124,24 @@
       "prize": "Spielkonsole",
       "prizeValue": "3.010 €",
       "directUrl": "https://www.gq-magazin.de/artikel/gamers-deserve-a-deal-uber-eats-verlost-eine-playstation-5",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
+    },
+    {
+      "id": "12g-68598",
+      "title": "Amazon Black-Friday-Gewinnspiel: 2.000-Euro-Gutschein pro Gewinner",
+      "url": "https://www.12gewinn.de/gewinnspiel/68598-amazon-black-friday-gewinnspiel-2-000-euro-gutschein-pro-gewinner",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "organizer": "MLP",
+      "prize": "Amazon-Gutschein",
+      "prizeValue": "2.480 €",
+      "directUrl": "https://www.pcwelt.de/article/3298571/amazon-black-friday-gewinnspiel-gluecksrad-2000-euro-gutscheine.html",
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
     },
     {
       "id": "12g-65680",
@@ -156,8 +156,8 @@
       "prize": "Geldgewinn",
       "prizeValue": "100.000 €",
       "directUrl": "https://rewards.bing.com/sweeps/promotion?mkt=de-DE",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
     },
     {
       "id": "12g-67815",
@@ -172,8 +172,8 @@
       "prize": "Smartphone",
       "prizeValue": "1.878 €",
       "directUrl": "https://tarife.mediamarkt.de/gewinnspiel-blacknovember/",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
     },
     {
       "id": "12g-67633",
@@ -188,24 +188,8 @@
       "prize": "Spielkonsole",
       "prizeValue": "3.010 €",
       "directUrl": "https://www.avermedia.com/event/best-game-capture-card/de/",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
-    },
-    {
-      "id": "12g-68697",
-      "title": "StadtLandMama verlost drei Nintendo Switch 2 Konsolen",
-      "url": "https://www.12gewinn.de/gewinnspiel/68697-stadtlandmama-verlost-drei-nintendo-switch-2-konsolen",
-      "end": "2026-11-30",
-      "daily": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "Weberei Pahl",
-      "prize": "Spielkonsole",
-      "prizeValue": "3.010 €",
-      "directUrl": "https://www.stadtlandmama.de/content/just-dance-party-modus",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
     },
     {
       "id": "12g-67257",
@@ -220,8 +204,8 @@
       "prize": "Laptop",
       "prizeValue": "1.798 €",
       "directUrl": "https://bestware.com/pages/gewinnspiel",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
     },
     {
       "id": "12g-67587",
@@ -236,8 +220,24 @@
       "prize": "Geldgewinn",
       "prizeValue": "100.000 €",
       "directUrl": "https://gewinnspiel.gmx.net/",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
+    },
+    {
+      "id": "12g-68697",
+      "title": "StadtLandMama verlost drei Nintendo Switch 2 Konsolen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68697-stadtlandmama-verlost-drei-nintendo-switch-2-konsolen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "organizer": "Weberei Pahl",
+      "prize": "Spielkonsole",
+      "prizeValue": "3.010 €",
+      "directUrl": "https://www.stadtlandmama.de/content/just-dance-party-modus",
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
     },
     {
       "id": "12g-68008",
@@ -252,8 +252,8 @@
       "prize": "Auto",
       "prizeValue": "1.011.000 €",
       "directUrl": "https://www.mobile.de/lp/purple-week",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
     },
     {
       "id": "12g-68207",
@@ -268,8 +268,8 @@
       "prize": "Gutschein",
       "prizeValue": "10.000 €",
       "directUrl": "https://hptotosamsung.com/de/smartthings/",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
     },
     {
       "id": "12g-68560",
@@ -284,8 +284,8 @@
       "prize": "Fernseher",
       "prizeValue": "999 €",
       "directUrl": "https://www.spektr-apps.com/spektr/",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
     },
     {
       "id": "12g-68589",
@@ -300,8 +300,8 @@
       "prize": "Tagesgewinne",
       "prizeValue": "120.000 €",
       "directUrl": "https://www.computerbild.de/artikel/cb-News-Internet-Adventskalender-Gewinnspiel-2026-12-21-smarte-Technikpreise-gewinnen-42444493.html",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
     },
     {
       "id": "12g-68757",
@@ -316,8 +316,8 @@
       "prize": "Reise",
       "prizeValue": "1.400 €",
       "directUrl": "https://reisenexclusiv.com/gewinnspiel-hotel-jungbrunn-tannheimer-tal/",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
     },
     {
       "id": "12g-68279",
@@ -332,8 +332,8 @@
       "prize": "Geldgewinn",
       "prizeValue": "100.000 €",
       "directUrl": "https://gewinnspiel.web.de/",
-      "detailChecked": "2026-11-29",
-      "detailSchema": 4
+      "detailSchema": 4,
+      "detailChecked": "2026-11-29"
     },
     {
       "id": "12g-65371",
@@ -344,10 +344,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "Club386",
+      "organizer": "Hardwaredealz",
       "prize": "Gaming-Bundle",
-      "prizeValue": "1.080 €",
-      "directUrl": "https://www.club386.com/win-sapphire-gaming-bundle/"
+      "prizeValue": "400 €",
+      "directUrl": "https://www.club386.com/win-sapphire-gaming-bundle/",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4
     },
     {
       "id": "12g-68699",
@@ -358,10 +360,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "HardwareDealz",
-      "prize": "Gaming-PC",
-      "prizeValue": "2.200 €",
-      "directUrl": "https://www.hardwaredealz.com/giveaways/gewinne-einen-cooler-master-airflow-gaming-pc-mit-rtx-5080"
+      "organizer": "Hardwaredealz",
+      "prize": "Gaming-Bundle",
+      "prizeValue": "400 €",
+      "directUrl": "https://www.hardwaredealz.com/giveaways/gewinne-einen-cooler-master-airflow-gaming-pc-mit-rtx-5080",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4
     },
     {
       "id": "12g-68798",
@@ -372,10 +376,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "Amazon",
+      "organizer": "MLP",
       "prize": "Amazon-Gutschein",
-      "prizeValue": "20.000 €",
-      "directUrl": "https://mein-mmo.de/amazon-essentials-bis-zu-2-000-euro-fuer-eure-alltagsprodukte/"
+      "prizeValue": "2.480 €",
+      "directUrl": "https://mein-mmo.de/amazon-essentials-bis-zu-2-000-euro-fuer-eure-alltagsprodukte/",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4
     },
     {
       "id": "12g-59847",
@@ -386,9 +392,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "E.ON",
-      "prize": "Notebook",
-      "prizeValue": "40.795 €"
+      "organizer": "ERGO",
+      "prize": "Smartphone",
+      "prizeValue": "31.980 €",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4,
+      "directUrl": "https://www.eon.de/de/pk/landingpage/gewinnspiel/kombigewinnspiel.html"
     },
     {
       "id": "12g-65397",
@@ -399,9 +408,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "Kinowetter",
+      "organizer": "Weberei Pahl",
       "prize": "Spielkonsole",
-      "prizeValue": "530 €"
+      "prizeValue": "3.010 €",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4,
+      "directUrl": "https://www.kinowetter.de/gewinnspiele/20230900/gewinne-von-nintendo-/"
     },
     {
       "id": "12g-68828",
@@ -412,8 +424,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "handball.net",
-      "prize": "Tagesgewinne"
+      "organizer": "Harzer Tourismusverband",
+      "prize": "Tagesgewinne",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4,
+      "prizeValue": "120.000 €",
+      "directUrl": "https://www.handball.net/news/11223/handball-net-adventskranz-2026-exklusive-preise-gewinnen"
     },
     {
       "id": "12g-68726",
@@ -424,9 +440,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "Seafood from Norway",
+      "organizer": "VfL Wolfsburg",
       "prize": "Trikot",
-      "prizeValue": "2.460 €"
+      "prizeValue": "150 €",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4,
+      "directUrl": "https://www.fischausnorwegen.de/footer/teilnahmebedingungen-gewinnspiel/"
     },
     {
       "id": "12g-68799",
@@ -437,9 +456,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "handball.net",
+      "organizer": "Wochenspiegel Online",
       "prize": "VIP-Tickets",
-      "prizeValue": "660 €"
+      "prizeValue": "110 €",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4,
+      "directUrl": "https://www.handball.net/news/11224/teilnahmebedingungen-handball-net-adventskranz-2026"
     },
     {
       "id": "12g-68739",
@@ -450,9 +472,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "DRK-Kreisverband Jena-Eisenberg-Stadtroda",
-      "prize": "Weihnachtsset",
-      "prizeValue": "100 €"
+      "organizer": "Bauzentrum Kömpf",
+      "prize": "Tagesgewinne",
+      "prizeValue": "27.000 €",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4,
+      "directUrl": "https://www.drk-jena.de/start/karriere-aktuelles/aktuelles/teilnahmebedingungen-gewinnspiel-tuerchen-auf-im-advent-2026.html"
     },
     {
       "id": "12g-68738",
@@ -464,8 +489,27 @@
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "organizer": "Rindchen",
-      "prize": "Weinabo",
-      "prizeValue": "1.116 €"
+      "prize": "Weingutschein",
+      "prizeValue": "500 €",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4,
+      "directUrl": "https://www.rindchen.de/angebote/angebote/advents-gewinnspiel/"
+    },
+    {
+      "id": "12g-68854",
+      "title": "Welt Adventskalender: Adventsrätsel mit Flusskreuzfahrt gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68854-welt-adventskalender-adventsratsel-mit-flusskreuzfahrt-gewinnen",
+      "end": "2026-12-06",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "organizer": "DASDING",
+      "prize": "Reise",
+      "prizeValue": "1.400 €",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4,
+      "directUrl": "https://www.welt.de/weltplus/gewinnspiele/article6afd7aeffc384ca056385e02/welt-am-sonntag-adventsraetsel-2026-die-gewinne-am-1-advent.html"
     },
     {
       "id": "12g-68768",
@@ -476,8 +520,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "Go Lloret",
-      "prize": "Tagesgewinne"
+      "organizer": "handball.net",
+      "prize": "Tagesgewinne",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4,
+      "prizeValue": "120.000 €",
+      "directUrl": "https://www.emile-weber.lu/de/regeln-des-gewinnspiels-go-lloret-advent-give-away.html"
     },
     {
       "id": "12g-68818",
@@ -488,8 +536,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "Schmitz & Nittenwilm",
-      "prize": "Tagesgewinne"
+      "organizer": "handball.net",
+      "prize": "Tagesgewinne",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4,
+      "prizeValue": "120.000 €",
+      "directUrl": "https://schmitz-nittenwilm.de/teilnahmebedingungen-adventskalender/"
     },
     {
       "id": "12g-68458",
@@ -500,9 +552,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "maxima",
+      "organizer": "Weekend",
       "prize": "Reise",
-      "prizeValue": "1.615 €"
+      "prizeValue": "1.900 €",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4,
+      "directUrl": "https://maxima.at/gewinnspiele-gutscheine/gewinnspiele/maxima-advent-gewinnspiel/"
     },
     {
       "id": "12g-68189",
@@ -513,8 +568,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "hallo-oma.de",
-      "prize": "Tagesgewinne"
+      "organizer": "handball.net",
+      "prize": "Tagesgewinne",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4,
+      "prizeValue": "120.000 €",
+      "directUrl": "https://hallo-oma.de/gewinnspiele/adventsgewinnspiel-2026/"
     },
     {
       "id": "12g-68437",
@@ -525,8 +584,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "Games.ch",
-      "prize": "Tagesgewinne"
+      "organizer": "handball.net",
+      "prize": "Tagesgewinne",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4,
+      "prizeValue": "120.000 €",
+      "directUrl": "https://www.games.ch/gewinnspiele-ch/news/adventskalender-2026-mi5d/"
     },
     {
       "id": "12g-68455",
@@ -537,8 +600,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "Parnass",
-      "prize": "Tagesgewinne"
+      "organizer": "handball.net",
+      "prize": "Tagesgewinne",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4,
+      "prizeValue": "120.000 €",
+      "directUrl": "https://www.parnass.at/parnass-adventskranz-2026"
     },
     {
       "id": "12g-68759",
@@ -549,9 +616,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "KD Fahrschule",
+      "organizer": "dein-gewinnspiel.ch",
       "prize": "Gutschein",
-      "prizeValue": "100 €"
+      "prizeValue": "20.413 €",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4,
+      "directUrl": "https://www.kd-fahrschule.de/aktuelles/action-pr/prID-253/"
     },
     {
       "id": "12g-68734",
@@ -562,23 +632,28 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "Deutsche Tanzkompanie",
+      "organizer": "Hallo München",
       "prize": "Theaterkarten",
-      "prizeValue": "160 €"
+      "prizeValue": "280 €",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4,
+      "directUrl": "https://strelitzius.com/2026/11/27/vier-sonntage-vier-raetsel-vier-mal-tanz-die-deutsche-tanzkompanie-laedt-zum-adventsgewinnspiel-ein/"
     },
     {
       "id": "12g-68637",
       "title": "Tiroler Tageszeitung Adventskalender – tägliche Gewinnchancen im Wert von 18.000 Euro",
       "url": "https://www.12gewinn.de/gewinnspiel/68637-tiroler-tageszeitung-adventskalender-tagliche-gewinnchancen-im-wert-von-18-000-euro",
       "end": "2026-12-24",
-      "daily": false,
+      "daily": true,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "Tiroler Tageszeitung",
+      "organizer": "Harzer Tourismusverband",
       "prize": "Tagesgewinne",
-      "prizeValue": "18.000 €",
-      "directUrl": "https://www.tt.com/artikel/30947774/24-tage-24-gewinnchancen-jetzt-zum-tt-adventkalender-anmelden"
+      "prizeValue": "120.000 €",
+      "directUrl": "https://www.tt.com/artikel/30947774/24-tage-24-gewinnchancen-jetzt-zum-tt-adventkalender-anmelden",
+      "detailChecked": "2026-11-29",
+      "detailSchema": 4
     },
     {
       "id": "12g-68488",
@@ -915,6 +990,19 @@
       "prizeValue": "10.558 €"
     },
     {
+      "id": "12g-68594",
+      "title": "go.Rheinland Gewinnspiel: iPhone Duo und Deutschlandtickets gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68594-go-rheinland-gewinnspiel-iphone-duo-und-deutschlandtickets-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "organizer": "go.Rheinland",
+      "prize": "Smartphone",
+      "prizeValue": "3.502 €"
+    },
+    {
       "id": "12g-68765",
       "title": "CENTERSHOP Gewinnspiel zur 100. Filiale: Ampelschirm und 200 Gewinne",
       "url": "https://www.12gewinn.de/gewinnspiel/68765-centershop-gewinnspiel-zur-100-filiale-ampelschirm-und-200-gewinne",
@@ -941,17 +1029,17 @@
       "prizeValue": "4.155 €"
     },
     {
-      "id": "12g-68594",
-      "title": "go.Rheinland Gewinnspiel: iPhone Duo und Deutschlandtickets gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/68594-go-rheinland-gewinnspiel-iphone-duo-und-deutschlandtickets-gewinnen",
-      "end": "2026-12-31",
+      "id": "12g-67717",
+      "title": "RTL2 Gewinnspiel: This Is THE GREATEST SHOW Musical-Tickets gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67717-rtl2-gewinnspiel-this-is-the-greatest-show-musical-tickets-gewinnen",
+      "end": "2026-12-19",
       "daily": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "go.Rheinland",
-      "prize": "Smartphone",
-      "prizeValue": "3.502 €"
+      "organizer": "RTL2",
+      "prize": "Tickets",
+      "prizeValue": "1.050 €"
     },
     {
       "id": "12g-68220",
@@ -1084,6 +1172,19 @@
       "prizeValue": "2.500 €"
     },
     {
+      "id": "12g-68553",
+      "title": "Soester Anzeiger Weihnachtsrätsel – Citroën C3 gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68553-soester-anzeiger-weihnachtsratsel-citroen-c3-gewinnen",
+      "end": "2026-12-14",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "organizer": "Soester Anzeiger",
+      "prize": "Auto",
+      "prizeValue": "57.570 €"
+    },
+    {
       "id": "12g-68529",
       "title": "Microsoft Rewards Gewinnspiel: 1.000.000 US-Dollar und zwei Mercedes-Benz",
       "url": "https://www.12gewinn.de/gewinnspiel/68529-microsoft-rewards-gewinnspiel-1-000-000-us-dollar-und-zwei-mercedes-benz",
@@ -1095,19 +1196,6 @@
       "organizer": "Microsoft",
       "prize": "Geld",
       "prizeValue": "1.161.000 €"
-    },
-    {
-      "id": "12g-67717",
-      "title": "RTL2 Gewinnspiel: This Is THE GREATEST SHOW Musical-Tickets gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/67717-rtl2-gewinnspiel-this-is-the-greatest-show-musical-tickets-gewinnen",
-      "end": "2026-12-19",
-      "daily": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "RTL2",
-      "prize": "Tickets",
-      "prizeValue": "1.050 €"
     },
     {
       "id": "12g-66126",
@@ -1251,19 +1339,6 @@
       "organizer": "Faber-Castell",
       "prize": "Künstlerpaket",
       "prizeValue": "18.856 €"
-    },
-    {
-      "id": "12g-68553",
-      "title": "Soester Anzeiger Weihnachtsrätsel – Citroën C3 gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/68553-soester-anzeiger-weihnachtsratsel-citroen-c3-gewinnen",
-      "end": "2026-12-14",
-      "daily": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "Soester Anzeiger",
-      "prize": "Auto",
-      "prizeValue": "57.570 €"
     },
     {
       "id": "12g-60762",
@@ -1837,6 +1912,19 @@
       "prizeValue": "20.000 €"
     },
     {
+      "id": "12g-68022",
+      "title": "Mitsuba Manhunt-Gewinnspiel: 250 € REWE-Gutschein und Snackpakete gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68022-mitsuba-manhunt-gewinnspiel-250-rewe-gutschein-und-snackpakete-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "organizer": "Mitsuba",
+      "prize": "Gutschein",
+      "prizeValue": "1.150 €"
+    },
+    {
       "id": "12g-66473",
       "title": "RSAG Repair Café Gewinnspiel: 3 EVENTIM-Gutscheine über 100 Euro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/66473-rsag-repair-cafe-gewinnspiel-3-eventim-gutscheine-uber-100-euro-gewinnen",
@@ -2095,6 +2183,19 @@
       "prizeValue": "559 €"
     },
     {
+      "id": "12g-68616",
+      "title": "radio SAW Weihnachtsgeld: bis zu 1.000 Euro Bargeld gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68616-radio-saw-weihnachtsgeld-bis-zu-1-000-euro-bargeld-gewinnen",
+      "end": "2026-12-18",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "organizer": "radio SAW",
+      "prize": "Bargeld",
+      "prizeValue": "1.000 €"
+    },
+    {
       "id": "12g-39340",
       "title": "Quicksilver Gewinnspiel: VIP-Urlaubspaket gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/39340-quicksilver-gewinnspiel-vip-urlaubspaket-gewinnen",
@@ -2212,19 +2313,6 @@
       "prizeValue": "63.490 €"
     },
     {
-      "id": "12g-65063",
-      "title": "Microsoft Gewinnspiel: Surface Laptop 13,8 Zoll mit 365-Abo gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/65063-microsoft-gewinnspiel-surface-laptop-13-8-zoll-mit-365-abo-gewinnen",
-      "end": "2026-11-30",
-      "daily": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "Microsoft",
-      "prize": "Notebook",
-      "prizeValue": "1.142 €"
-    },
-    {
       "id": "12g-67742",
       "title": "NDR 1 Radio MV Urlaubswochen: 4 Reisegutscheine über 3.000 Euro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67742-ndr-1-radio-mv-urlaubswochen-4-reisegutscheine-uber-3-000-euro-gewinnen",
@@ -2236,6 +2324,19 @@
       "organizer": "NDR",
       "prize": "Reise",
       "prizeValue": "12.000 €"
+    },
+    {
+      "id": "12g-65063",
+      "title": "Microsoft Gewinnspiel: Surface Laptop 13,8 Zoll mit 365-Abo gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/65063-microsoft-gewinnspiel-surface-laptop-13-8-zoll-mit-365-abo-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "organizer": "Microsoft",
+      "prize": "Notebook",
+      "prizeValue": "1.142 €"
     },
     {
       "id": "12g-64908",
@@ -2327,19 +2428,6 @@
       "organizer": "Munz",
       "prize": "Socken",
       "prizeValue": "18.000 €"
-    },
-    {
-      "id": "12g-68011",
-      "title": "Prisma-Gewinnspiel: Aachener Spezialitäten-Truhen gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/68011-prisma-gewinnspiel-aachener-spezialitaten-truhen-gewinnen",
-      "end": "2026-12-04",
-      "daily": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "organizer": "Prisma",
-      "prize": "Gebäcktruhe",
-      "prizeValue": "645 €"
     },
     {
       "id": "gad-f9a0aff3485d2e958a91",
@@ -2878,7 +2966,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-1752",
@@ -2888,7 +2977,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-1786",
@@ -2898,7 +2988,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-1809",
@@ -2908,7 +2999,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-1929",
@@ -2918,7 +3010,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-2023",
@@ -2928,7 +3021,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-2024",
@@ -2938,7 +3032,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-2051",
@@ -2948,7 +3043,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-2053",
@@ -2958,7 +3054,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-2101",
@@ -2968,7 +3065,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-2191",
@@ -2978,7 +3076,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-2231",
@@ -2988,7 +3087,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-2264",
@@ -2998,7 +3098,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-2513",
@@ -3008,7 +3109,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-2792",
@@ -3018,7 +3120,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-2807",
@@ -3028,7 +3131,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-3081",
@@ -3038,7 +3142,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-3082",
@@ -3048,7 +3153,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-3102",
@@ -3058,7 +3164,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-3104",
@@ -3068,7 +3175,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-3153",
@@ -3078,7 +3186,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-3160",
@@ -3088,7 +3197,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-3185",
@@ -3098,7 +3208,8 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "answerChecked": "2026-11-29"
     },
     {
       "id": "gsc-3213",
@@ -5535,2796 +5646,6 @@
       "title": "Weihnachtsmann & Co. KG-Fanpaket (Bücher, Puzzles, Galakto-Player)",
       "url": "https://gewinnspielchecker.de/gewinnspiel/1-weihnachtsmann-co-kg-fanpaket-1400/",
       "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1432",
-      "title": "Wellnesstag in der Pfalz + Saunatücher + 2 Flaschen Rotwein",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/1-wellnesstag-pfalz-2-flaschen-rotwein-1432/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1546",
-      "title": "4x Buch „Das kleine Boot und sein Leuchtturm“ (Svenja Taubner)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/4x-buch-das-kleine-boot-und-sein-leuchtturm-1546/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1568",
-      "title": "Pro Führerschein: mind. 10 Führerschein-Sponsorings à 3.000 €",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/pro-fuehrerschein-10x-3-000-ams-1568/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1681",
-      "title": "3 Werkzeugpakete",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/3-werkzeugpakete-qfaktor-1681/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1721",
-      "title": "Mackie Thump PA (THUMP 18SV4 + 2x THUMP 12V4)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/mackie-thump-pa-anlage-1721/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1726",
-      "title": "Xbox-Spielepaket (Remothered Red Nun’s Legacy, Croc 2 u. a.)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/xbox-spiele-remothered-croc-2-u-a-1726/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1753",
-      "title": "Breville Kaffeevollautomaten",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/breville-kaffeevollautomaten-bildplus-1753/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1814",
-      "title": "Figur „Transformers Studio Series MTMTE“ (Shoppreis 45,99 €)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/transformers-figur-studio-series-1814/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1819",
-      "title": "TRELOCK FOLD-IT DAILY Faltschloss mit Smart Tag",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/trelock-faltschloss-fold-it-daily-1819/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1892",
-      "title": "Tickets Magic Gregorian Night (17.11., Mönchengladbach)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/tickets-magic-gregorian-night-1892/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1893",
-      "title": "Tickets Party im Kastanienhof (Mönchengladbach)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/tickets-party-kastanienhof-1893/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1930",
-      "title": "500-€-Gutschein Mauk Gartenwelt (Punkte sammeln)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/500-gutschein-mauk-gartenwelt-bei-ffh-1930/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1931",
-      "title": "tolino vision color",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/tolino-vision-color-bei-o2-priority-1931/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1932",
-      "title": "Tickets Disney On Ice März 2027",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/tickets-fuer-disney-on-ice-bei-o2-1932/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1933",
-      "title": "100-€-Aral-Gutschein",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/100-aral-gutschein-morgenpost-club-1933/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2008",
-      "title": "Schlafsack „Tiny Forest“ von molis&co",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/1-schlafsack-tiny-forest-von-molis-co-2008/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2087",
-      "title": "Warme Styles für kalte Tage von Tchibo",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/tchibo-gutschein-100-euro-2087/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2088",
-      "title": "Festliche Dolce-Vita-Momente mit Mionetto gewinnen",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/mionetto-festtagsset-mit-6-flaschen-2088/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2113",
-      "title": "Schlagfix x Shaun das Schaf Spuk im Kürbisfeld",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/bauernhofurlaub-2113/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2166",
-      "title": "DealDoktor-Nachrichten: iPhone 17 gewinnen",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/iphone-17-2166/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2167",
-      "title": "DealDoktor WhatsApp-Gutschein-Drops",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/whatsapp-gutschein-drops-2167/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2186",
-      "title": "Runner's World November-Gewinnspiel für deine Laufziele",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/november-gewinnspiel-fuer-deine-laufziele-2186/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2201",
-      "title": "DGV-Gewinnspiel November 2026 und Jahresgewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/dgv-gewinnspiel-november-2026-2201/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2235",
-      "title": "AXELS Gewinnspiel Boxwochenende mit Axel Schulz",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/gewinnspiel-boxwochenende-mit-axel-schulz-2235/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2243",
-      "title": "Verlosung Monofuturis (20 Exemplare)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/monofuturis-20-exemplare-2243/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2244",
-      "title": "Verlosung Ruhe! Das Ende der Unaufmerksamkeit (20 Exemplare)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/buch-ruhe-20x-2244/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2245",
-      "title": "Verlosung Lügennebel (20 Exemplare)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/luegennebel-20-exemplare-2245/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2247",
-      "title": "Julbo Skihelm und Skibrille für Bergzeit Club Mitglieder",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/julbo-skihelm-und-skibrille-fuer-bergzeit-club-2247/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2263",
-      "title": "Gewinnspiel November 2026: Auszeit im VCH Berghotel Hohe Mark",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/auszeit-im-vch-berghotel-hohe-mark-2263/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2439",
-      "title": "Event-Magazin Verlosung: Eine Blu-ray „DEAD TO RIGHTS – DAS MASSAKER VON NANJING“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/eine-blu-ray-dead-to-rights-das-massaker-2439/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2441",
-      "title": "Event-Magazin Verlosung: Ein Buch von „Luzie Alvenstein – Erbin der Duftapotheke (3)“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/ein-buch-von-luzie-alvenstein-erbin-2441/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2442",
-      "title": "Event-Magazin Verlosung: Eine DVD von „HALLO BETTY“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/eine-dvd-von-hallo-betty-2442/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2443",
-      "title": "Event-Magazin Verlosung: Ein TIMELESS Niacinamid Serum von DR. GRANDEL",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/ein-timeless-niacinamid-serum-von-dr-grandel-2443/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2448",
-      "title": "Event-Magazin Verlosung: Das Buch „The Thief and the Traitor Bride“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/das-buch-the-thief-and-the-traitor-bride-2448/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2456",
-      "title": "Event-Magazin Verlosung: Buch „Im Schatten des Opernballs“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/buch-im-schatten-des-opernballs-2456/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2461",
-      "title": "AOK Schlaf-Gewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/aok-schlaf-2461/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2464",
-      "title": "roastmarket WhatsApp-Newsletter Gewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/siebtraegermaschine-2464/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2465",
-      "title": "Aperol und Pizza Gewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/aperol-gustavo-gusto-pizza-set-2465/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2488",
-      "title": "hitchecker.de Verlosung: DVD-Box mit Staffel 1 von „The Hardacres“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/dvd-box-mit-staffel-1-von-the-hardacres-2488/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2492",
-      "title": "hitchecker.de Verlosung: DVD zur Krimireihe „Nord Nord Mord“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/dvd-zur-krimireihe-nord-nord-mord-2492/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2510",
-      "title": "Wiesehoff Gewinnspiel: Baxi Kinderfahrrad",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/baxi-kinderfahrrad-2510/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2511",
-      "title": "Rabe Fashion Gewinnspiel: Einkaufsgutschein",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/einkaufsgutschein-2511/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2545",
-      "title": "Gewinnspiel: Buch Die Arthrose-Formel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/buch-die-arthrose-formel-2545/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2546",
-      "title": "Monopoly Mogeln & Täuschen gewinnen",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/monopoly-mogeln-taeuschen-2546/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2549",
-      "title": "TOGU Gewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/togu-redondo-ball-und-weitere-preise-2549/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2607",
-      "title": "TV Movie: ACOTAR-Set von Funko gewinnen",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/acotar-set-von-funko-2607/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2613",
-      "title": "EUROtops Newsletter-Gewinnspiel: fünf edle Herrenuhren",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/fuenf-edle-herrenuhren-2613/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2615",
-      "title": "Reiseland Niedersachsen: Tickets für Weltkonzerte in Hannover",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/tickets-fuer-weltkonzerte-in-hannover-2615/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2617",
-      "title": "CityGuide Verlosung: 2 CDs ANGELA AUX „Das Nichts macht Kopien von sich selbst“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-cds-angela-aux-das-nichts-macht-kopien-von-sic-2617/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2619",
-      "title": "CityGuide Verlosung: 3 Bücher Arnaldur Indriðason „In eisigem Licht“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/3-buecher-arnaldur-indri-ason-in-eisigem-licht-2619/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2621",
-      "title": "CityGuide Verlosung: 5 Bücher „Der russische Märchenschatz“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/5-buecher-der-russische-maerchenschatz-2621/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2622",
-      "title": "CityGuide Verlosung: 2 CDs Desolat „Obsolet“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-cds-desolat-obsolet-2622/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2624",
-      "title": "CityGuide Verlosung: „Hubert ohne Staller – Staffel 13“ auf DVD und Blu-ray",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/hubert-ohne-staller-staffel-13-auf-dvd-2624/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2625",
-      "title": "CityGuide Verlosung: 3 Bücher Keri Lake „Eldritch“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/3-buecher-keri-lake-eldritch-2625/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2628",
-      "title": "CityGuide Verlosung: Hörspiel „Sherlock Holmes Folge 74 – Botschaft aus dem Jenseits“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/hoerspiel-sherlock-holmes-folge-74-botschaft-au-2628/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2629",
-      "title": "CityGuide Verlosung: 2 CDs Shirley Grimes „Tender“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-cds-shirley-grimes-tender-2629/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2630",
-      "title": "CityGuide Verlosung: 2 Blu-rays „Snoopy im All“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-blu-rays-snoopy-im-all-2630/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2655",
-      "title": "CityGuide Verlosung: ein Vinyl NTO „NAKED“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/ein-vinyl-nto-naked-2655/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2656",
-      "title": "CityGuide Verlosung: 2 DVDs TOY STORY 5",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-dvds-toy-story-5-2656/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2735",
-      "title": "BABY born Serienquiz Gewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/wochenende-in-einem-familux-resort-fuer-4-personen-2735/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2736",
-      "title": "Andros Be Nuts Deichbrand-Tickets Gewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/andros-be-nuts-deichbrand-tickets-2736/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2770",
-      "title": "NW-Weihnachtskugeln Sparrenburg und Hermannsdenkmal",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/nw-weihnachtskugeln-sparrenburg-2770/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2804",
-      "title": "Andalö Gewinnspiel: monatlich Relax-Set",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/monatlich-relax-set-2804/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2809",
-      "title": "Lustiges Taschenbuch Monatsgewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/4-tickets-disney-on-ice-2809/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2857",
-      "title": "November-Gewinnspiel 2026: drei Gewinne von eduplay",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/kinder-spielsets-von-eduplay-3-gewinne-2857/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2869",
-      "title": "Family FIPS 6/26 Rätsel-Gewinnspiel (Fips und der Pfau)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/6-26-raetsel-gewinnspiel-fips-und-der-pfau-2869/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2872",
-      "title": "Sesamstraße-Gewinnspiel: Setbesuch in Hamburg gewinnen",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/setbesuch-sesamstrasse-inkl-reise-und-unterkunft-2872/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2921",
-      "title": "Indiana Balance Board-Set inkl. 100 € Blue Tomato-Gutschein",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/indiana-balance-board-set-inkl-100-blue-2921/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2968",
-      "title": "3x 50 € Einkaufsgutscheine VBS Warenmarkt (BankierGewinnspiel)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/3x-50-einkaufsgutscheine-vbs-warenmarkt-2968/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-3504",
-      "title": "2x2 Eintrittskarten Winterzauber Europa-Park (152 € je Paket)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2x2-eintrittskarten-winterzauber-europa-park-3504/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-3561",
-      "title": "1x2 VIP-Tickets EHC Red Bull München (06.12.2026)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/1x2-vip-tickets-ehc-red-bull-muenchen-3561/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-3562",
-      "title": "Wunschwochen: Hotelgutschein 2.500 € (1. Preis)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/hotelgutschein-2-500-1-preis-3562/",
-      "end": "2026-11-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1937",
-      "title": "Barista-Gewinnspiel (Preisfrage)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/kaffeevollautomat-beim-melitta-barista-quiz-1937/",
-      "end": "2026-12-01",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2389",
-      "title": "hitchecker.de Verlosung: DVD-Box zur Reihe „Stralsund“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/dvd-box-zur-reihe-stralsund-2389/",
-      "end": "2026-12-01",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2390",
-      "title": "hitchecker.de Verlosung: Album „Everything Under The Sun“ von Nickelback",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/album-everything-under-the-sun-von-nickelback-2390/",
-      "end": "2026-12-01",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2463",
-      "title": "Piper Gewinnspiel zu Tommie Goerz: Der Baum",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/gutschein-von-villeroy-boch-2463/",
-      "end": "2026-12-01",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2490",
-      "title": "hitchecker.de Verlosung: DVD-Box mit der Auftaktstaffel von „Marshals“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/dvd-box-mit-der-auftaktstaffel-von-marshals-2490/",
-      "end": "2026-12-01",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2834",
-      "title": "Gewinne einen Code für Funko Pop! Yourself Weihnachtsedition",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/einen-code-fuer-funko-pop-yourself-2834/",
-      "end": "2026-12-01",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2874",
-      "title": "FRIZZ Weihnachtsverlosung 2026 (u. a. Schnupper-Abo Staatstheater Kassel)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/frizz-weihnachtsverlosung-2026-2874/",
-      "end": "2026-12-01",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1416",
-      "title": "FLORIS VAN BOMMEL Statement Boots (donna)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/1-paar-floris-van-bommel-boots-donna-1416/",
-      "end": "2026-12-02",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1485",
-      "title": "1x Floris van Bommel Statement-Boots (Gr. 40) im Wert von 300 €",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/1x-floris-van-bommel-statement-boots-gr-40-1485/",
-      "end": "2026-12-02",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2386",
-      "title": "hitchecker.de Verlosung: Buch „Geister gibt es wirklich: Wahre Begegnungen mit dem Übernatürlichen“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/buch-geister-gibt-es-wirklich-wahre-begegnungen-2386/",
-      "end": "2026-12-02",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2388",
-      "title": "hitchecker.de Verlosung: Buch „Der Amri-Komplex“ von Thomas Moser",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/buch-der-amri-komplex-von-thomas-moser-2388/",
-      "end": "2026-12-02",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2486",
-      "title": "hitchecker.de Verlosung: Roman „Das Institut“ von Stephen King",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/roman-das-institut-von-stephen-king-2486/",
-      "end": "2026-12-02",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2489",
-      "title": "hitchecker.de Verlosung: Buch „Entwicklungstrauma: Die Wurzeln seelischer Verletzungen erkennen und heilen“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/buch-entwicklungstrauma-die-wurzeln-seelischer-2489/",
-      "end": "2026-12-02",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-118",
-      "title": "3 Übernachtungen Boutique-Hotel zumOXN in Laufen inkl. HP",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/3-uebernachtungen-boutique-hotel-zumoxn-118/",
-      "end": "2026-12-03",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2387",
-      "title": "hitchecker.de Verlosung: Reiseführer „Zu Fuß durch Flensburg“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/reisefuehrer-zu-fuss-durch-flensburg-2387/",
-      "end": "2026-12-03",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2487",
-      "title": "hitchecker.de Verlosung: Romanklassiker „Carrie“ von Stephen King",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/romanklassiker-carrie-von-stephen-king-2487/",
-      "end": "2026-12-03",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2634",
-      "title": "CityGuide Verlosung: 2 Tickets BATTLE BEAST – SUPP.: MOONLIGHT HAZE in Aschaffenburg",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-battle-beast-supp-moonlight-haze-2634/",
-      "end": "2026-12-03",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-3521",
-      "title": "2 Sets DVD „Couscous und Geheimnisse“ + Ankerkraut-Gewürze",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-sets-dvd-couscous-und-geheimnisse-3521/",
-      "end": "2026-12-03",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2384",
-      "title": "hitchecker.de Verlosung: Roman „Buona Notte“ von Andrea Di Stefano",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/roman-buona-notte-von-andrea-di-stefano-2384/",
-      "end": "2026-12-04",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2385",
-      "title": "hitchecker.de Verlosung: Notizbuch „Mein Serienplaner“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/notizbuch-mein-serienplaner-2385/",
-      "end": "2026-12-04",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2485",
-      "title": "hitchecker.de Verlosung: Reiseführer „Glücksorte in Tirol: Fahr hin & werd glücklich“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/reisefuehrer-gluecksorte-in-tirol-fahr-hin-werd-2485/",
-      "end": "2026-12-04",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2525",
-      "title": "hitchecker.de Verlosung: Reiseführer „Mexiko: Reisen mit Insider-Tipps“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/reisefuehrer-mexiko-reisen-mit-insider-tipps-2525/",
-      "end": "2026-12-04",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2657",
-      "title": "MUCKE UND MEHR Verlosung: Eberhard-Faber-Zeichensets zu „Wildwood“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/eberhard-faber-zeichensets-zu-wildwood-2657/",
-      "end": "2026-12-04",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2783",
-      "title": "80 Jahre auto motor und sport: eins von 80 Liqui Moly Paketen gewinnen",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/80-jahre-auto-motor-und-sport-eins-von-80-liqui-2783/",
-      "end": "2026-12-04",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2784",
-      "title": "80 Jahre auto motor und sport: Teufel ROCKSTER 2 gewinnen",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/80-jahre-auto-motor-und-sport-teufel-rockster-2-2784/",
-      "end": "2026-12-04",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2381",
-      "title": "hitchecker.de Verlosung: Staffel 1 von „The Gilded Age“ auf DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/staffel-1-von-the-gilded-age-auf-dvd-2381/",
-      "end": "2026-12-05",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2383",
-      "title": "hitchecker.de Verlosung: „Der Seelenfänger“ auf DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/der-seelenfaenger-auf-dvd-2383/",
-      "end": "2026-12-05",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2523",
-      "title": "hitchecker.de Verlosung: Reiseführer „Kanada: Atlantik-Provinzen“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/reisefuehrer-kanada-atlantik-provinzen-2523/",
-      "end": "2026-12-05",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2524",
-      "title": "hitchecker.de Verlosung: „Speed Demon“ auf Blu-ray",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/speed-demon-auf-blu-ray-2524/",
-      "end": "2026-12-05",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2608",
-      "title": "reisen EXCLUSIV: Voradventskalender-Gewinnspiel mit 30 Türchen",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/voradventskalender-gewinnspiel-mit-30-tuerchen-2608/",
-      "end": "2026-12-05",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-3470",
-      "title": "Adventskalender Türchen 2: Halbpension Oberraindlhof Schnalstal",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/halbpension-oberraindlhof-schnalstal-3470/",
-      "end": "2026-12-05",
-      "daily": true,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-3471",
-      "title": "Adventskalender Türchen 3: Pisa Beanie Antonia Zander (249 €)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/pisa-beanie-antonia-zander-249-3471/",
-      "end": "2026-12-05",
-      "daily": true,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-3472",
-      "title": "Adventskalender Türchen 4: 3 Pflege-Sets KAMI skincare",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/3-pflege-sets-kami-skincare-3472/",
-      "end": "2026-12-05",
-      "daily": true,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-3473",
-      "title": "Adventskalender Türchen 5: 5 Hobo Bags VALENTINO (je 105 €)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/5-hobo-bags-valentino-je-105-3473/",
-      "end": "2026-12-05",
-      "daily": true,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-3474",
-      "title": "Adventskalender Türchen 6: 2 Nächte IFA Rügen Binz für 2",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-naechte-ifa-ruegen-binz-fuer-2-3474/",
-      "end": "2026-12-05",
-      "daily": true,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-3475",
-      "title": "Adventskalender Türchen 9: 3 Pyjama-Sets VON LOEBELL (je 135 €)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/3-pyjama-sets-von-loebell-je-135-3475/",
-      "end": "2026-12-05",
-      "daily": true,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-3502",
-      "title": "Adventskalender Türchen 10: 2 Paare Champagnerbecher Sip of Gold (je 418 €)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-paare-champagnerbecher-sip-of-gold-je-418-3502/",
-      "end": "2026-12-05",
-      "daily": true,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-3555",
-      "title": "Luxuspflegeset TetCode4 Essentials (Prof. Dr. Steinkraus)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/luxuspflegeset-tetcode4-essentials-3555/",
-      "end": "2026-12-05",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1617",
-      "title": "3x Herbstpaket (Vitabalance Starterset + EAT SMARTER-Jahresabo, je 125 €)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/3x-herbstpaket-vitabalance-abo-1617/",
-      "end": "2026-12-06",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2262",
-      "title": "UPDATE-Newsletter empfehlen & Tech-Preise gewinnen",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/update-newsletter-empfehlen-tech-preise-2262/",
-      "end": "2026-12-06",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2380",
-      "title": "hitchecker.de Verlosung: Film „City Of God“ auf DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/film-city-of-god-auf-dvd-2380/",
-      "end": "2026-12-06",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2382",
-      "title": "hitchecker.de Verlosung: Notizbuch „Mein Serienplaner“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/notizbuch-mein-serienplaner-2382/",
-      "end": "2026-12-06",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2521",
-      "title": "hitchecker.de Verlosung: Reiseführer „Frankfurt“ aus der Reihe „Lieblingsorte“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/reisefuehrer-frankfurt-aus-der-reihe-2521/",
-      "end": "2026-12-06",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2522",
-      "title": "hitchecker.de Verlosung: Staffel 5 von „S.W.A.T.“ auf DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/staffel-5-von-s-w-a-t-auf-dvd-2522/",
-      "end": "2026-12-06",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1804",
-      "title": "Laufschuh Altra Vanish Carbon 3 (Wert 250 €)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/altra-vanish-carbon-3-250-1804/",
-      "end": "2026-12-07",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2378",
-      "title": "hitchecker.de Verlosung: „KIM: Kim Kardashian – die autorisierte Biografie“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/kim-kim-kardashian-die-autorisierte-biografie-2378/",
-      "end": "2026-12-07",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2379",
-      "title": "hitchecker.de Verlosung: Biografie „Ali: Ein Leben“ von Jonathan Eig",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/biografie-ali-ein-leben-von-jonathan-eig-2379/",
-      "end": "2026-12-07",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2484",
-      "title": "hitchecker.de Verlosung: neue Best-of von Laith Al-Deen auf CD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/neue-best-of-von-laith-al-deen-auf-cd-2484/",
-      "end": "2026-12-07",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2520",
-      "title": "hitchecker.de Verlosung: DVD-Box zu „Dr. Nice“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/dvd-box-zu-dr-nice-2520/",
-      "end": "2026-12-07",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2641",
-      "title": "CityGuide Verlosung: 2 Tickets ONLY THE POETS – And I’d Do It Again – The Debut Album Tour in Aschaffenburg",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-only-the-poets-and-i-d-do-it-again-2641/",
-      "end": "2026-12-07",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-3532",
-      "title": "Weihnachtspreisausschreiben 2026: Hoflader, Landtechnik u. a.",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/hoflader-landtechnik-reisen-zur-gruenen-woche-3532/",
-      "end": "2026-12-07",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-3560",
-      "title": "2x1 Karte Freddy’s Winter Wonderland Heidelberg (je 149 €)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2x1-karte-freddy-s-winter-wonderland-heidelberg-3560/",
-      "end": "2026-12-07",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2376",
-      "title": "hitchecker.de Verlosung: Roman „Doitscha – Eine jüdische Mutter packt aus“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/roman-doitscha-eine-juedische-mutter-packt-aus-2376/",
-      "end": "2026-12-08",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2377",
-      "title": "hitchecker.de Verlosung: Kartenspiel „True Crime“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/kartenspiel-true-crime-2377/",
-      "end": "2026-12-08",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2518",
-      "title": "hitchecker.de Verlosung: Romanklassiker „Die Schatzinsel“ von Robert Louis Stevenson",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/romanklassiker-die-schatzinsel-von-robert-louis-2518/",
-      "end": "2026-12-08",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2519",
-      "title": "hitchecker.de Verlosung: „Sarah Kohr“-Krimis auf DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/sarah-kohr-krimis-auf-dvd-2519/",
-      "end": "2026-12-08",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2658",
-      "title": "genussmaenner.de Verlosung: Play-Doh Brutzelspaß-Küche",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/play-doh-brutzelspass-kueche-2658/",
-      "end": "2026-12-08",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2374",
-      "title": "hitchecker.de Verlosung: Usedom-Reiseführer",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/usedom-reisefuehrer-2374/",
-      "end": "2026-12-09",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2375",
-      "title": "hitchecker.de Verlosung: Reiseführer „Zu Fuß durch London“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/reisefuehrer-zu-fuss-durch-london-2375/",
-      "end": "2026-12-09",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2516",
-      "title": "hitchecker.de Verlosung: „Friesland“-DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/friesland-dvd-2516/",
-      "end": "2026-12-09",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2517",
-      "title": "hitchecker.de Verlosung: „Survive – Gestrandet im Ozean“ auf DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/survive-gestrandet-im-ozean-auf-dvd-2517/",
-      "end": "2026-12-09",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1471",
-      "title": "Roncato Gigalight Koffer",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/1x-roncato-gigalight-koffer-1471/",
-      "end": "2026-12-10",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2292",
-      "title": "BMW M Special: BMW M Modell für sechs Monate gewinnen",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/bmw-m3-competition-touring-oder-bmw-m2-fuer-sechs-2292/",
-      "end": "2026-12-10",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2372",
-      "title": "hitchecker.de Verlosung: Notizbuch „Mein Filmplaner“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/notizbuch-mein-filmplaner-2372/",
-      "end": "2026-12-10",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2373",
-      "title": "hitchecker.de Verlosung: Reiseführer „Kreuzfahrten Nordmeer und Arktis“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/reisefuehrer-kreuzfahrten-nordmeer-und-arktis-2373/",
-      "end": "2026-12-10",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2437",
-      "title": "hitchecker.de Verlosung: Staffel 3 von „Tulsa King“ auf DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/staffel-3-von-tulsa-king-auf-dvd-2437/",
-      "end": "2026-12-10",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2370",
-      "title": "hitchecker.de Verlosung: Staffel 1 von „American Horror Story“ auf DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/staffel-1-von-american-horror-story-auf-dvd-2370/",
-      "end": "2026-12-11",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2371",
-      "title": "hitchecker.de Verlosung: Roman „Campus Drivers – Fast Lane“ von C.S. Quill",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/roman-campus-drivers-fast-lane-von-c-s-quill-2371/",
-      "end": "2026-12-11",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2436",
-      "title": "hitchecker.de Verlosung: Notizbuch „Mein Serienplaner“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/notizbuch-mein-serienplaner-2436/",
-      "end": "2026-12-11",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2515",
-      "title": "hitchecker.de Verlosung: „Captain America: Brave New World“ auf DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/captain-america-brave-new-world-auf-dvd-2515/",
-      "end": "2026-12-11",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2623",
-      "title": "CityGuide Verlosung: 2x2 Tickets EXTRABREIT Weihnachts-Blitztournee in Aschaffenburg",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-extrabreit-weihnachts-blitztournee-2623/",
-      "end": "2026-12-11",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2645",
-      "title": "CityGuide Verlosung: 2 Tickets BEATKICKS • X-MAS CLASH 2026 in Aschaffenburg",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-beatkicks-x-mas-clash-2026-2645/",
-      "end": "2026-12-11",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2649",
-      "title": "CityGuide Verlosung: 2 Tickets JIMMY KELLY & THE STREETORCHESTRA CELEBRATE A KELLY CHRISTMAS TOUR 2026 in Trier",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-jimmy-kelly-the-streetorchestra-2649/",
-      "end": "2026-12-11",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2368",
-      "title": "hitchecker.de Verlosung: DVD-Box zu „Dr. Nice“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/dvd-box-zu-dr-nice-2368/",
-      "end": "2026-12-12",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2369",
-      "title": "hitchecker.de Verlosung: Roman „Todesspiel am Hafen“ von Klaus-Peter Wolf",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/roman-todesspiel-am-hafen-von-klaus-peter-wolf-2369/",
-      "end": "2026-12-12",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2434",
-      "title": "hitchecker.de Verlosung: Comic „Wanda & Vision“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/comic-wanda-vision-2434/",
-      "end": "2026-12-12",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2435",
-      "title": "hitchecker.de Verlosung: „Der kleine Lügendetektor: Ein praktisches Handbuch“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/ein-praktisches-handbuch-2435/",
-      "end": "2026-12-12",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2614",
-      "title": "Kaiser Watch Gewinnspiel: Rolex Datejust 36 gewinnen",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/rolex-datejust-36-2614/",
-      "end": "2026-12-12",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2654",
-      "title": "CityGuide Verlosung: 5 x 2 Tickets für Mannheimer Weihnachtscircus 2026 – Kategorie Premium Rang",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/5-x-2-tickets-fuer-mannheimer-weihnachtscircus-2026-2654/",
-      "end": "2026-12-12",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2366",
-      "title": "hitchecker.de Verlosung: Roman „Das Institut“ von Stephen King",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/roman-das-institut-von-stephen-king-2366/",
-      "end": "2026-12-13",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2367",
-      "title": "hitchecker.de Verlosung: Reiseratgeber „Gebrauchsanweisung für Schweden“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/reiseratgeber-gebrauchsanweisung-fuer-schweden-2367/",
-      "end": "2026-12-13",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2432",
-      "title": "hitchecker.de Verlosung: „Freitag der 13. – Teil 2“ auf Blu-ray",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/freitag-der-13-teil-2-auf-blu-ray-2432/",
-      "end": "2026-12-13",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2433",
-      "title": "hitchecker.de Verlosung: Notizbuch „Mein Serienplaner“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/notizbuch-mein-serienplaner-2433/",
-      "end": "2026-12-13",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2647",
-      "title": "CityGuide Verlosung: 2 Tickets ENGIN präsentiert vom Halkevi e.V. zu seinem 40-jährigen Jubiläum in Aschaffenburg",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-engin-praesentiert-vom-halkevi-e-v-zu-2647/",
-      "end": "2026-12-13",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-4110",
-      "title": "Dr. Hauschka Advents-Gewinnspiel: 10 Geschenksets fresh",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/10-geschenksets-bei-dr-hauschka-4110/",
-      "end": "2026-12-13",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1723",
-      "title": "Wohlfühl- & Genussurlaub 5 Nächte für 2",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/5-naechte-wellnessurlaub-fuer-2-madeleine-1723/",
-      "end": "2026-12-14",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1735",
-      "title": "5x2 Premium-Tickets Mannheimer Weihnachtscircus (21.12.2026)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/5x2-tickets-mannheimer-weihnachtscircus-1735/",
-      "end": "2026-12-14",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2364",
-      "title": "hitchecker.de Verlosung: „The Zone Of Interest“ auf DVD und Blu-ray",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/the-zone-of-interest-auf-dvd-und-blu-ray-2364/",
-      "end": "2026-12-14",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2365",
-      "title": "hitchecker.de Verlosung: Notizbuch „Mein Filmplaner“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/notizbuch-mein-filmplaner-2365/",
-      "end": "2026-12-14",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2429",
-      "title": "hitchecker.de Verlosung: Staffel 5 von „Jenseits der Spree“ auf DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/staffel-5-von-jenseits-der-spree-auf-dvd-2429/",
-      "end": "2026-12-14",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2430",
-      "title": "hitchecker.de Verlosung: Pilotfilm zu „Kanzlei Liebling Kreuzberg“ auf DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/pilotfilm-zu-kanzlei-liebling-kreuzberg-auf-dvd-2430/",
-      "end": "2026-12-14",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2431",
-      "title": "hitchecker.de Verlosung: Buch „Keine Regeln: Warum Netflix so erfolgreich ist“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/buch-keine-regeln-warum-netflix-so-erfolgreich-2431/",
-      "end": "2026-12-14",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2543",
-      "title": "2x2 Tickets für Der Herr der Ringe mit Live-Orchester",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-fuer-der-herr-der-ringe-2543/",
-      "end": "2026-12-14",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-3495",
-      "title": "Hasbro-Fanartikel „Festtagsspaß mit Peppa“ (Wunschgewinn)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/hasbro-fanartikel-peppa-wutz-3495/",
-      "end": "2026-12-14",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1401",
-      "title": "DVD/Blu-ray „Bitteres Fest“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/1-dvd-blu-ray-bitteres-fest-1401/",
-      "end": "2026-12-15",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1402",
-      "title": "DVD/Blu-ray „Sharp Corner – Tödliche Obsession“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/1-dvd-blu-ray-sharp-corner-1402/",
-      "end": "2026-12-15",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1507",
-      "title": "DVD „The Piano Tuner“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/1x-dvd-the-piano-tuner-1507/",
-      "end": "2026-12-15",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1612",
-      "title": "1x Blu-ray „Kraken – Erwachen der Tiefe“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/blu-ray-kraken-erwachen-der-tiefe-1612/",
-      "end": "2026-12-15",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1651",
-      "title": "2x Vinyl-LP Nickelback (neues Album)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2x-vinyl-lp-nickelback-1651/",
-      "end": "2026-12-15",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1652",
-      "title": "CD oder Vinyl The Snuts (viertes Album)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/cd-vinyl-the-snuts-1652/",
-      "end": "2026-12-15",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2259",
-      "title": "Psychologie Heute Buchpaket gewinnen",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/buchpaket-2259/",
-      "end": "2026-12-15",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2427",
-      "title": "hitchecker.de Verlosung: „Friesland“-DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/friesland-dvd-2427/",
-      "end": "2026-12-15",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2428",
-      "title": "hitchecker.de Verlosung: Ratgeber „Wie Sie als Paar die Liebe wiederentdecken“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/ratgeber-wie-sie-als-paar-die-liebe-2428/",
-      "end": "2026-12-15",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2509",
-      "title": "Tête de Moine AOP Gewinnspiel: Airfryer",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/airfryer-2509/",
-      "end": "2026-12-15",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-3363",
-      "title": "nunc. Espressosystem",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/nunc-espressosystem-3363/",
-      "end": "2026-12-15",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-4109",
-      "title": "Suhrkamp Adventsverlosung 2026: 3 Buchpakete mit je 5 Büchern",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/3-buchpakete-bei-der-suhrkamp-verlosung-4109/",
-      "end": "2026-12-15",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2424",
-      "title": "hitchecker.de Verlosung: Reiseführer „Glücksorte in und um Kiel“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/reisefuehrer-gluecksorte-in-und-um-kiel-2424/",
-      "end": "2026-12-16",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2425",
-      "title": "hitchecker.de Verlosung: Wales-Reiseführer",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/wales-reisefuehrer-2425/",
-      "end": "2026-12-16",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2426",
-      "title": "hitchecker.de Verlosung: DVD-Box zu „Dr. Nice“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/dvd-box-zu-dr-nice-2426/",
-      "end": "2026-12-16",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2473",
-      "title": "Paul Schrader Weihnachts-Gewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/weihnachts-2473/",
-      "end": "2026-12-16",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2635",
-      "title": "CityGuide Verlosung: 2 Tickets BIBAVON FEAT.: CLAIRE REICH + CHRISTIAN KERKHOFF in Aschaffenburg",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-bibavon-feat-claire-reich-christian-2635/",
-      "end": "2026-12-16",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2422",
-      "title": "hitchecker.de Verlosung: „The Pope's Exorcist“ auf DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/the-pope-s-exorcist-auf-dvd-2422/",
-      "end": "2026-12-17",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2423",
-      "title": "hitchecker.de Verlosung: Roman „Unter Wasser Nacht“ von Kristina Hauff",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/roman-unter-wasser-nacht-von-kristina-hauff-2423/",
-      "end": "2026-12-17",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2420",
-      "title": "hitchecker.de Verlosung: Roman „The Terminal List“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/roman-the-terminal-list-2420/",
-      "end": "2026-12-18",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2421",
-      "title": "hitchecker.de Verlosung: DVD-Box zur Krimiserie „Vera“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/dvd-box-zur-krimiserie-vera-2421/",
-      "end": "2026-12-18",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2417",
-      "title": "hitchecker.de Verlosung: Roman „Pedalpilot Doppel-Zwo” von Wolf Schmid",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/roman-pedalpilot-doppel-zwo-von-wolf-schmid-2417/",
-      "end": "2026-12-19",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2418",
-      "title": "hitchecker.de Verlosung: Reiseführer „Köln: Reisen mit Insider-Tipps“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/reisefuehrer-koeln-reisen-mit-insider-tipps-2418/",
-      "end": "2026-12-19",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2419",
-      "title": "hitchecker.de Verlosung: Notizbuch „Mein Serienplaner“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/notizbuch-mein-serienplaner-2419/",
-      "end": "2026-12-19",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-4121",
-      "title": "MTTC Iphitos Advents-Gewinnspiel 2026: vier Wochenrunden",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/tennisgewinne-beim-mttc-iphitos-advent-4121/",
-      "end": "2026-12-19",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2414",
-      "title": "hitchecker.de Verlosung: DVD zur ARD-Reihe „Der Usedom-Krimi“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/dvd-zur-ard-reihe-der-usedom-krimi-2414/",
-      "end": "2026-12-20",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2415",
-      "title": "hitchecker.de Verlosung: Roman „Hass“ von Jack Carr",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/roman-hass-von-jack-carr-2415/",
-      "end": "2026-12-20",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2636",
-      "title": "CityGuide Verlosung: 2 Tickets BOPPIN‘ B ROCKABILLY X-MAS WIPE-OUT + special guests: Sons Of A Gun in Aschaffenburg",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-boppin-b-rockabilly-x-mas-wipe-out-2636/",
-      "end": "2026-12-20",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2638",
-      "title": "CityGuide Verlosung: 2 Tickets DIE APOKALYPTISCHEN REITER in Aschaffenburg",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-die-apokalyptischen-reiter-2638/",
-      "end": "2026-12-20",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2639",
-      "title": "CityGuide Verlosung: 2 Tickets MOTÖRBLAST – SUPP.: ROCKY LEWIS 20th Anniversary in Aschaffenburg",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-motoerblast-supp-rocky-lewis-20th-2639/",
-      "end": "2026-12-20",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-4114",
-      "title": "AMIGO Adventsgewinnspiel 2026: wöchentlich Spiele auf Social Media",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/spielepakete-im-amigo-adventsgewinnspiel-4114/",
-      "end": "2026-12-20",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-4115",
-      "title": "Gaumenfreundin Adventsgewinnspiel 2026: vier Überraschungspakete",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/4-kuechenpakete-bei-gaumenfreundin-4115/",
-      "end": "2026-12-20",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2413",
-      "title": "hitchecker.de Verlosung: Sachbuch „Alltag und Tradition im Judentum“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/sachbuch-alltag-und-tradition-im-judentum-2413/",
-      "end": "2026-12-21",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2416",
-      "title": "hitchecker.de Verlosung: Quizbuch „Duden Allgemeinbildung: Testen Sie Ihr Wissen!“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/quizbuch-duden-allgemeinbildung-testen-sie-ihr-2416/",
-      "end": "2026-12-21",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2059",
-      "title": "Gewinnspiel zum Kinostart Avengers: Doomsday",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/doomsday-2059/",
-      "end": "2026-12-22",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2411",
-      "title": "hitchecker.de Verlosung: Notizbuch „Mein Serienplaner“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/notizbuch-mein-serienplaner-2411/",
-      "end": "2026-12-22",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2412",
-      "title": "hitchecker.de Verlosung: Roman „Arsène Lupin – Der Gentleman-Gauner“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/roman-ars-ne-lupin-der-gentleman-gauner-2412/",
-      "end": "2026-12-22",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2004",
-      "title": "Gewinnspiel „Wintermärchen“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/winterurlaub-in-filzmoos-2004/",
-      "end": "2026-12-23",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2343",
-      "title": "Gewinne ein WEISSL Pferdegeschirr",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/ein-weissl-pferdegeschirr-2343/",
-      "end": "2026-12-23",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2409",
-      "title": "hitchecker.de Verlosung: Ratgeber „Das Alzheimer-Stopp-Programm“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/ratgeber-das-alzheimer-stopp-programm-2409/",
-      "end": "2026-12-23",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2410",
-      "title": "hitchecker.de Verlosung: Städteführer „Zu Fuß durch Madrid: 12 Spaziergänge“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/staedtefuehrer-zu-fuss-durch-madrid-12-2410/",
-      "end": "2026-12-23",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2330",
-      "title": "Weihnachtsgewinnspiel: Ein Wochenende wie im Film",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/ein-wochenende-wie-im-film-2330/",
-      "end": "2026-12-24",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2407",
-      "title": "hitchecker.de Verlosung: DVD-Box zu „Dr. Nice“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/dvd-box-zu-dr-nice-2407/",
-      "end": "2026-12-24",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2408",
-      "title": "hitchecker.de Verlosung: „Kraken – Erwachen der Tiefe“ auf Blu-ray",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/kraken-erwachen-der-tiefe-auf-blu-ray-2408/",
-      "end": "2026-12-24",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2618",
-      "title": "CityGuide Verlosung: 2x2 Tickets ANNA-MARIA ZIMMERMANN in Stuttgart",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-anna-maria-zimmermann-in-stuttgart-2618/",
-      "end": "2026-12-24",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2626",
-      "title": "CityGuide Verlosung: 2 Tickets ONE VISION OF QUEEN feat. Marc Martel in Stuttgart",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-one-vision-of-queen-feat-marc-martel-2626/",
-      "end": "2026-12-24",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2627",
-      "title": "CityGuide Verlosung: 2x2 Tickets POP DIVAS in Frankfurt",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-pop-divas-in-frankfurt-2627/",
-      "end": "2026-12-24",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2631",
-      "title": "CityGuide Verlosung: 2x2 Tickets WAHNSINN – DIE SHOW 2027 in Mannheim",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-wahnsinn-die-show-2027-in-mannheim-2631/",
-      "end": "2026-12-24",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2643",
-      "title": "CityGuide Verlosung: 2 Tickets 40 FINGERS A GLOBAL GUITAR SENSATION BACH IN GERMANY 2027 in Frankfurt",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-40-fingers-a-global-guitar-sensation-2643/",
-      "end": "2026-12-24",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2644",
-      "title": "CityGuide Verlosung: 2 Tickets ANNA-MARIA ZIMMERMANN LIVE – 100 Prozent ich Tour 2027 in Mannheim",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-anna-maria-zimmermann-live-100-prozent-2644/",
-      "end": "2026-12-24",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2650",
-      "title": "CityGuide Verlosung: 2 Tickets KASTELRUTHER SPATZEN – HOLLYWOOD IN KASTELRUTH DIE TOURNEE 2027 in Mannheim",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-kastelruther-spatzen-hollywood-2650/",
-      "end": "2026-12-24",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2651",
-      "title": "CityGuide Verlosung: 2 Tickets POP DIVAS – Der Soundtrack Deines Lebens. Das Tribute-Konzert der Superstars. Tour Frühjahr 2027 in Mannheim",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-pop-divas-der-soundtrack-deines-2651/",
-      "end": "2026-12-24",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2652",
-      "title": "CityGuide Verlosung: 2 Tickets QUEENZ OF PIANO – PIANO COSMOS TOUR 2027 in Mannheim",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-queenz-of-piano-piano-cosmos-tour-2027-2652/",
-      "end": "2026-12-24",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-4108",
-      "title": "Vino24 Advents-Gewinnspiel: 40 x 20 € Gutschein, Hauptpreis Magnum Amarone",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/40-gutscheine-und-amarone-bei-vino24-4108/",
-      "end": "2026-12-24",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2405",
-      "title": "hitchecker.de Verlosung: Notizbuch „Mein Filmplaner“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/notizbuch-mein-filmplaner-2405/",
-      "end": "2026-12-25",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2406",
-      "title": "hitchecker.de Verlosung: Notizbuch „Mein Serienplaner“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/notizbuch-mein-serienplaner-2406/",
-      "end": "2026-12-25",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2402",
-      "title": "hitchecker.de Verlosung: Staffel 1 von „Bookish“ auf DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/staffel-1-von-bookish-auf-dvd-2402/",
-      "end": "2026-12-26",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2404",
-      "title": "hitchecker.de Verlosung: „Longlegs“ auf DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/longlegs-auf-dvd-2404/",
-      "end": "2026-12-26",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1910",
-      "title": "Freixenet-Genusspaket + Ferm-Living-Tischleuchte (250 €)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/freixenet-genusspaket-bei-funke-fun-1910/",
-      "end": "2026-12-27",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1911",
-      "title": "Festtagspaket Fürst von Metternich & ZWIESEL GLAS (250 €)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/festtagspaket-metternich-bei-funke-fun-1911/",
-      "end": "2026-12-27",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2401",
-      "title": "hitchecker.de Verlosung: Staffel 1 von „Dexter: Wiedererwachen“ auf DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/staffel-1-von-dexter-wiedererwachen-auf-dvd-2401/",
-      "end": "2026-12-27",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2403",
-      "title": "hitchecker.de Verlosung: Notizbuch „Mein Serienplaner“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/notizbuch-mein-serienplaner-2403/",
-      "end": "2026-12-27",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2707",
-      "title": "Gewinnen Sie ein CTEK Ladegerät",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/ctek-ladegeraet-2707/",
-      "end": "2026-12-27",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2713",
-      "title": "Gewinnen Sie einen Tankgutschein von Aral (20x 100 Euro)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/tankgutschein-von-aral-20x-100-euro-2713/",
-      "end": "2026-12-27",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-4105",
-      "title": "Institut AllergoSan „Adventkalender 2026“: ein Gewinnspiel mit Wunschpaket",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/gewinnpaket-bei-allergosan-zum-advent-4105/",
-      "end": "2026-12-27",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2399",
-      "title": "hitchecker.de Verlosung: Buch „Da bin ick nicht zuständig, Mausi“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/buch-da-bin-ick-nicht-zustaendig-mausi-2399/",
-      "end": "2026-12-28",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2400",
-      "title": "hitchecker.de Verlosung: Staffel 1 von „Bookish“ auf DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/staffel-1-von-bookish-auf-dvd-2400/",
-      "end": "2026-12-28",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2397",
-      "title": "hitchecker.de Verlosung: Reiseführer „Rio de Janeiro“ von Dumont",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/reisefuehrer-rio-de-janeiro-von-dumont-2397/",
-      "end": "2026-12-29",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2398",
-      "title": "hitchecker.de Verlosung: Roman „Husk“ von J. Kent Messum",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/roman-husk-von-j-kent-messum-2398/",
-      "end": "2026-12-29",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1629",
-      "title": "1x Bildband „THE ALAN PARSONS PROJECT – Der offizielle Bildband“ (55 €)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/bildband-the-alan-parsons-project-1629/",
-      "end": "2026-12-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2394",
-      "title": "hitchecker.de Verlosung: DVD zur Reihe „Der Usedom-Krimi“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/dvd-zur-reihe-der-usedom-krimi-2394/",
-      "end": "2026-12-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2395",
-      "title": "hitchecker.de Verlosung: „Blood & Sinners“ auf DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/blood-sinners-auf-dvd-2395/",
-      "end": "2026-12-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2396",
-      "title": "hitchecker.de Verlosung: Buch „Die Bergretter“ von Sebastian Ströbel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/buch-die-bergretter-von-sebastian-stroebel-2396/",
-      "end": "2026-12-30",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1487",
-      "title": "je 1x Disney-Puzzle Ravensburger („Cars“ oder „Lorcana“)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/je-1x-disney-puzzle-ravensburger-1487/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1549",
-      "title": "5x Tefal Easy Fry & Grill EY5018 Heißluftfritteuse",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/5x-tefal-easy-fry-grill-heissluftfritteuse-1549/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1680",
-      "title": "Gewinn zum Slogan „SUPER _____“ (GEFU)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/gefu-slogan-gewinnspiel-1680/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1944",
-      "title": "Großes Gewinnspiel BIG/Smoby/AquaPlay/Eichhorn",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/spielzeugpreise-bei-big-smoby-und-aquaplay-1944/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2095",
-      "title": "GEFU SUPER EASY Gewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/gefu-set-ruehrschuessel-quirlbesen-teigroller-3x-2095/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2105",
-      "title": "Berentzen Kohlfahrt Gewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/vip-kohlfahrt-party-wochenende-3x-2105/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2111",
-      "title": "Schmankerlpaket Gewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/zimmermann-schmankerl-paket-50x-2111/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2115",
-      "title": "120 Jahre Wikana Jubiläums-Gewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/120-jahre-wikana-jubilaeums-2115/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2207",
-      "title": "Rainbow Festival Kreuzfahrt-Gewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/rainbow-festival-kreuzfahrt-2207/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2246",
-      "title": "Verlosung TRIAS-Ratgeber (42 Exemplare)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/trias-ratgeber-42-exemplare-2246/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2391",
-      "title": "hitchecker.de Verlosung: Staffel 1 von „Dexter: Wiedererwachen“ auf DVD",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/staffel-1-von-dexter-wiedererwachen-auf-dvd-2391/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2392",
-      "title": "hitchecker.de Verlosung: Palermo-Reiseführer",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/palermo-reisefuehrer-2392/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2393",
-      "title": "hitchecker.de Verlosung: Roman „Haustausch“ von Stefan Ahnhem",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/roman-haustausch-von-stefan-ahnhem-2393/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2476",
-      "title": "MIXX Adventsverlosung Wünsch dir was",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/kuechenhelfer-und-thermomix-buecher-2476/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2478",
-      "title": "elektrotreff Raclette-Grill Gewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/raclette-grill-2478/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2535",
-      "title": "Dein Kurzurlaub wartet: 2 exklusive Nächte gewinnen",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2-exklusive-naechte-2535/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2537",
-      "title": "Label Kitchen Gewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/zwei-naechte-fuer-zwei-personen-inkl-fruehstueck-2537/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2541",
-      "title": "Die drei ??? Kids – Tatort Gewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/1-von-3-die-drei-kids-ueberraschungspaketen-2541/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2688",
-      "title": "Stickerstars Hertha BSC Gewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/hertha-autogrammtrikot-und-tickets-2688/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2701",
-      "title": "Durex x Tomorrowland Glücksrad",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/x-tomorrowland-gluecksrad-2701/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2704",
-      "title": "Feiertage voller Genuss bei Netto (5x 50 Euro Einkaufsgutschein)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/netto-einkaufsgutschein-50-euro-5x-2704/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2747",
-      "title": "tesa 130 Jahre Jubiläumsgewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/tesa-130-jahre-jubilaeumsgewinnspiel-2747/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2788",
-      "title": "Kärcher Produktbewertungen Home & Garden Gewinnspiel 2026",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/kaercher-geraet-5-geraete-u-a-k-5-comfort-premium-2788/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2828",
-      "title": "30 Jahre Der kleine Rabe Socke Gewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/rabe-socke-fanpaket-2828/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2859",
-      "title": "Jahresgewinnspiel Jugendbuch: Buchpaket mit zehn Büchern",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/buchpaket-mit-zehn-buechern-2859/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2928",
-      "title": "TUI-Reisegutschein 500 € (plus monatlich 3x 50 € Wunschgutscheine)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/tui-reisegutschein-500-2928/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1943",
-      "title": "Gewinnspiel „Win Well & Wine“",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/well-wine-aufenthalt-im-hotel-kessler-meyer-1943/",
-      "end": "2027-01-01",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2224",
-      "title": "Weihnachtsbäckerei Musical Bilderrätsel Hamburg-Wochenende",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/bilderraetsel-hamburg-wochenende-2224/",
-      "end": "2027-01-03",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2232",
-      "title": "Landlust Hotelgewinnspiel Sylt Benen-Diken-Hof",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/hotelgewinnspiel-sylt-benen-diken-hof-2232/",
-      "end": "2027-01-03",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2323",
-      "title": "Reisegewinnspiel: Wochenendtrip nach Jena",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/wochenendtrip-fuer-2-personen-nach-jena-2323/",
-      "end": "2027-01-03",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2703",
-      "title": "Le Rustique Raclette-Gewinnspiel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/raclette-grill-von-tefal-2703/",
-      "end": "2027-01-03",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1951",
-      "title": "TK-BrainChecker (6 Preise, über 2.000 €)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/technikpreise-beim-tk-brainchecker-1951/",
-      "end": "2027-01-04",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1987",
-      "title": "Dyson CameraJet Zahnbürsten-Set",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/dyson-zahnbuersten-set-bei-homeplaza-1987/",
-      "end": "2027-01-04",
-      "daily": true,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2213",
-      "title": "Kurztrip Hamburg Westin Elbphilharmonie (shz Reisen)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/uebernachtung-fuer-2-im-westin-hamburg-2213/",
-      "end": "2027-01-04",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2214",
-      "title": "Jetzt Kurztrip gewinnen (M-Tours)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/uebernachtung-mit-fruehstueck-fuer-2-im-westin-hamburg-2214/",
-      "end": "2027-01-04",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1856",
-      "title": "„Kill Bill: The Whole Bloody Affair“ (Heimkino)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/filmpaket-kill-bill-mucke-und-mehr-1856/",
-      "end": "2027-01-05",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1648",
-      "title": "10x Weihnachtspaket mit je 15 PURE&FUN Bio-Snacks/Getränken",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/10x-pure-fun-bio-weihnachtspaket-1648/",
-      "end": "2027-01-06",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1988",
-      "title": "ECOVACS WINBOT Mini Fensterputzroboter",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/fensterputzroboter-bei-gardenplaza-1988/",
-      "end": "2027-01-06",
-      "daily": true,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-1986",
-      "title": "ECOVACS T90S PRO OMNI Saug- und Wischroboter",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/ecovacs-saugroboter-bei-homeplaza-1986/",
-      "end": "2027-01-07",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
-    },
-    {
-      "id": "gsc-2271",
-      "title": "trekking-Award 2027: abstimmen und gewinnen",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/preise-unter-allen-abstimmenden-2271/",
-      "end": "2027-01-07",
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "needsReview": true,
