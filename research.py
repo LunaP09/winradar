@@ -63,6 +63,17 @@ def extract_answer(html):
    answer=m[1].strip()
    if not re.search(r"\?|unbekannt|nicht bekannt|selbst|magazin|folgt|täglich|gesucht",answer,re.I): return answer
  return None
+def direct_link(html,base):
+ p=AnswerPage(); p.feed(html)
+ blocked=("gewinnspielchecker.de","12gewinn.de","gewinnspielverzeichnis.de","gute-adventskalender.de","google.com","doubleclick.net")
+ for href,label in p.links:
+  label=" ".join(label.split())
+  if not re.fullmatch(r"(?:jetzt\s+)?(?:kostenlos\s+)?(?:teilnehmen|mitmachen|zum gewinnspiel|zur teilnahme|zum veranstalter|direkt zum gewinnspiel|direkt zum veranstalter|zum teilnahmeformular|gewinnspiel öffnen)(?:\s*[→»↗])?",label,re.I): continue
+  u=urllib.parse.urljoin(base,href); q=urllib.parse.urlsplit(u); h=q.hostname or ""
+  if q.scheme!="https" or not h or q.username or q.password or any(h==b or h.endswith("."+b) for b in blocked): continue
+  if h==urllib.parse.urlsplit(base).hostname: continue
+  return u
+ return None
 def enrich(items,robots,now):
  import time
  old=json.loads(Path("giveaways.json").read_text())
@@ -70,14 +81,19 @@ def enrich(items,robots,now):
  checked=0
  for x in items:
   prev=prior.get(x["id"],{})
-  if prev.get("answerChecked")==now.date().isoformat() and not x.get("daily"):
+  for k in ("directUrl","answer","answerSource","answerChecked","linkChecked"):
+   if prev.get(k): x[k]=prev[k]
+  if prev.get("linkChecked")==now.date().isoformat() and not x.get("daily"):
    for k in ("answer","answerSource","answerChecked"):
     if k in prev: x[k]=prev[k]
    continue
   if checked>=24 or not robots.can_fetch(AGENT,x["url"]): continue
   try:
    checked+=1
-   answer=extract_answer(get(x["url"]))
+   html=get(x["url"]); answer=extract_answer(html)
+   direct=direct_link(html,x["url"])
+   if direct: x["directUrl"]=direct
+   x["linkChecked"]=now.date().isoformat()
    x["answerChecked"]=now.date().isoformat()
    if answer: x.update(answer=answer,answerSource=x["url"])
   except Exception as e: print("Answer lookup failed:",x["id"],type(e).__name__)
@@ -141,7 +157,7 @@ def enrich_twelve(items,now,old):
   prev=prior.get(x["id"],{})
   for k in ("directUrl","prize","organizer","prizeValue","answer","answerSource"):
    if prev.get(k): x.setdefault(k,prev[k])
-  if prev.get("detailChecked")==now.date().isoformat() and prev.get("detailSchema")==4:
+  if prev.get("detailChecked")==now.date().isoformat() and prev.get("detailSchema")==5:
    for k in ("detailSchema","detailChecked","directUrl","answer","answerSource","review","daily","prize","organizer","prizeValue","excluded"):
     if k in prev: x[k]=prev[k]
    continue
@@ -150,7 +166,7 @@ def enrich_twelve(items,now,old):
   try:
    html=get(x["url"]); p=AnswerPage(); p.feed(html)
    body=" ".join(" ".join(p.parts).split())
-   x["detailChecked"]=now.date().isoformat(); x["detailSchema"]=4
+   x["detailChecked"]=now.date().isoformat(); x["detailSchema"]=5
    lines=[" ".join(v.split()) for v in "".join(p.parts).splitlines() if v.strip()]
    for j,line in enumerate(lines):
     if line in ("Veranstalter","Gewinnwert","Hauptgewinn") and j+1<len(lines):
@@ -164,6 +180,8 @@ def enrich_twelve(items,now,old):
     if not re.search(r"jetzt kostenlos teilnehmen|direkt zum veranstalter",label,re.I): continue
     u=urllib.parse.urljoin(x["url"],href); q=urllib.parse.urlsplit(u)
     if q.scheme=="https" and q.hostname and not q.username and not q.password and q.hostname not in ("www.12gewinn.de","12gewinn.de"): x["directUrl"]=u; break
+   direct=direct_link(html,x["url"])
+   if direct: x["directUrl"]=direct
    a=extract_answer(html)
    if a: x.update(answer=a,answerSource=x["url"])
    if re.search(r"täglich(?:e|en)? (?:gewinnspiele|gewinnchancen|preise)|jeden tag ein türchen",x["title"],re.I): x["daily"]=True
