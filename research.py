@@ -27,7 +27,7 @@ def parse(html,now):
   if not ident.isdigit() or not title or a.get("data-kauf","").lower() in ("ja","yes","1") or "de" not in re.split(r"[,;\s]+",a.get("data-laender","")): continue
   if a.get("data-ampel") in ("r","rot","red"): continue
   review=a.get("data-ampel")!="g" or a.get("data-kauf")!="nein"
-  if re.search(r"abo nötig|kaufbeleg|sammelpostkarten|kaufaktion|pflicht-newsletter|newsletter nötig|newsletter-anmeldung",c["text"],re.I): continue
+  if re.search(r"abo nötig|kaufbeleg|sammelpostkarten|kaufaktion",c["text"],re.I): continue
   if re.search(r"werbeeinwilligung|adresshändler|freunde markieren|story teilen|account folgen",a.get("data-suche","")+" "+c["text"],re.I): continue
   if re.search(r"instagram|facebook|tiktok",a.get("data-suche","")+" "+c["text"],re.I): review=True
   try: end=datetime.datetime.fromisoformat(c["deadline"].replace("Z","+00:00")).astimezone(ZoneInfo("Europe/Berlin"))
@@ -84,11 +84,11 @@ def assess_conditions(html,x):
  de=bool(re.search(r"wohnsitz (?:in|innerhalb) (?:der bundesrepublik )?deutschland|teilnahmeberechtigt.{0,100}wohnsitz.{0,30}deutschland",body,re.I))
  no_news=bool(re.search(r"ohne newsletter(?:-abo)?|kein newsletter erforderlich|newsletter.{0,25}freiwillig",body,re.I))
  social=bool(re.search(r"instagram|facebook|tiktok",x.get("title",""),re.I))
- risk=bool(re.search(r"kauf erforderlich|kaufbeleg hochladen|newsletter abonnieren|newsletter ist pflicht|freunde markieren|beitrag teilen|(?:uns|unserem account) folgen|nur für (?:österreich|die schweiz)",body,re.I))
- if free and de and no_news and not social and not risk:
-  x.update(needsReview=False,review="Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland und keinen Newsletter-Zwang",conditionsSchema=1)
+ risk=bool(re.search(r"kauf erforderlich|kaufbeleg hochladen|freunde markieren|beitrag teilen|(?:uns|unserem account) folgen|nur für (?:österreich|die schweiz)",body,re.I))
+ if free and de and not social and not risk:
+  x.update(needsReview=False,review="Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",conditionsSchema=2)
  else:
-  x.update(needsReview=True,review="Teilnahmebedingungen nicht vollständig bestätigt",conditionsSchema=1)
+  x.update(needsReview=True,review="Teilnahmebedingungen nicht vollständig bestätigt",conditionsSchema=2)
   if risk: x["review"]="Mögliche Teilnahmebeschränkung gefunden; Bedingungen prüfen"
 def enrich(items,robots,now):
  import time
@@ -99,7 +99,7 @@ def enrich(items,robots,now):
   prev=prior.get(x["id"],{})
   for k in ("directUrl","answer","answerSource","answerChecked","linkChecked"):
    if prev.get(k): x[k]=prev[k]
-  if prev.get("linkChecked")==now.date().isoformat() and prev.get("conditionsSchema")==1 and not x.get("daily"):
+  if prev.get("linkChecked")==now.date().isoformat() and prev.get("conditionsSchema")==2 and not x.get("daily"):
    for k in ("needsReview","review","conditionsSchema"):
     if k in prev: x[k]=prev[k]
    for k in ("answer","answerSource","answerChecked"):
@@ -149,7 +149,7 @@ def twelve(now):
    if not re.search(r"details|teilnahme",label,re.I): continue
    block=body[last:pos]; headings=[h for offset,h in p.headings if last<offset<=pos]; last=pos
    dates=re.findall(r"Einsendeschluss\s*(\d{2}\.\d{2}\.\d{4})",block)
-   if not dates or re.search(r"nur mit Kauf|Kaufpflicht|Newsletter-Pflicht|Pflicht-Follow",block,re.I): continue
+   if not dates or re.search(r"nur mit Kauf|Kaufpflicht|Pflicht-Follow",block,re.I): continue
    end=datetime.datetime.strptime(dates[-1],"%d.%m.%Y").date()
    if end<now.date(): continue
    lines=[" ".join(x.split()) for x in block.splitlines() if x.strip()]
@@ -176,7 +176,7 @@ def enrich_twelve(items,now,old):
   prev=prior.get(x["id"],{})
   for k in ("directUrl","prize","organizer","prizeValue","answer","answerSource"):
    if prev.get(k): x.setdefault(k,prev[k])
-  if prev.get("detailChecked")==now.date().isoformat() and prev.get("detailSchema")==6:
+  if prev.get("detailChecked")==now.date().isoformat() and prev.get("detailSchema")==7:
    for k in ("detailSchema","detailChecked","needsReview","conditionsSchema","directUrl","answer","answerSource","review","daily","prize","organizer","prizeValue","excluded"):
     if k in prev: x[k]=prev[k]
    continue
@@ -185,7 +185,7 @@ def enrich_twelve(items,now,old):
   try:
    html=get(x["url"]); p=AnswerPage(); p.feed(html)
    body=" ".join(" ".join(p.parts).split())
-   x["detailChecked"]=now.date().isoformat(); x["detailSchema"]=6
+   x["detailChecked"]=now.date().isoformat(); x["detailSchema"]=7
    lines=[" ".join(v.split()) for v in "".join(p.parts).splitlines() if v.strip()]
    for j,line in enumerate(lines):
     if line in ("Veranstalter","Gewinnwert","Hauptgewinn") and j+1<len(lines):
@@ -231,7 +231,7 @@ def advent_table(now):
   title=row[0][0].strip(); period=row[1][0]; method=row[3][0]
   dates=re.findall(r"(\d{1,2})\s*\.\s*(\d{1,2})\s*\.",period)
   if len(dates)<2 or "2026" not in period or not title: continue
-  if re.search(r"kaufpflicht|mit kauf|kassenbon|pflicht.*newsletter|markieren|teilen|folgen",method,re.I): continue
+  if re.search(r"kaufpflicht|mit kauf|kassenbon|markieren|teilen|folgen",method,re.I): continue
   try:
    start=datetime.date(2026,int(dates[0][1]),int(dates[0][0])); end=datetime.date(2026,int(dates[-1][1]),int(dates[-1][0]))
   except ValueError: continue
@@ -257,7 +257,7 @@ def directory(now):
   if not m or not prize: continue
   end=datetime.datetime.strptime(m[1],"%d.%m.%Y").date()
   if end<now.date(): continue
-  if re.search(r"Kaufpflicht|Kaufbeleg|Newsletter.*Pflicht|Freunde markieren|Story teilen|Account folgen",block,re.I): continue
+  if re.search(r"Kaufpflicht|Kaufbeleg|Freunde markieren|Story teilen|Account folgen",block,re.I): continue
   u=urllib.parse.urljoin(source,href)
   if urllib.parse.urlsplit(u).scheme not in ("https","http"): continue
   title=prize[1].strip()[:250]
@@ -265,7 +265,6 @@ def directory(now):
   x=dict(id=ident,title=title,prize=title,url=u,end=end.isoformat(),daily=False,source=source,needsReview=True,review="Teilnahmebedingungen beim Veranstalter prüfen")
   a=re.search(r"Lösungsvorschlag:\s*([^\n]+)",block)
   if a and usable_answer(a[1].strip()): x.update(answer=a[1].strip(),answerSource=source,answerKind="suggestion")
-  if a and re.search(r"newsletter",a[1],re.I): continue
   out.append(x)
  print("Directory candidates:",len(out)); return out
 
