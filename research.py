@@ -158,13 +158,7 @@ def twelve(now):
    titles=[x for x in lines if re.search(r"gewinnen|verlost|gewinnspiel|adventskalender",x,re.I) and len(x)>20 and not x.startswith(("1x","2x","3x","24x"))]
    if not titles: continue
    ident="12g-"+re.match(r"^/gewinnspiel/(\d+)",path)[1]
-   out[ident]=dict(id=ident,title=headings[-1] if headings else titles[0],url=u,end=end.isoformat(),daily=False,instagram=bool(re.search(r"instagram",block,re.I)),needsReview=True,source=source,review="Wohnsitz und Teilnahmebedingungen noch prüfen")
-   for label,key in (("Veranstalter","organizer"),("Hauptgewinn","prize"),("Gewinnwert","prizeValue")):
-    match=re.search(r"(?:^|\n)\s*"+label+r"\s*[:]?\s*([^\n]+)",block,re.I)
-    if match and match[1].strip(): out[ident][key]=match[1].strip()[:250]
-    else:
-     m=re.search(r"(?:^|\n)\s*"+label+r"\s*\n+\s*([^\n]+)",block,re.I)
-     if m: out[ident][key]=m[1].strip()[:250]
+   out[ident]=dict(id=ident,title=titles[0],url=u,end=end.isoformat(),daily=False,instagram=bool(re.search(r"instagram",block,re.I)),needsReview=True,source=source,review="Wohnsitz und Teilnahmebedingungen noch prüfen")
  print("12Gewinn candidates:",len(out))
  return list(out.values())
 
@@ -177,8 +171,8 @@ def enrich_twelve(items,now,old):
   if not x.get("id","").startswith("12g-"): continue
   prev=prior.get(x["id"],{})
   for k in ("directUrl","prize","organizer","prizeValue","answer","answerSource"):
-   if prev.get(k): x.setdefault(k,prev[k])
-  if prev.get("detailChecked")==now.date().isoformat() and prev.get("detailSchema")==7:
+   if prev.get("detailSchema")==8 and prev.get(k): x.setdefault(k,prev[k])
+  if prev.get("detailChecked")==now.date().isoformat() and prev.get("detailSchema")==8:
    for k in ("detailSchema","detailChecked","needsReview","conditionsSchema","directUrl","answer","answerSource","review","daily","prize","organizer","prizeValue","excluded"):
     if k in prev: x[k]=prev[k]
    continue
@@ -187,7 +181,7 @@ def enrich_twelve(items,now,old):
   try:
    html=get(x["url"]); p=AnswerPage(); p.feed(html)
    body=" ".join(" ".join(p.parts).split())
-   x["detailChecked"]=now.date().isoformat(); x["detailSchema"]=7
+   x["detailChecked"]=now.date().isoformat(); x["detailSchema"]=8
    lines=[" ".join(v.split()) for v in "".join(p.parts).splitlines() if v.strip()]
    for j,line in enumerate(lines):
     if line in ("Veranstalter","Gewinnwert","Hauptgewinn") and j+1<len(lines):
