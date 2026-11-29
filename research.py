@@ -45,7 +45,7 @@ class AnswerPage(HTMLParser):
  def handle_starttag(self,tag,attrs):
   if tag=="a": self.link=[dict(attrs).get("href",""),""]
   if tag in ("script","style"): self.skip+=1
-  if tag in ("p","div","li","dt","dd","br","h2","h3","section"): self.parts.append("\n")
+  if tag in ("p","div","li","dt","dd","br","h2","h3","section","strong"): self.parts.append("\n")
  def handle_endtag(self,tag):
   if tag=="a" and self.link is not None: self.links.append(self.link); self.link=None
   if tag in ("script","style"): self.skip=max(0,self.skip-1)
@@ -54,6 +54,8 @@ class AnswerPage(HTMLParser):
   if not self.skip:
    self.parts.append(t)
    if self.link is not None: self.link[1]+=t
+def usable_answer(a):
+ return bool(a and len(a)<=250 and not re.search(r"eintragen|abstimmen|mitmachen|teilnehmen|kommentieren|newsletter|motiv zusammensetzen|aufdeckspiel|online.?spiel|pers\.?\s*antwort|lösungen verlinkt|unbekannt|nicht bekannt|selbst lösen|folgt|gesucht|\?",a,re.I))
 def extract_answer(html):
  p=AnswerPage(); p.feed(html)
  lines=[" ".join(x.split()) for x in "".join(p.parts).splitlines() if x.strip()]
@@ -61,7 +63,7 @@ def extract_answer(html):
   m=re.fullmatch(r"(?:richtige antwort|gewinnspiellösung|lösungswort|lösung des gewinnspiels)\s*:\s*(.{1,120})",line,re.I)
   if m:
    answer=m[1].strip()
-   if not re.search(r"\?|unbekannt|nicht bekannt|selbst|magazin|folgt|täglich|gesucht",answer,re.I): return answer
+   if usable_answer(answer): return answer
  return None
 def direct_link(html,base):
  p=AnswerPage(); p.feed(html)
@@ -95,7 +97,7 @@ def enrich(items,robots,now):
    if direct: x["directUrl"]=direct
    x["linkChecked"]=now.date().isoformat()
    x["answerChecked"]=now.date().isoformat()
-   if answer: x.update(answer=answer,answerSource=x["url"])
+   if answer: x.update(answer=answer,answerSource=x["url"],answerKind="published")
   except Exception as e: print("Answer lookup failed:",x["id"],type(e).__name__)
   time.sleep(1)
 def get(u):
@@ -183,7 +185,7 @@ def enrich_twelve(items,now,old):
    direct=direct_link(html,x["url"])
    if direct: x["directUrl"]=direct
    a=extract_answer(html)
-   if a: x.update(answer=a,answerSource=x["url"])
+   if a: x.update(answer=a,answerSource=x["url"],answerKind="published")
    if re.search(r"täglich(?:e|en)? (?:gewinnspiele|gewinnchancen|preise)|jeden tag ein türchen",x["title"],re.I): x["daily"]=True
   except Exception as e: print("12Gewinn detail:",type(e).__name__)
   time.sleep(1)
@@ -244,7 +246,8 @@ def directory(now):
   ident="gsv-"+hashlib.sha256((u+"|"+title).encode()).hexdigest()[:20]
   x=dict(id=ident,title=title,prize=title,url=u,end=end.isoformat(),daily=False,source=source,needsReview=True,review="Teilnahmebedingungen beim Veranstalter prüfen")
   a=re.search(r"Lösungsvorschlag:\s*([^\n]+)",block)
-  if a and not re.fullmatch(r"Eintragen|Abstimmen|Mitmachen|Teilnehmen|Kommentieren",a[1].strip(),re.I): x.update(answer=a[1].strip()[:160],answerSource=source)
+  if a and usable_answer(a[1].strip()): x.update(answer=a[1].strip(),answerSource=source,answerKind="suggestion")
+  if a and re.search(r"newsletter",a[1],re.I): continue
   out.append(x)
  print("Directory candidates:",len(out)); return out
 
