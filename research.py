@@ -268,6 +268,44 @@ def directory(now):
   out.append(x)
  print("Directory candidates:",len(out)); return out
 
+def original_sources(now):
+ import hashlib,time
+ out=[]
+ for source,organizer,pattern in (
+  ("https://www.freundin.de/lifestyle/gewinnspiele","freundin",r"^/lifestyle/gewinnspiele/[^/]+"),
+  ("https://buechermenschen.de/","büchermenschen",r"^/gewinnspiel/[^/]+"),
+  ("https://www.antenne.de/programm/aktionen/","ANTENNE BAYERN",r"^/programm/aktionen/[^/]+"),
+  ("https://www.starradio.bayern/winzone/","Star Radio Bayern",r"^/winzone/[^/]+"),
+ ):
+  try:
+   robots=urllib.robotparser.RobotFileParser(); robots.set_url(urllib.parse.urljoin(source,"/robots.txt")); robots.parse(get(robots.url).splitlines())
+   if not robots.can_fetch(AGENT,source): continue
+   p=AnswerPage(); p.feed(get(source)); links={}
+   for href,label in p.links:
+    u=urllib.parse.urljoin(source,href); q=urllib.parse.urlsplit(u)
+    if q.scheme!="https" or q.hostname!=urllib.parse.urlsplit(source).hostname or not re.match(pattern,q.path): continue
+    u=urllib.parse.urlunsplit((q.scheme,q.netloc,q.path,"",""))
+    label=" ".join(label.split())
+    if len(label)>12 and len(label)<250 and "teilnahmebedingungen" not in label.lower(): links.setdefault(u,label)
+   for u,title in list(links.items())[:8]:
+    if not robots.can_fetch(AGENT,u): continue
+    try:
+     time.sleep(1); html=get(u); p=AnswerPage(); p.feed(html); body=" ".join(" ".join(p.parts).split())
+     if re.search(r"leider zu spät|gewinnspiel ist abgelaufen|kaufbeleg hochladen|kostenpflichtige hotline|freunde markieren|beitrag teilen",body,re.I): continue
+     m=re.search(r"(?:teilnahmeschluss|einsendeschluss)\s*(?:ist|am|:)?\s*(\d{1,2}\.\d{1,2}\.\d{4})",body,re.I)
+     if not m: continue
+     end=datetime.datetime.strptime(m[1],"%d.%m.%Y").date()
+     if end<now.date(): continue
+     if not re.search(r"formular|online teilnehmen|online mitmachen",body,re.I): continue
+     x=dict(id="orig-"+hashlib.sha256(u.encode()).hexdigest()[:20],title=title,url=u,directUrl=u,organizer=organizer,end=end.isoformat(),daily=False,source=source,needsReview=True,review="Originalquelle: Teilnahmebedingungen prüfen")
+     a=extract_answer(html)
+     if a: x.update(answer=a,answerSource=u,answerKind="published")
+     out.append(x)
+    except Exception as e: print("Original detail unavailable",type(e).__name__)
+  except Exception as e: print("Original source unavailable",organizer,type(e).__name__)
+ print("Original source candidates:",len(out))
+ return out
+
 if __name__=="__main__":
  robots=urllib.robotparser.RobotFileParser(); robots.set_url(urllib.parse.urljoin(SOURCE,"/robots.txt")); robots.parse(get(robots.url).splitlines())
  if not robots.can_fetch(AGENT,SOURCE): raise RuntimeError("Source disallows crawling")
@@ -293,5 +331,9 @@ if __name__=="__main__":
   directory_items=directory(now)
   if directory_items: manual=[x for x in manual if not x.get("id","").startswith("gsv-")]+directory_items
  except Exception as e: print("Directory unavailable:",type(e).__name__,str(e))
- manual=[x for x in manual if not x.get("excluded")]
+ try:
+  originals=original_sources(now)
+  manual=list({x["id"]:x for x in manual+originals}.values())
+ except Exception as e: print("Original sources unavailable:",type(e).__name__)
+ manual=[x for x in manual if not x.get("excluded") and (not x.get("id","").startswith("orig-") or x.get("end","")>=now.date().isoformat())]
  path.write_text(json.dumps({"updated":now.isoformat(),"items":manual+items},ensure_ascii=False,indent=2))
