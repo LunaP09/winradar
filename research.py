@@ -303,6 +303,40 @@ def original_sources(now):
  print("Original source candidates:",len(out))
  return out
 
+def more_directories(now):
+ import hashlib
+ out={}
+ for source in ("https://www.gewinnhai.de/kostenlose-gewinnspiele","https://gewinnguide.de/gewinnspiele/","https://www.gewinnspiele-markt.de/aktuelle-gewinnspiele.html"):
+  try:
+   robots=urllib.robotparser.RobotFileParser(); robots.set_url(urllib.parse.urljoin(source,"/robots.txt")); robots.parse(get(robots.url).splitlines())
+   if not robots.can_fetch(AGENT,source): continue
+   p=Twelve(); p.feed(get(source)); body="".join(p.parts)
+   for j,(pos,title) in enumerate(p.headings):
+    endpos=p.headings[j+1][0]-len(p.headings[j+1][1]) if j+1<len(p.headings) else len(body)
+    block=body[pos:endpos]; title=re.sub(r"^\d+\.\s*|\s+Anzeige$","",title).strip()
+    if len(title)<12 or not re.search(r"gewinn|verlos|advent",title,re.I): continue
+    if re.search(r"Kaufbeleg nötig|Teilnahme\s*Kauf\b|Loskauf|kostenpflichtig|Kaufpflicht",block,re.I): continue
+    dates=re.findall(r"(?:Enddatum|Teilnahmeschluss|Einsendeschluss|bis|–)\s*:?\s*(\d{1,2}\.\d{1,2}\.\d{4})",block,re.I)
+    if not dates: continue
+    end=datetime.datetime.strptime(dates[-1],"%d.%m.%Y").date()
+    if end<now.date(): continue
+    links=[]
+    for offset,href,label in p.links:
+     if not pos<=offset<=endpos or not re.search(r"details|zum gewinnspiel|teilnehmen",label,re.I): continue
+     u=urllib.parse.urljoin(source,href); q=urllib.parse.urlsplit(u)
+     if q.scheme=="https" and q.hostname and not q.username and not q.password and u!=source: links.append(u)
+    if not links: continue
+    u=links[0]; ident="extra-"+hashlib.sha256((source+"|"+title+"|"+u).encode()).hexdigest()[:20]
+    x=dict(id=ident,title=title,url=u,end=end.isoformat(),daily=False,source=source,needsReview=True,instagram=bool(re.search(r"instagram",title,re.I)),review="Neue Quelle: Teilnahmebedingungen prüfen")
+    span=re.search(r"(\d{1,2})\.(\d{1,2})\.\s*[–-]\s*\d{1,2}\.\d{1,2}\.(\d{4})",block)
+    if span:
+     try: x["start"]=datetime.date(int(span[3]),int(span[2]),int(span[1])).isoformat()
+     except ValueError: pass
+    out[ident]=x
+   print("Extra directory",source,"cumulative",len(out))
+  except Exception as e: print("Extra directory unavailable",source,type(e).__name__)
+ return list(out.values())
+
 if __name__=="__main__":
  robots=urllib.robotparser.RobotFileParser(); robots.set_url(urllib.parse.urljoin(SOURCE,"/robots.txt")); robots.parse(get(robots.url).splitlines())
  if not robots.can_fetch(AGENT,SOURCE): raise RuntimeError("Source disallows crawling")
@@ -332,5 +366,9 @@ if __name__=="__main__":
   originals=original_sources(now)
   manual=list({x["id"]:x for x in manual+originals}.values())
  except Exception as e: print("Original sources unavailable:",type(e).__name__)
+ try:
+  extras=more_directories(now)
+  manual=list({x["id"]:x for x in manual+extras}.values())
+ except Exception as e: print("Extra directories unavailable:",type(e).__name__)
  manual=[x for x in manual if not x.get("excluded") and (not x.get("id","").startswith("orig-") or x.get("end","")>=now.date().isoformat())]
  path.write_text(json.dumps({"updated":now.isoformat(),"items":manual+items},ensure_ascii=False,indent=2))
