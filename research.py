@@ -25,10 +25,12 @@ def parse(html,now):
  for c in p.cards:
   a=c["attrs"]; title=c["title"]; ident=a.get("data-id","")
   if not ident.isdigit() or not title or a.get("data-kauf","").lower() in ("ja","yes","1") or "de" not in re.split(r"[,;\s]+",a.get("data-laender","")): continue
-  if a.get("data-ampel") in ("r","rot","red"): continue
+  instagram=bool(re.search(r"instagram",title+" "+a.get("data-suche","")+" "+c["text"],re.I))
+  if a.get("data-ampel") in ("r","rot","red") and not instagram: continue
   review=a.get("data-ampel")!="g" or a.get("data-kauf")!="nein"
   if re.search(r"abo nötig|kaufbeleg|sammelpostkarten|kaufaktion",c["text"],re.I): continue
-  if re.search(r"werbeeinwilligung|adresshändler|freunde markieren|story teilen|account folgen",a.get("data-suche","")+" "+c["text"],re.I): continue
+  if re.search(r"werbeeinwilligung|adresshändler",a.get("data-suche","")+" "+c["text"],re.I): continue
+  if not instagram and re.search(r"freunde markieren|story teilen|account folgen",a.get("data-suche","")+" "+c["text"],re.I): continue
   if re.search(r"instagram|facebook|tiktok",a.get("data-suche","")+" "+c["text"],re.I): review=True
   try: end=datetime.datetime.fromisoformat(c["deadline"].replace("Z","+00:00")).astimezone(ZoneInfo("Europe/Berlin"))
   except (KeyError,ValueError,OverflowError):
@@ -37,7 +39,7 @@ def parse(html,now):
   if end is not None and end<now: continue
   u=urllib.parse.urljoin(SOURCE,c["href"])
   if urllib.parse.urlsplit(u).netloc!="gewinnspielchecker.de" or not urllib.parse.urlsplit(u).path.startswith("/gewinnspiel/"): continue
-  out.append(dict(id="gsc-"+ident,title=title,url=u,end=end.date().isoformat() if end else "",daily=a.get("data-taeglich")=="ja",source=SOURCE,needsReview=review,review="Kaufpflicht oder weitere Bedingungen noch prüfen" if review else "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"))
+  out.append(dict(id="gsc-"+ident,title=title,url=u,end=end.date().isoformat() if end else "",daily=a.get("data-taeglich")=="ja",source=SOURCE,instagram=instagram,needsReview=review or instagram,review="Kaufpflicht oder weitere Bedingungen noch prüfen" if review else "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"))
  print("Cards:",len(p.cards),"Accepted:",len(out))
  return list({x["id"]:x for x in out}.values())
 class AnswerPage(HTMLParser):
@@ -149,14 +151,14 @@ def twelve(now):
    if not re.search(r"details|teilnahme",label,re.I): continue
    block=body[last:pos]; headings=[h for offset,h in p.headings if last<offset<=pos]; last=pos
    dates=re.findall(r"Einsendeschluss\s*(\d{2}\.\d{2}\.\d{4})",block)
-   if not dates or re.search(r"nur mit Kauf|Kaufpflicht|Pflicht-Follow",block,re.I): continue
+   if not dates or re.search(r"nur mit Kauf|Kaufpflicht",block,re.I) or (re.search(r"Pflicht-Follow",block,re.I) and not re.search(r"instagram",block,re.I)): continue
    end=datetime.datetime.strptime(dates[-1],"%d.%m.%Y").date()
    if end<now.date(): continue
    lines=[" ".join(x.split()) for x in block.splitlines() if x.strip()]
    titles=[x for x in lines if re.search(r"gewinnen|verlost|gewinnspiel|adventskalender",x,re.I) and len(x)>20 and not x.startswith(("1x","2x","3x","24x"))]
    if not titles: continue
    ident="12g-"+re.match(r"^/gewinnspiel/(\d+)",path)[1]
-   out[ident]=dict(id=ident,title=headings[-1] if headings else titles[0],url=u,end=end.isoformat(),daily=False,needsReview=True,source=source,review="Wohnsitz und Teilnahmebedingungen noch prüfen")
+   out[ident]=dict(id=ident,title=headings[-1] if headings else titles[0],url=u,end=end.isoformat(),daily=False,instagram=bool(re.search(r"instagram",block,re.I)),needsReview=True,source=source,review="Wohnsitz und Teilnahmebedingungen noch prüfen")
    for label,key in (("Veranstalter","organizer"),("Hauptgewinn","prize"),("Gewinnwert","prizeValue")):
     match=re.search(r"(?:^|\n)\s*"+label+r"\s*[:]?\s*([^\n]+)",block,re.I)
     if match and match[1].strip(): out[ident][key]=match[1].strip()[:250]
@@ -257,7 +259,8 @@ def directory(now):
   if not m or not prize: continue
   end=datetime.datetime.strptime(m[1],"%d.%m.%Y").date()
   if end<now.date(): continue
-  if re.search(r"Kaufpflicht|Kaufbeleg|Freunde markieren|Story teilen|Account folgen",block,re.I): continue
+  if re.search(r"Kaufpflicht|Kaufbeleg",block,re.I): continue
+  if not re.search(r"instagram",block,re.I) and re.search(r"Freunde markieren|Story teilen|Account folgen",block,re.I): continue
   u=urllib.parse.urljoin(source,href)
   if urllib.parse.urlsplit(u).scheme not in ("https","http"): continue
   title=prize[1].strip()[:250]
