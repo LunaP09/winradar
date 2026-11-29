@@ -76,6 +76,20 @@ def direct_link(html,base):
   if h==urllib.parse.urlsplit(base).hostname: continue
   return u
  return None
+def assess_conditions(html,x):
+ p=AnswerPage(); p.feed(html)
+ body=" ".join(" ".join(p.parts).split())
+ # Require affirmative evidence; absence of a restriction is not proof.
+ free=bool(re.search(r"teilnahme (?:ist )?kostenlos|ohne kauf(?:pflicht)?|kein kauf erforderlich",body,re.I))
+ de=bool(re.search(r"wohnsitz (?:in|innerhalb) (?:der bundesrepublik )?deutschland|teilnahmeberechtigt.{0,100}wohnsitz.{0,30}deutschland",body,re.I))
+ no_news=bool(re.search(r"ohne newsletter(?:-abo)?|kein newsletter erforderlich|newsletter.{0,25}freiwillig",body,re.I))
+ social=bool(re.search(r"instagram|facebook|tiktok",x.get("title",""),re.I))
+ risk=bool(re.search(r"kauf erforderlich|kaufbeleg hochladen|newsletter abonnieren|newsletter ist pflicht|freunde markieren|beitrag teilen|(?:uns|unserem account) folgen|nur für (?:österreich|die schweiz)",body,re.I))
+ if free and de and no_news and not social and not risk:
+  x.update(needsReview=False,review="Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland und keinen Newsletter-Zwang",conditionsSchema=1)
+ else:
+  x.update(needsReview=True,review="Teilnahmebedingungen nicht vollständig bestätigt",conditionsSchema=1)
+  if risk: x["review"]="Mögliche Teilnahmebeschränkung gefunden; Bedingungen prüfen"
 def enrich(items,robots,now):
  import time
  old=json.loads(Path("giveaways.json").read_text())
@@ -85,7 +99,9 @@ def enrich(items,robots,now):
   prev=prior.get(x["id"],{})
   for k in ("directUrl","answer","answerSource","answerChecked","linkChecked"):
    if prev.get(k): x[k]=prev[k]
-  if prev.get("linkChecked")==now.date().isoformat() and not x.get("daily"):
+  if prev.get("linkChecked")==now.date().isoformat() and prev.get("conditionsSchema")==1 and not x.get("daily"):
+   for k in ("needsReview","review","conditionsSchema"):
+    if k in prev: x[k]=prev[k]
    for k in ("answer","answerSource","answerChecked"):
     if k in prev: x[k]=prev[k]
    continue
@@ -93,6 +109,7 @@ def enrich(items,robots,now):
   try:
    checked+=1
    html=get(x["url"]); answer=extract_answer(html)
+   assess_conditions(html,x)
    direct=direct_link(html,x["url"])
    if direct: x["directUrl"]=direct
    x["linkChecked"]=now.date().isoformat()
@@ -159,8 +176,8 @@ def enrich_twelve(items,now,old):
   prev=prior.get(x["id"],{})
   for k in ("directUrl","prize","organizer","prizeValue","answer","answerSource"):
    if prev.get(k): x.setdefault(k,prev[k])
-  if prev.get("detailChecked")==now.date().isoformat() and prev.get("detailSchema")==5:
-   for k in ("detailSchema","detailChecked","directUrl","answer","answerSource","review","daily","prize","organizer","prizeValue","excluded"):
+  if prev.get("detailChecked")==now.date().isoformat() and prev.get("detailSchema")==6:
+   for k in ("detailSchema","detailChecked","needsReview","conditionsSchema","directUrl","answer","answerSource","review","daily","prize","organizer","prizeValue","excluded"):
     if k in prev: x[k]=prev[k]
    continue
   if checked>=20 or not robots.can_fetch(AGENT,x["url"]): continue
@@ -168,7 +185,7 @@ def enrich_twelve(items,now,old):
   try:
    html=get(x["url"]); p=AnswerPage(); p.feed(html)
    body=" ".join(" ".join(p.parts).split())
-   x["detailChecked"]=now.date().isoformat(); x["detailSchema"]=5
+   x["detailChecked"]=now.date().isoformat(); x["detailSchema"]=6
    lines=[" ".join(v.split()) for v in "".join(p.parts).splitlines() if v.strip()]
    for j,line in enumerate(lines):
     if line in ("Veranstalter","Gewinnwert","Hauptgewinn") and j+1<len(lines):
@@ -184,6 +201,7 @@ def enrich_twelve(items,now,old):
     if q.scheme=="https" and q.hostname and not q.username and not q.password and q.hostname not in ("www.12gewinn.de","12gewinn.de"): x["directUrl"]=u; break
    direct=direct_link(html,x["url"])
    if direct: x["directUrl"]=direct
+   assess_conditions(html,x)
    a=extract_answer(html)
    if a: x.update(answer=a,answerSource=x["url"],answerKind="published")
    if re.search(r"täglich(?:e|en)? (?:gewinnspiele|gewinnchancen|preise)|jeden tag ein türchen",x["title"],re.I): x["daily"]=True
