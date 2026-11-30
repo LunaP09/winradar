@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T06:36:04.268331+01:00",
+  "updated": "2026-11-30T08:59:01.012032+01:00",
   "items": [
     {
       "title": "Gaumenfreundin – Raclette-Paket",
@@ -88,24 +88,6 @@
       "conditionsSchema": 2
     },
     {
-      "id": "12g-68854",
-      "title": "Reise · Adventskalender",
-      "url": "https://www.12gewinn.de/gewinnspiel/68854-welt-adventskalender-adventsratsel-mit-flusskreuzfahrt-gewinnen",
-      "end": "2026-12-06",
-      "daily": false,
-      "instagram": false,
-      "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
-      "directUrl": "https://www.welt.de/weltplus/gewinnspiele/article6afd7aeffc384ca056385e02/welt-am-sonntag-adventsraetsel-2026-die-gewinne-am-1-advent.html",
-      "prize": "Reise",
-      "organizer": "Fischer Sports",
-      "prizeValue": "1.900 €",
-      "detailSchema": 8,
-      "detailChecked": "2026-11-30",
-      "conditionsSchema": 2
-    },
-    {
       "id": "12g-65040",
       "title": "Auto · Reise · Smartphone · Adventskalender",
       "url": "https://www.12gewinn.de/gewinnspiel/65040-aldi-nord-adventskalender-2026-mini-cooper-gewinnen",
@@ -119,6 +101,24 @@
       "prize": "Elektroauto",
       "organizer": "Thalia",
       "prizeValue": "400.000 €",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
+      "conditionsSchema": 2
+    },
+    {
+      "id": "12g-68854",
+      "title": "Reise · Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/68854-welt-adventskalender-adventsratsel-mit-flusskreuzfahrt-gewinnen",
+      "end": "2026-12-06",
+      "daily": false,
+      "instagram": false,
+      "needsReview": false,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
+      "directUrl": "https://www.welt.de/weltplus/gewinnspiele/article6afd7aeffc384ca056385e02/welt-am-sonntag-adventsraetsel-2026-die-gewinne-am-1-advent.html",
+      "prize": "Reise",
+      "organizer": "Fischer Sports",
+      "prizeValue": "1.900 €",
       "detailSchema": 8,
       "detailChecked": "2026-11-30",
       "conditionsSchema": 2
@@ -232,24 +232,6 @@
       "conditionsSchema": 2
     },
     {
-      "id": "12g-65680",
-      "title": "Microsoft Rewards Gewinnspiel: 1 Mio. US-Dollar gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/65680-microsoft-rewards-gewinnspiel-1-mio-us-dollar-gewinnen",
-      "end": "2027-01-16",
-      "daily": false,
-      "instagram": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "directUrl": "https://rewards.bing.com/sweeps/promotion?mkt=de-DE",
-      "prize": "Geldgewinn",
-      "organizer": "Mens Health",
-      "prizeValue": "500 €",
-      "detailSchema": 8,
-      "detailChecked": "2026-11-30",
-      "conditionsSchema": 2
-    },
-    {
       "id": "12g-66608",
       "title": "Smilodox Gewinnspiel: Audi Q3 Neuwagen im Wert von 47.000 € gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/66608-smilodox-gewinnspiel-audi-q3-neuwagen-im-wert-von-47-000-gewinnen",
@@ -263,6 +245,24 @@
       "prize": "Auto",
       "organizer": "Crabstone Gewinnspiel",
       "prizeValue": "63.490 €",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
+      "conditionsSchema": 2
+    },
+    {
+      "id": "12g-65680",
+      "title": "Microsoft Rewards Gewinnspiel: 1 Mio. US-Dollar gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/65680-microsoft-rewards-gewinnspiel-1-mio-us-dollar-gewinnen",
+      "end": "2027-01-16",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "directUrl": "https://rewards.bing.com/sweeps/promotion?mkt=de-DE",
+      "prize": "Geldgewinn",
+      "organizer": "Mens Health",
+      "prizeValue": "500 €",
       "detailSchema": 8,
       "detailChecked": "2026-11-30",
       "conditionsSchema": 2
@@ -484,24 +484,6 @@
       "conditionsSchema": 2
     },
     {
-      "id": "12g-65397",
-      "title": "Gewinnspiel · Kinowetter ohne Newsletter/Social",
-      "url": "https://www.12gewinn.de/gewinnspiel/65397-kinowetter-gewinnspiel-nintendo-switch-2-mit-sports-resort-gewinnen",
-      "end": "2026-11-30",
-      "daily": false,
-      "instagram": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "directUrl": "https://www.kinowetter.de/gewinnspiele/20230900/gewinne-von-nintendo-/",
-      "prize": "Spielkonsole",
-      "organizer": "Holy",
-      "prizeValue": "1.000 €",
-      "detailSchema": 8,
-      "detailChecked": "2026-11-30",
-      "conditionsSchema": 2
-    },
-    {
       "id": "12g-68797",
       "title": "Bei Ranacher das neue Apple iPhone Duo gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68797-bei-ranacher-das-neue-apple-iphone-duo-gewinnen",
@@ -520,6 +502,24 @@
       "conditionsSchema": 2
     },
     {
+      "id": "12g-68831",
+      "title": "Smartphone · Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/68831-tesa-adventskalender-iphone-18-pro-max-und-uberraschungsboxen-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "directUrl": "https://www.tesa.com/de-de/buero-und-zuhause",
+      "prize": "Smartphone",
+      "organizer": "FatbikeKlaar",
+      "prizeValue": "1.479 €",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
+      "conditionsSchema": 2
+    },
+    {
       "id": "12g-68015",
       "title": "Reise · Adventskalender",
       "url": "https://www.12gewinn.de/gewinnspiel/68015-meteonews-adventskalender-gewinnspiel-reisegutschein-gewinnen",
@@ -533,6 +533,24 @@
       "prize": "Reisegutschein",
       "organizer": "ERGO",
       "prizeValue": "5.000 €",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
+      "conditionsSchema": 2
+    },
+    {
+      "id": "12g-69038",
+      "title": "Adventskalender · Haribo ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/69038-haribo-adventskalender-2026-taglich-turchen-offnen-und-preise-gewinnen",
+      "end": "2026-12-24",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "directUrl": "https://www.haribo.com/de-de/gewinnen/adventskalender",
+      "prize": "Tagesgewinne",
+      "organizer": "Computer Bild",
+      "prizeValue": "10.000 €",
       "detailSchema": 8,
       "detailChecked": "2026-11-30",
       "conditionsSchema": 2
@@ -565,12 +583,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-11-30",
-      "detailSchema": 8,
+      "directUrl": "https://www.hardwareinside.de/erster-advent-gewinnspiel-2026-113487/",
       "prize": "Reise",
       "organizer": "Reisen Exclusiv",
       "prizeValue": "1.200 €",
-      "directUrl": "https://www.hardwareinside.de/erster-advent-gewinnspiel-2026-113487/",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
       "conditionsSchema": 2
     },
     {
@@ -610,6 +628,24 @@
       "conditionsSchema": 2
     },
     {
+      "id": "12g-69076",
+      "title": "Reise · Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/69076-floating-village-adventskalender-4-nachte-wasservilla-gewinnen",
+      "end": "2026-12-24",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-11-30",
+      "detailSchema": 8,
+      "prize": "Reise",
+      "organizer": "DASDING",
+      "prizeValue": "1.400 €",
+      "directUrl": "https://floating-village.de/adventskalender/",
+      "conditionsSchema": 2
+    },
+    {
       "id": "12g-69031",
       "title": "Adventskalender · Letannas Bücherblog Social-Pflicht",
       "url": "https://www.12gewinn.de/gewinnspiel/69031-gewinnspiel-bei-letannas-bucherblog-buch-be-a-light-in-the-dark-sea",
@@ -646,39 +682,39 @@
       "conditionsSchema": 2
     },
     {
-      "id": "12g-69038",
-      "title": "Adventskalender · Haribo ohne Newsletter/Social",
-      "url": "https://www.12gewinn.de/gewinnspiel/69038-haribo-adventskalender-2026-taglich-turchen-offnen-und-preise-gewinnen",
+      "id": "12g-69070",
+      "title": "Gewinnspiel · Anglerboard Social-Pflicht",
+      "url": "https://www.12gewinn.de/gewinnspiel/69070-anglerboard-axxa-regium-spinnrolle-zum-1-advent-gewinnen",
+      "end": "2026-12-05",
+      "daily": false,
+      "instagram": false,
+      "needsReview": false,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
+      "detailChecked": "2026-11-30",
+      "detailSchema": 8,
+      "prize": "Spielkonsole",
+      "organizer": "Ferrero",
+      "prizeValue": "39.100 €",
+      "directUrl": "https://www.anglerboard.de/ams/weihnachtsgewinnspiele-auf-dem-anglerboard.687/",
+      "conditionsSchema": 2
+    },
+    {
+      "id": "12g-68991",
+      "title": "Auto · Geld · Reise · Smartphone · Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/68991-hofer-adventkalender-e-auto-iphone-und-gutscheine-gewinnen",
       "end": "2026-12-24",
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "directUrl": "https://www.haribo.com/de-de/gewinnen/adventskalender",
-      "prize": "Tagesgewinne",
-      "organizer": "Computer Bild",
-      "prizeValue": "10.000 €",
+      "directUrl": "https://adventkalender.hofer.at/",
+      "prize": "Elektroauto",
+      "organizer": "Thalia",
+      "prizeValue": "400.000 €",
       "detailSchema": 8,
       "detailChecked": "2026-11-30",
-      "conditionsSchema": 2
-    },
-    {
-      "id": "12g-69049",
-      "title": "Adventskalender · Der Nordschleswiger ohne Newsletter/Social",
-      "url": "https://www.12gewinn.de/gewinnspiel/69049-adventskalender-preisratsel-von-der-nordschleswiger-weihnachtsgans-gewinnen",
-      "end": "2026-12-11",
-      "daily": false,
-      "instagram": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele",
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-11-30",
-      "detailSchema": 8,
-      "prize": "Tagesgewinne",
-      "organizer": "Computer Bild",
-      "prizeValue": "10.000 €",
-      "directUrl": "https://www.nordschleswiger.dk/nordschleswig/weihnachts-preisraetsel-tag-1/3485219",
       "conditionsSchema": 2
     },
     {
@@ -718,19 +754,19 @@
       "conditionsSchema": 2
     },
     {
-      "id": "12g-68831",
-      "title": "Smartphone · Adventskalender",
-      "url": "https://www.12gewinn.de/gewinnspiel/68831-tesa-adventskalender-iphone-18-pro-max-und-uberraschungsboxen-gewinnen",
-      "end": "2026-12-31",
+      "id": "12g-67769",
+      "title": "Reise · Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/67769-suddeutsche-zeitung-adventskalender-2026-e-bike-reisen-und-technik-gewinnen",
+      "end": "2026-12-27",
       "daily": false,
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "directUrl": "https://www.tesa.com/de-de/buero-und-zuhause",
-      "prize": "Smartphone",
-      "organizer": "FatbikeKlaar",
-      "prizeValue": "1.479 €",
+      "directUrl": "https://adventskalender.sueddeutsche.de/",
+      "prize": "E-Bike",
+      "organizer": "Stadtwerke Kiel",
+      "prizeValue": "15.200 €",
       "detailSchema": 8,
       "detailChecked": "2026-11-30",
       "conditionsSchema": 2
@@ -767,42 +803,6 @@
       "prize": "Tagesgewinne",
       "organizer": "Harzer Tourismusverband",
       "prizeValue": "18.000 €",
-      "detailSchema": 8,
-      "detailChecked": "2026-11-30",
-      "conditionsSchema": 2
-    },
-    {
-      "id": "12g-67769",
-      "title": "Reise · Adventskalender",
-      "url": "https://www.12gewinn.de/gewinnspiel/67769-suddeutsche-zeitung-adventskalender-2026-e-bike-reisen-und-technik-gewinnen",
-      "end": "2026-12-27",
-      "daily": false,
-      "instagram": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "directUrl": "https://adventskalender.sueddeutsche.de/",
-      "prize": "E-Bike",
-      "organizer": "Stadtwerke Kiel",
-      "prizeValue": "15.200 €",
-      "detailSchema": 8,
-      "detailChecked": "2026-11-30",
-      "conditionsSchema": 2
-    },
-    {
-      "id": "12g-68991",
-      "title": "Auto · Geld · Reise · Smartphone · Adventskalender",
-      "url": "https://www.12gewinn.de/gewinnspiel/68991-hofer-adventkalender-e-auto-iphone-und-gutscheine-gewinnen",
-      "end": "2026-12-24",
-      "daily": false,
-      "instagram": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "directUrl": "https://adventkalender.hofer.at/",
-      "prize": "Elektroauto",
-      "organizer": "Thalia",
-      "prizeValue": "400.000 €",
       "detailSchema": 8,
       "detailChecked": "2026-11-30",
       "conditionsSchema": 2
@@ -857,6 +857,24 @@
       "prize": "Reise",
       "organizer": "DASDING",
       "prizeValue": "1.400 €",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
+      "conditionsSchema": 2
+    },
+    {
+      "id": "12g-67137",
+      "title": "Auto · Geld · Reise · Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/67137-zaphira-games-adventskalender-2026-5-000-bargeld-gewinnen",
+      "end": "2026-12-26",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "directUrl": "https://zaphira.games/adventskalender/",
+      "prize": "Bargeld",
+      "organizer": "Hela",
+      "prizeValue": "60.000 €",
       "detailSchema": 8,
       "detailChecked": "2026-11-30",
       "conditionsSchema": 2
@@ -952,24 +970,6 @@
       "conditionsSchema": 2
     },
     {
-      "id": "12g-67137",
-      "title": "Auto · Geld · Reise · Adventskalender",
-      "url": "https://www.12gewinn.de/gewinnspiel/67137-zaphira-games-adventskalender-2026-5-000-bargeld-gewinnen",
-      "end": "2026-12-26",
-      "daily": false,
-      "instagram": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "directUrl": "https://zaphira.games/adventskalender/",
-      "prize": "Bargeld",
-      "organizer": "Hela",
-      "prizeValue": "60.000 €",
-      "detailSchema": 8,
-      "detailChecked": "2026-11-30",
-      "conditionsSchema": 2
-    },
-    {
       "id": "12g-66203",
       "title": "Adventskalender · Lecker ohne Newsletter/Social",
       "url": "https://www.12gewinn.de/gewinnspiel/66203-lecker-gewinnspiel-zwei-prickelnde-genusspakete-mit-freixenet-gewinnen",
@@ -985,6 +985,24 @@
       "prizeValue": "100 €",
       "detailSchema": 8,
       "detailChecked": "2026-11-30",
+      "conditionsSchema": 2
+    },
+    {
+      "id": "12g-68976",
+      "title": "Auto · Reise · Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/68976-rhein-zeitung-adventskalender-vw-id-cross-e-bike-und-kreuzfahrt-gewinnen",
+      "end": "2026-12-24",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-11-30",
+      "detailSchema": 8,
+      "prize": "Auto",
+      "organizer": "Valdo",
+      "prizeValue": "1.011.000 €",
+      "directUrl": "https://www.rhein-zeitung.de/weihnachtsgewinnspiel_arid-4002581.html",
       "conditionsSchema": 2
     },
     {
@@ -1123,28 +1141,45 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-11-30",
-      "detailSchema": 8,
+      "directUrl": "https://www.leonardo.de/pages/adventskalender",
       "prize": "MINI Cooper C",
       "organizer": "ALDI Nord",
       "prizeValue": "40.000 €",
-      "directUrl": "https://www.leonardo.de/pages/adventskalender",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
       "conditionsSchema": 2
     },
     {
-      "id": "12g-68652",
-      "title": "Adventskalender · CAVALLO ohne Newsletter/Social",
-      "url": "https://www.12gewinn.de/gewinnspiel/68652-cavallo-adventskalender-2026-heubedampfer-decken-und-reitartikel-gewinnen",
-      "end": "2026-12-31",
+      "id": "12g-68932",
+      "title": "Alle Gewinnspiele im November 2026 – 2.965 Chancen | 12Gewinn",
+      "url": "https://www.12gewinn.de/gewinnspiel/68932-iphone-duo-gewinnen",
+      "end": "2027-03-31",
+      "daily": false,
+      "instagram": false,
+      "needsReview": false,
+      "source": "https://www.12gewinn.de/gewinnspiele",
+      "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
+      "detailChecked": "2026-11-30",
+      "detailSchema": 8,
+      "prize": "Notebook",
+      "organizer": "E.ON",
+      "prizeValue": "40.795 €",
+      "conditionsSchema": 2
+    },
+    {
+      "id": "12g-65397",
+      "title": "Gewinnspiel · Kinowetter ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/65397-kinowetter-gewinnspiel-nintendo-switch-2-mit-sports-resort-gewinnen",
+      "end": "2026-11-30",
       "daily": false,
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "directUrl": "https://www.cavallo.de/weihnachtsgewinnspiel/",
-      "prize": "Tagesgewinne",
-      "organizer": "Computer Bild",
-      "prizeValue": "10.000 €",
+      "directUrl": "https://www.kinowetter.de/gewinnspiele/20230900/gewinne-von-nintendo-/",
+      "prize": "Spielkonsole",
+      "organizer": "Holy",
+      "prizeValue": "1.000 €",
       "detailSchema": 8,
       "detailChecked": "2026-11-30",
       "conditionsSchema": 2
@@ -1203,6 +1238,24 @@
       "conditionsSchema": 2
     },
     {
+      "id": "12g-68553",
+      "title": "Soester Anzeiger Weihnachtsrätsel – Citroën C3 gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68553-soester-anzeiger-weihnachtsratsel-citroen-c3-gewinnen",
+      "end": "2026-12-14",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "directUrl": "https://weihnachtsraetsel.soester-anzeiger.de/",
+      "prize": "Auto",
+      "organizer": "Crabstone Gewinnspiel",
+      "prizeValue": "63.490 €",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
+      "conditionsSchema": 2
+    },
+    {
       "id": "12g-68889",
       "title": "AVguide verlost Philips 55OLED811 OLED-Fernseher",
       "url": "https://www.12gewinn.de/gewinnspiel/68889-avguide-verlost-philips-55oled811-oled-fernseher",
@@ -1216,6 +1269,24 @@
       "prize": "Fernseher",
       "organizer": "Zuhause Wohnen",
       "prizeValue": "1.499 €",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
+      "conditionsSchema": 2
+    },
+    {
+      "id": "12g-67989",
+      "title": "GALA Black Week Gewinnspiel: Reise im Wert von 2.000 Euro gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67989-gala-black-week-gewinnspiel-reise-im-wert-von-2-000-euro-gewinnen",
+      "end": "2026-11-30",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "directUrl": "https://www.gala.de/lifestyle/black-week-special--nutzen-sie-ihre-gewinnspiel-chancen--24699460.html",
+      "prize": "Reise",
+      "organizer": "Fischer Sports",
+      "prizeValue": "1.900 €",
       "detailSchema": 8,
       "detailChecked": "2026-11-30",
       "conditionsSchema": 2
@@ -1311,24 +1382,6 @@
       "conditionsSchema": 2
     },
     {
-      "id": "12g-68553",
-      "title": "Soester Anzeiger Weihnachtsrätsel – Citroën C3 gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/68553-soester-anzeiger-weihnachtsratsel-citroen-c3-gewinnen",
-      "end": "2026-12-14",
-      "daily": false,
-      "instagram": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "directUrl": "https://weihnachtsraetsel.soester-anzeiger.de/",
-      "prize": "Auto",
-      "organizer": "Crabstone Gewinnspiel",
-      "prizeValue": "63.490 €",
-      "detailSchema": 8,
-      "detailChecked": "2026-11-30",
-      "conditionsSchema": 2
-    },
-    {
       "id": "12g-68790",
       "title": "Weekend Gewinnspiel: Chur-Reise mit Bernina Express und RAUSCH-Sets gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68790-weekend-gewinnspiel-chur-reise-mit-bernina-express-und-rausch-sets-gewinnen",
@@ -1396,6 +1449,42 @@
       "prize": "Grafikkarte",
       "organizer": "NVIDIA",
       "prizeValue": "8.800 €",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
+      "conditionsSchema": 2
+    },
+    {
+      "id": "12g-65975",
+      "title": "Auto · Crabstone Gewinnspiel ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/65975-wohnmobil-gewinnspiel-bei-crabstone-luxus-wohnmobil-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "directUrl": "https://wohnmobil.gewinnspiel.gratis/",
+      "prize": "Bulli",
+      "organizer": "Crabstone Gewinnspiel",
+      "prizeValue": "45.000 €",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
+      "conditionsSchema": 2
+    },
+    {
+      "id": "12g-58377",
+      "title": "Falken sagt Tanke: Gewinnspiel mit vier BULLS Bikes",
+      "url": "https://www.12gewinn.de/gewinnspiel/58377-falken-sagt-tanke-gewinnspiel-mit-vier-bulls-bikes",
+      "end": "2026-11-30",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "directUrl": "https://mit-falken-gewinnen.de/teilnehmen",
+      "prize": "E-Bike",
+      "organizer": "tesa",
+      "prizeValue": "25.000 €",
       "detailSchema": 8,
       "detailChecked": "2026-11-30",
       "conditionsSchema": 2
@@ -1491,42 +1580,6 @@
       "conditionsSchema": 2
     },
     {
-      "id": "12g-67989",
-      "title": "GALA Black Week Gewinnspiel: Reise im Wert von 2.000 Euro gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/67989-gala-black-week-gewinnspiel-reise-im-wert-von-2-000-euro-gewinnen",
-      "end": "2026-11-30",
-      "daily": false,
-      "instagram": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-11-30",
-      "detailSchema": 8,
-      "prize": "Reise",
-      "organizer": "Fischer Sports",
-      "prizeValue": "1.900 €",
-      "directUrl": "https://www.gala.de/lifestyle/black-week-special--nutzen-sie-ihre-gewinnspiel-chancen--24699460.html",
-      "conditionsSchema": 2
-    },
-    {
-      "id": "12g-65975",
-      "title": "Auto · Crabstone Gewinnspiel ohne Newsletter/Social",
-      "url": "https://www.12gewinn.de/gewinnspiel/65975-wohnmobil-gewinnspiel-bei-crabstone-luxus-wohnmobil-gewinnen",
-      "end": "2026-12-31",
-      "daily": false,
-      "instagram": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-11-30",
-      "detailSchema": 8,
-      "prize": "Bulli",
-      "organizer": "Crabstone Gewinnspiel",
-      "prizeValue": "45.000 €",
-      "directUrl": "https://wohnmobil.gewinnspiel.gratis/",
-      "conditionsSchema": 2
-    },
-    {
       "id": "12g-68612",
       "title": "Amazon Glücksrad-Game: 2.000-Euro-Gutschein gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68612-amazon-glucksrad-game-2-000-euro-gutschein-gewinnen",
@@ -1536,12 +1589,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-11-30",
-      "detailSchema": 8,
+      "directUrl": "https://www.n-tv.de/shopping-und-service/Amazon-startet-Gluecksrad-Game-Gutscheine-ueber-2-000-Euro-zu-gewinnen-id31579430.html",
       "prize": "Einkaufsgutschein",
       "organizer": "Lidl Schweiz",
       "prizeValue": "269.850 €",
-      "directUrl": "https://www.n-tv.de/shopping-und-service/Amazon-startet-Gluecksrad-Game-Gutscheine-ueber-2-000-Euro-zu-gewinnen-id31579430.html",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
       "conditionsSchema": 2
     },
     {
@@ -1554,12 +1607,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-11-30",
-      "detailSchema": 8,
+      "directUrl": "https://spiel.interspar.at/treuepromo-spiegelau-2026",
       "prize": "Reise",
       "organizer": "DASDING",
       "prizeValue": "1.400 €",
-      "directUrl": "https://spiel.interspar.at/treuepromo-spiegelau-2026",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
       "conditionsSchema": 2
     },
     {
@@ -1572,19 +1625,19 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-11-30",
-      "detailSchema": 8,
+      "directUrl": "https://www.rotkaeppchen.de/gewinnspiel-jubilaeumssekt/",
       "prize": "Übernachtungspaket",
       "organizer": "Rotkäppchen",
       "prizeValue": "1.050 €",
-      "directUrl": "https://www.rotkaeppchen.de/gewinnspiel-jubilaeumssekt/",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
       "conditionsSchema": 2
     },
     {
-      "id": "12g-58377",
-      "title": "Falken sagt Tanke: Gewinnspiel mit vier BULLS Bikes",
-      "url": "https://www.12gewinn.de/gewinnspiel/58377-falken-sagt-tanke-gewinnspiel-mit-vier-bulls-bikes",
-      "end": "2026-11-30",
+      "id": "12g-66151",
+      "title": "Auto · Crabstone Gewinnspiel ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/66151-crabstone-gewinnspiel-tesla-model-3-performance-gewinnen",
+      "end": "2026-12-31",
       "daily": false,
       "instagram": false,
       "needsReview": true,
@@ -1592,10 +1645,10 @@
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "detailChecked": "2026-11-30",
       "detailSchema": 8,
-      "prize": "E-Bike",
-      "organizer": "tesa",
-      "prizeValue": "25.000 €",
-      "directUrl": "https://mit-falken-gewinnen.de/teilnehmen",
+      "prize": "Auto",
+      "organizer": "ALDI Nord",
+      "prizeValue": "352.650 €",
+      "directUrl": "https://auto.gewinnspiel.gratis/",
       "conditionsSchema": 2
     },
     {
@@ -1608,12 +1661,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-11-30",
-      "detailSchema": 8,
+      "directUrl": "https://www.connect.de/ratgeber/leserwahl-audio-stereoplay-2027-preise-gesamtwert-75000-euro-hifi-3214216.html",
       "prize": "Spielkonsole",
       "organizer": "Ferrero",
       "prizeValue": "39.100 €",
-      "directUrl": "https://www.connect.de/ratgeber/leserwahl-audio-stereoplay-2027-preise-gesamtwert-75000-euro-hifi-3214216.html",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
       "conditionsSchema": 2
     },
     {
@@ -1626,12 +1679,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-11-30",
-      "detailSchema": 8,
+      "directUrl": "https://gewinnspiel.mein-ferrero.de/puzzle",
       "prize": "Gesellschaftsspiel",
       "organizer": "AMIGO",
       "prizeValue": "1.700 €",
-      "directUrl": "https://gewinnspiel.mein-ferrero.de/puzzle",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
       "conditionsSchema": 2
     },
     {
@@ -1644,12 +1697,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-11-30",
-      "detailSchema": 8,
+      "directUrl": "https://www.radiopsr.de/50000-zum-teilen",
       "prize": "Geldgewinn",
       "organizer": "Mens Health",
       "prizeValue": "500 €",
-      "directUrl": "https://www.radiopsr.de/50000-zum-teilen",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
       "conditionsSchema": 2
     },
     {
@@ -1662,12 +1715,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-11-30",
-      "detailSchema": 8,
+      "directUrl": "https://www1.wdr.de/radio/wdr4/aktionen/weihnachtsbonus/wdr-vier-weihnachtsbonus-100.html",
       "prize": "Einkaufsgutschein",
       "organizer": "Miracel Whip",
       "prizeValue": "585 €",
-      "directUrl": "https://www1.wdr.de/radio/wdr4/aktionen/weihnachtsbonus/wdr-vier-weihnachtsbonus-100.html",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
       "conditionsSchema": 2
     },
     {
@@ -1680,12 +1733,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-11-30",
-      "detailSchema": 8,
+      "directUrl": "https://www.swica.ch/de/kampagnen/natweb/06/wettbewerb",
       "prize": "Kaffeevollautomat",
       "organizer": "HÄVG",
       "prizeValue": "1.519 €",
-      "directUrl": "https://www.swica.ch/de/kampagnen/natweb/06/wettbewerb",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
       "conditionsSchema": 2
     },
     {
@@ -1698,12 +1751,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-11-30",
-      "detailSchema": 8,
+      "directUrl": "https://visit-magdeburg.de/weihnachtsstadtmagdeburg/gewinnspiel",
       "prize": "Hotelübernachtung",
       "organizer": "Ticino Turismo",
       "prizeValue": "700 €",
-      "directUrl": "https://visit-magdeburg.de/weihnachtsstadtmagdeburg/gewinnspiel",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
       "conditionsSchema": 2
     },
     {
@@ -1716,12 +1769,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-11-30",
-      "detailSchema": 8,
+      "directUrl": "https://www.auto-motor-und-sport.de/verkehr/leserwahl-best-cars-2027-waehlen-sie-hier-die-besten-autos-des-jahres/",
       "prize": "Pflegeset",
       "organizer": "Auto Motor Sport",
       "prizeValue": "4.800 €",
-      "directUrl": "https://www.auto-motor-und-sport.de/verkehr/leserwahl-best-cars-2027-waehlen-sie-hier-die-besten-autos-des-jahres/",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
       "conditionsSchema": 2
     },
     {
@@ -1734,12 +1787,30 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-11-30",
-      "detailSchema": 8,
+      "directUrl": "https://promos.microsoftrewards.com/US/en/ME/4/rules",
       "prize": "Prepaid-Karte",
       "organizer": "Microsoft",
       "prizeValue": "4.500 €",
-      "directUrl": "https://promos.microsoftrewards.com/US/en/ME/4/rules",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
+      "conditionsSchema": 2
+    },
+    {
+      "id": "12g-58700",
+      "title": "DVAG Gewinnspiel: E-Bike, iPhones und Wellness-Wochenenden gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/58700-dvag-gewinnspiel-e-bike-iphones-und-wellness-wochenenden-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-11-30",
+      "detailSchema": 8,
+      "prize": "E-Bike",
+      "organizer": "Stadtwerke Kiel",
+      "prizeValue": "15.200 €",
+      "directUrl": "https://pascal-theiss.de/gewinnspiel/",
       "conditionsSchema": 2
     },
     {
@@ -1752,12 +1823,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-11-30",
-      "detailSchema": 8,
+      "directUrl": "https://www.technikzuhause.de/testbericht/geschenk-tipp-2026-jura-e10/",
       "prize": "Kaffeevollautomat",
       "organizer": "EP",
       "prizeValue": "1.100 €",
-      "directUrl": "https://www.technikzuhause.de/testbericht/geschenk-tipp-2026-jura-e10/",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
       "conditionsSchema": 2
     },
     {
@@ -1770,12 +1841,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-11-30",
-      "detailSchema": 8,
+      "directUrl": "https://dein-gewinnspiel.ch/de",
       "prize": "Gutschein",
       "organizer": "DealDoktor",
       "prizeValue": "310 €",
-      "directUrl": "https://dein-gewinnspiel.ch/de",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
       "conditionsSchema": 2
     },
     {
@@ -1788,24 +1859,13 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-11-30",
-      "detailSchema": 8,
+      "directUrl": "https://de.brompton.com/black-friday",
       "prize": "Reise",
       "organizer": "Fischer Sports",
       "prizeValue": "1.900 €",
-      "directUrl": "https://de.brompton.com/black-friday",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
       "conditionsSchema": 2
-    },
-    {
-      "id": "12g-66151",
-      "title": "Auto · Crabstone Gewinnspiel ohne Newsletter/Social",
-      "url": "https://www.12gewinn.de/gewinnspiel/66151-crabstone-gewinnspiel-tesla-model-3-performance-gewinnen",
-      "end": "2026-12-31",
-      "daily": false,
-      "instagram": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-68791",
@@ -1816,7 +1876,14 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-11-30",
+      "detailSchema": 8,
+      "prize": "Grill",
+      "organizer": "Ich liebe Käse",
+      "prizeValue": "5.050 €",
+      "directUrl": "https://sagasser.de/weihnachten2026/",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-67478",
@@ -1827,7 +1894,14 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-11-30",
+      "detailSchema": 8,
+      "prize": "Winterpaket",
+      "organizer": "Finkbeiner",
+      "prizeValue": "50 €",
+      "directUrl": "https://finkbeiner.biz/aquaroemer-nov-26/",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-66126",
@@ -1838,7 +1912,14 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-11-30",
+      "detailSchema": 8,
+      "prize": "Auto",
+      "organizer": "ALDI Nord",
+      "prizeValue": "352.650 €",
+      "directUrl": "https://www.autobild.de/artikel/die-besten-marken-in-allen-klassen-2026-27-28881131.html",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-68764",
@@ -1849,7 +1930,14 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-11-30",
+      "detailSchema": 8,
+      "prize": "Spielkonsole",
+      "organizer": "Ferrero",
+      "prizeValue": "39.100 €",
+      "directUrl": "https://almdudler.com/at/teilnahmebedingungen-mcdonalds-gewinnspiel-raetselgaudi",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-68311",
@@ -1860,7 +1948,14 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-11-30",
+      "detailSchema": 8,
+      "prize": "Tickets",
+      "organizer": "MainKind",
+      "prizeValue": "600 €",
+      "directUrl": "https://www1.wdr.de/radio/1live-krone/nominierte/bester-live-act/bester-live-act-152.html",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-67777",
@@ -1871,7 +1966,14 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-11-30",
+      "detailSchema": 8,
+      "prize": "Kaffeevollautomat",
+      "organizer": "EP",
+      "prizeValue": "1.100 €",
+      "directUrl": "https://www.lavazza.de/de/gewinnspiel-espresso-x-assoluta",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-62593",
@@ -1882,7 +1984,14 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-11-30",
+      "detailSchema": 8,
+      "prize": "Küchenmaschine",
+      "organizer": "Couchstyle",
+      "prizeValue": "2.400 €",
+      "directUrl": "https://www.heumilch.com/gewinnspiel",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-68775",
@@ -1893,7 +2002,14 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-11-30",
+      "detailSchema": 8,
+      "prize": "Reise",
+      "organizer": "DASDING",
+      "prizeValue": "1.400 €",
+      "directUrl": "https://www.klassikradio.de/gewinnspiele/silversea/",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-68776",
@@ -1904,7 +2020,14 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-11-30",
+      "detailSchema": 8,
+      "prize": "Reise",
+      "organizer": "GALA",
+      "prizeValue": "2.500 €",
+      "directUrl": "https://filiale.kaufland.de/highlights/gewinnspiele/lappland.html",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-68215",
@@ -1915,7 +2038,14 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-11-30",
+      "detailSchema": 8,
+      "prize": "Gutschein",
+      "organizer": "Samsung",
+      "prizeValue": "10.000 €",
+      "directUrl": "https://images.samsung.com/is/content/samsung/assets/de/pdf/260408_TNB_SmartThings_Gewinnspiel.pdf",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-67158",
@@ -1926,7 +2056,14 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-11-30",
+      "detailSchema": 8,
+      "prize": "Christbaumkugel",
+      "organizer": "Ferrero",
+      "prizeValue": "222.220 €",
+      "directUrl": "https://www.ferrero-handzettel.de/edeka-nordbayern-ferrero",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-68155",
@@ -1937,7 +2074,14 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-11-30",
+      "detailSchema": 8,
+      "prize": "Spielkonsole",
+      "organizer": "Ferrero",
+      "prizeValue": "39.100 €",
+      "directUrl": "https://www.nordische-esskultur.de/verlosung-nr-180/",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-68128",
@@ -1948,7 +2092,14 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-11-30",
+      "detailSchema": 8,
+      "prize": "Buchpaket",
+      "organizer": "Suhrkamp",
+      "prizeValue": "309 €",
+      "directUrl": "https://gewinnspiel.ueberreuter.de/",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-68636",
@@ -1959,7 +2110,14 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-11-30",
+      "detailSchema": 8,
+      "prize": "Gesellschaftsspiel",
+      "organizer": "AMIGO",
+      "prizeValue": "1.700 €",
+      "directUrl": "https://www.moviebreak.de/gewinnspiele/nikolausgeschenk-von-nintendo-gewinnt-nintendo-switch-sports-resort-und-tomodachi-life-wo-traeume-wahr-werden",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-68729",
@@ -1999,17 +2157,6 @@
       "title": "Gewinnspiel · speisekarte.de ohne Newsletter/Social",
       "url": "https://www.12gewinn.de/gewinnspiel/66568-speisekarte-de-gewinnspiel-5-restaurantgutscheine-von-yovite-zu-je-50",
       "end": "2026-11-30",
-      "daily": false,
-      "instagram": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
-    },
-    {
-      "id": "12g-58700",
-      "title": "DVAG Gewinnspiel: E-Bike, iPhones und Wellness-Wochenenden gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/58700-dvag-gewinnspiel-e-bike-iphones-und-wellness-wochenenden-gewinnen",
-      "end": "2026-12-31",
       "daily": false,
       "instagram": false,
       "needsReview": true,
@@ -2072,6 +2219,24 @@
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
+      "id": "12g-68652",
+      "title": "Adventskalender · CAVALLO ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/68652-cavallo-adventskalender-2026-heubedampfer-decken-und-reitartikel-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "directUrl": "https://www.cavallo.de/weihnachtsgewinnspiel/",
+      "prize": "Tagesgewinne",
+      "organizer": "Computer Bild",
+      "prizeValue": "10.000 €",
+      "detailSchema": 8,
+      "detailChecked": "2026-11-30",
+      "conditionsSchema": 2
+    },
+    {
       "id": "12g-68006",
       "title": "Zillertal Tourismus Gewinnspiel: THE GREEN Resort-Urlaub und Skipässe gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68006-zillertal-tourismus-gewinnspiel-the-green-resort-urlaub-und-skipasse-gewinnen",
@@ -2087,17 +2252,6 @@
       "title": "Stadt Bad Mergentheim Gewinnspiel: Hotelübernachtung gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/38373-stadt-bad-mergentheim-gewinnspiel-hotelubernachtung-gewinnen",
       "end": "2026-12-31",
-      "daily": false,
-      "instagram": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
-    },
-    {
-      "id": "12g-68976",
-      "title": "Auto · Reise · Adventskalender",
-      "url": "https://www.12gewinn.de/gewinnspiel/68976-rhein-zeitung-adventskalender-vw-id-cross-e-bike-und-kreuzfahrt-gewinnen",
-      "end": "2026-12-24",
       "daily": false,
       "instagram": false,
       "needsReview": true,
@@ -2138,10 +2292,10 @@
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
-      "id": "12g-65519",
-      "title": "Fressnapf App-Gewinnspiel: Jahresfuttervorrat und Geschenkkarten gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/65519-fressnapf-app-gewinnspiel-jahresfuttervorrat-und-geschenkkarten-gewinnen",
-      "end": "2026-11-30",
+      "id": "12g-68483",
+      "title": "Adventskalender · Lexware ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/68483-lexware-adventskalender-2026-mit-taglichen-gewinnspielen",
+      "end": "2026-12-24",
       "daily": false,
       "instagram": false,
       "needsReview": true,
@@ -2149,10 +2303,10 @@
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
-      "id": "12g-68483",
-      "title": "Adventskalender · Lexware ohne Newsletter/Social",
-      "url": "https://www.12gewinn.de/gewinnspiel/68483-lexware-adventskalender-2026-mit-taglichen-gewinnspielen",
-      "end": "2026-12-24",
+      "id": "12g-65519",
+      "title": "Fressnapf App-Gewinnspiel: Jahresfuttervorrat und Geschenkkarten gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/65519-fressnapf-app-gewinnspiel-jahresfuttervorrat-und-geschenkkarten-gewinnen",
+      "end": "2026-11-30",
       "daily": false,
       "instagram": false,
       "needsReview": true,
@@ -2248,6 +2402,17 @@
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
+      "id": "12g-68871",
+      "title": "Adventskalender · City-Gemeinschaft Viernheim ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/68871-city-gemeinschaft-viernheim-reisegutschein-uber-1-100-euro-gewinnen",
+      "end": "2026-12-24",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
       "id": "12g-67693",
       "title": "TeeFee Gewinnspiel: iPhone 17 Pro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67693-teefee-gewinnspiel-iphone-17-pro-gewinnen",
@@ -2270,10 +2435,10 @@
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
-      "id": "12g-68871",
-      "title": "Adventskalender · City-Gemeinschaft Viernheim ohne Newsletter/Social",
-      "url": "https://www.12gewinn.de/gewinnspiel/68871-city-gemeinschaft-viernheim-reisegutschein-uber-1-100-euro-gewinnen",
-      "end": "2026-12-24",
+      "id": "12g-68834",
+      "title": "4P.de Gewinnspiel: Nintendo Switch 2 Spielepakete gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68834-4p-de-gewinnspiel-nintendo-switch-2-spielepakete-gewinnen",
+      "end": "2026-12-06",
       "daily": false,
       "instagram": false,
       "needsReview": true,
@@ -2329,6 +2494,17 @@
       "title": "Aurimentum Goldquiz: 1-Gramm-Goldbarren gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/67931-aurimentum-goldquiz-1-gramm-goldbarren-gewinnen",
       "end": "2026-12-31",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-69034",
+      "title": "Adventskalender · Toom ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/69034-toom-adventskalender-2026-taglich-sachpreise-im-wert-von-uber-180-000-euro-gewinnen",
+      "end": "2026-12-24",
       "daily": false,
       "instagram": false,
       "needsReview": true,
@@ -2490,10 +2666,10 @@
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
-      "id": "12g-68631",
-      "title": "Suppligator Ninja Winter-Diner Gewinnspiel: Eismaschine und Küchengeräte gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/68631-suppligator-ninja-winter-diner-gewinnspiel-eismaschine-und-kuchengerate-gewinnen",
-      "end": "2026-11-30",
+      "id": "12g-65258",
+      "title": "Reise · Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/65258-t-online-adventskalender-2026-malediven-reise-im-wert-von-10-000-euro-gewinnen",
+      "end": "2026-12-26",
       "daily": false,
       "instagram": false,
       "needsReview": true,
@@ -2501,10 +2677,10 @@
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
-      "id": "12g-65258",
-      "title": "Reise · Adventskalender",
-      "url": "https://www.12gewinn.de/gewinnspiel/65258-t-online-adventskalender-2026-malediven-reise-im-wert-von-10-000-euro-gewinnen",
-      "end": "2026-12-26",
+      "id": "12g-68631",
+      "title": "Suppligator Ninja Winter-Diner Gewinnspiel: Eismaschine und Küchengeräte gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68631-suppligator-ninja-winter-diner-gewinnspiel-eismaschine-und-kuchengerate-gewinnen",
+      "end": "2026-11-30",
       "daily": false,
       "instagram": false,
       "needsReview": true,
@@ -2567,10 +2743,10 @@
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
-      "id": "12g-66134",
-      "title": "Levi's Gewinnspiel: 7-Tage-Reise für zwei nach Quebec, Kanada",
-      "url": "https://www.12gewinn.de/gewinnspiel/66134-levi-s-gewinnspiel-7-tage-reise-fur-zwei-nach-quebec-kanada",
-      "end": "2026-12-15",
+      "id": "12g-62935",
+      "title": "Rodenstock B.I.G. LIFE MOMENT Gewinnspiel: 5.000 Euro gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/62935-rodenstock-b-i-g-life-moment-gewinnspiel-5-000-euro-gewinnen",
+      "end": "2026-11-30",
       "daily": false,
       "instagram": false,
       "needsReview": true,
@@ -2578,10 +2754,10 @@
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
-      "id": "12g-62935",
-      "title": "Rodenstock B.I.G. LIFE MOMENT Gewinnspiel: 5.000 Euro gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/62935-rodenstock-b-i-g-life-moment-gewinnspiel-5-000-euro-gewinnen",
-      "end": "2026-11-30",
+      "id": "12g-66134",
+      "title": "Levi's Gewinnspiel: 7-Tage-Reise für zwei nach Quebec, Kanada",
+      "url": "https://www.12gewinn.de/gewinnspiel/66134-levi-s-gewinnspiel-7-tage-reise-fur-zwei-nach-quebec-kanada",
+      "end": "2026-12-15",
       "daily": false,
       "instagram": false,
       "needsReview": true,
@@ -2633,10 +2809,10 @@
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
-      "id": "12g-41715",
-      "title": "Gewinnspiel · PlayStation ohne Newsletter/Social",
-      "url": "https://www.12gewinn.de/gewinnspiel/41715-playstation-gewinnspiel-exklusives-ghost-of-yotei-artbook-jetzt-gewinnen",
-      "end": "2026-12-06",
+      "id": "12g-68712",
+      "title": "Gewinnspiel · Amazon ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/68712-amazon-black-friday-glucksrad-10-gutscheine-zu-2-000-euro-gewinnen",
+      "end": "2026-11-30",
       "daily": false,
       "instagram": false,
       "needsReview": true,
@@ -2655,43 +2831,10 @@
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
-      "id": "12g-68712",
-      "title": "Gewinnspiel · Amazon ohne Newsletter/Social",
-      "url": "https://www.12gewinn.de/gewinnspiel/68712-amazon-black-friday-glucksrad-10-gutscheine-zu-2-000-euro-gewinnen",
-      "end": "2026-11-30",
-      "daily": false,
-      "instagram": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
-    },
-    {
-      "id": "12g-66738",
-      "title": "CAPRI GOLF Gewinnspiel: VIP Golfreise nach Las Vegas gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/66738-capri-golf-gewinnspiel-vip-golfreise-nach-las-vegas-gewinnen",
-      "end": "2026-11-30",
-      "daily": false,
-      "instagram": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
-    },
-    {
-      "id": "12g-66817",
-      "title": "kinder Crispy Gewinnspiel: JBL Flip 7 Lautsprecher gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/66817-kinder-crispy-gewinnspiel-jbl-flip-7-lautsprecher-gewinnen",
-      "end": "2026-11-30",
-      "daily": false,
-      "instagram": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
-    },
-    {
-      "id": "12g-66888",
-      "title": "Stadtwerke Kiel Gewinnspiel: 4.000-Euro-E-Bike-Gutschein gewinnen",
-      "url": "https://www.12gewinn.de/gewinnspiel/66888-stadtwerke-kiel-gewinnspiel-4-000-euro-e-bike-gutschein-gewinnen",
-      "end": "2026-12-16",
+      "id": "12g-41715",
+      "title": "Gewinnspiel · PlayStation ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/41715-playstation-gewinnspiel-exklusives-ghost-of-yotei-artbook-jetzt-gewinnen",
+      "end": "2026-12-06",
       "daily": false,
       "instagram": false,
       "needsReview": true,
@@ -4559,9 +4702,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-1938",
@@ -4572,9 +4716,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-3587",
@@ -4585,9 +4730,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-383",
@@ -4598,9 +4744,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-1205",
@@ -4610,10 +4757,11 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
-      "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-2076",
@@ -4624,9 +4772,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-2706",
@@ -4637,9 +4786,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-3170",
@@ -4650,9 +4800,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-3262",
@@ -4663,9 +4814,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-3371",
@@ -4676,9 +4828,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-3690",
@@ -4689,9 +4842,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-3906",
@@ -4702,9 +4856,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-3915",
@@ -4715,9 +4870,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-4346",
@@ -4727,8 +4883,11 @@
       "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
-      "needsReview": false,
-      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-11-30",
+      "answerChecked": "2026-11-30"
     },
     {
       "id": "gsc-721",
@@ -4739,9 +4898,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-791",
@@ -4752,9 +4912,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-894",
@@ -4765,9 +4926,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-2161",
@@ -4778,9 +4940,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-3301",
@@ -4791,9 +4954,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-3907",
@@ -4804,9 +4968,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-3869",
@@ -4817,9 +4982,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-11-29",
-      "linkChecked": "2026-11-29"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "answerChecked": "2026-11-30",
+      "linkChecked": "2026-11-30",
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-1318",
