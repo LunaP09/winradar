@@ -119,6 +119,25 @@ def enrich(items,robots,now):
    if answer: x.update(answer=answer,answerSource=x["url"],answerKind="published")
   except Exception as e: print("Answer lookup failed:",x["id"],type(e).__name__)
   time.sleep(1)
+def quiz_details(html,x):
+ if is_calendar(x): return
+ p=AnswerPage(); p.feed(html)
+ lines=[" ".join(v.split()) for v in "".join(p.parts).splitlines() if v.strip()]
+ questions=[]
+ for i,line in enumerate(lines):
+  m=re.fullmatch(r"(?:Gewinnspielfrage|Quizfrage|Preisfrage|Frage)\s*:\s*(.{5,220}\?)",line,re.I)
+  if m: questions.append(m[1])
+  elif re.fullmatch(r"Gewinnspielfrage|Quizfrage|Preisfrage",line,re.I) and i+1<len(lines) and lines[i+1].endswith("?") and len(lines[i+1])<=220: questions.append(lines[i+1])
+ if len(set(questions))!=1: return
+ question=questions[0]; x["question"]=question
+ if x.get("answer"): return
+ # Only deterministic arithmetic; never evaluate arbitrary source code.
+ m=re.fullmatch(r"(?:Wie viel ist|Was ergibt|Was ist)\s+(\d{1,5})\s*([+×*−-])\s*(\d{1,5})\s*\?",question,re.I)
+ if m:
+  a,b=int(m[1]),int(m[3])
+  result=a+b if m[2]=="+" else a*b if m[2] in ("×","*") else a-b
+  x.update(answer=str(result),answerKind="suggestion",answerSource=x.get("directUrl") or x["url"])
+ 
 def verify_originals(items,old,now):
  import time
  prior={x.get("id"):x for x in old}
@@ -133,7 +152,7 @@ def verify_originals(items,old,now):
   if q.hostname in ("gewinnspielchecker.de","www.12gewinn.de","12gewinn.de"): continue
   prev=prior.get(x.get("id"),{})
   if prev.get("directUrl")==u and prev.get("originalChecked")==today:
-   for k in ("originalChecked","originalReview","originalVerified","answer","answerSource","answerKind"):
+   for k in ("originalChecked","originalReview","originalVerified","answer","answerSource","answerKind","question"):
     if k in prev: x[k]=prev[k]
    if prev.get("originalVerified"): x["needsReview"]=False
    continue
@@ -157,6 +176,7 @@ def verify_originals(items,old,now):
    elif risk: x["needsReview"]=True
    a=extract_answer(html)
    if a: x.update(answer=a,answerSource=u,answerKind="published")
+   quiz_details(html,x)
   except Exception as e: print("Original verification unavailable",type(e).__name__)
   time.sleep(1)
  print("Original pages checked:",checked)
