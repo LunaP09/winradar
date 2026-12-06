@@ -351,19 +351,26 @@ def directory(now):
   out.append(x)
  print("Directory candidates:",len(out)); return out
 
+SOURCE_RUN={}
 def original_sources(now):
  import hashlib,time
  out=[]
  for source,organizer,pattern in (
   ("https://www.fantasy.de/aktionen-events/aktuelle-programm-aktionen","Radio Fantasy",r"^/aktionen-events/aktuelle-programm-aktionen/[^/]+"),
+  ("https://www.br.de/radio/bayern1/","Bayern 1",r"^/radio/bayern1/[^/]*(?:gewinnspiel|verlosung)[^/]*"),
+  ("https://www.radioarabella.de/","Radio Arabella",r"^/[^/]*(?:gewinnspiel|verlosung)[^/]*"),
+  ("https://www.rockantenne.de/aktionen/","ROCK ANTENNE",r"^/aktionen/[^/]+"),
+  ("https://www.fuersie.de/gewinnspiele","FÜR SIE",r"^/.*(?:gewinnspiel|verlosung)[^/]*"),
+  ("https://www.essen-und-trinken.de/gewinnspiele","essen & trinken",r"^/.*(?:gewinnspiel|verlosung)[^/]*"),
   ("https://www.freundin.de/lifestyle/gewinnspiele","freundin",r"^/lifestyle/gewinnspiele/[^/]+"),
   ("https://buechermenschen.de/","büchermenschen",r"^/gewinnspiel/[^/]+"),
   ("https://www.antenne.de/programm/aktionen/","ANTENNE BAYERN",r"^/programm/aktionen/[^/]+"),
   ("https://www.starradio.bayern/winzone/","Star Radio Bayern",r"^/winzone/[^/]+"),
  ):
+  metric=SOURCE_RUN[source]={"status":"started","links":0,"checked":0,"accepted":0}
   try:
    robots=urllib.robotparser.RobotFileParser(); robots.set_url(urllib.parse.urljoin(source,"/robots.txt")); robots.parse(get(robots.url).splitlines())
-   if not robots.can_fetch(AGENT,source): continue
+   if not robots.can_fetch(AGENT,source): metric["status"]="robots_denied"; continue
    p=AnswerPage(); p.feed(get(source)); links={}
    for href,label in p.links:
     u=urllib.parse.urljoin(source,href); q=urllib.parse.urlsplit(u)
@@ -371,9 +378,11 @@ def original_sources(now):
     u=urllib.parse.urlunsplit((q.scheme,q.netloc,q.path,"",""))
     label=" ".join(label.split())
     if len(label)>12 and len(label)<250 and "teilnahmebedingungen" not in label.lower(): links.setdefault(u,label)
+   metric["links"]=len(links)
    for u,title in list(links.items())[:8]:
     if not robots.can_fetch(AGENT,u): continue
     try:
+     metric["checked"]+=1
      time.sleep(1); html=get(u); p=AnswerPage(); p.feed(html); body=" ".join(" ".join(p.parts).split())
      if re.search(r"leider zu spät|gewinnspiel ist abgelaufen|kaufbeleg hochladen|kostenpflichtige hotline|freunde markieren|beitrag teilen",body,re.I): continue
      m=re.search(r"(?:teilnahmeschluss|einsendeschluss)\s*(?:ist|am|:)?\s*(\d{1,2}\.\d{1,2}\.\d{4})",body,re.I)
@@ -385,9 +394,12 @@ def original_sources(now):
      x=dict(id="orig-"+hashlib.sha256(u.encode()).hexdigest()[:20],title=title,url=u,directUrl=u,organizer=organizer,end=end.isoformat(),daily=False,source=source,needsReview=True,review="Originalquelle: Teilnahmebedingungen prüfen")
      a=extract_answer(html)
      if a: x.update(answer=a,answerSource=u,answerKind="published")
-     out.append(x)
+     out.append(x); metric["accepted"]+=1
     except Exception as e: print("Original detail unavailable",type(e).__name__)
-  except Exception as e: print("Original source unavailable",organizer,type(e).__name__)
+   metric["status"]="completed"
+  except Exception as e:
+   metric["status"]=type(e).__name__
+   print("Original source unavailable",organizer,type(e).__name__)
  print("Original source candidates:",len(out))
  return out
 
@@ -463,4 +475,12 @@ if __name__=="__main__":
  verify_originals(combined,old["items"],now)
  daily_details(combined,old["items"],now)
  print("Published non-Instagram active candidates:",len(combined))
- path.write_text(json.dumps({"updated":now.isoformat(),"items":combined},ensure_ascii=False,indent=2))
+ stats={}
+ for x in combined:
+  key=x.get("source") or "unknown"
+  row=stats.setdefault(key,dict(active=0,review=0,direct=0,answers=0,verified=0))
+  row["active"]+=1
+  for field,flag in (("review","needsReview"),("direct","directUrl"),("answers","answer"),("verified","originalVerified")):
+   row[field]+=int(bool(x.get(flag)))
+ print("Source statistics:",json.dumps({"inventory":stats,"originalScan":SOURCE_RUN},ensure_ascii=False))
+ path.write_text(json.dumps({"updated":now.isoformat(),"items":combined,"sourceStats":stats,"originalScan":SOURCE_RUN},ensure_ascii=False,indent=2))
