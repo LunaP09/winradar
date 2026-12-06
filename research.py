@@ -161,6 +161,49 @@ def verify_originals(items,old,now):
   time.sleep(1)
  print("Original pages checked:",checked)
 
+def is_calendar(x):
+ return bool(x.get("daily") or re.search(r"adventskalender|adventsgewinnspiel|weihnachtskalender",x.get("title",""),re.I))
+
+def daily_details(items,old,now):
+ import time
+ today=now.date().isoformat()
+ prior={x.get("id"):x for x in old}
+ candidates=[x for x in items if is_calendar(x)]
+ for x in candidates:
+  for k in ("answer","answerSource","answerKind","question","dailyPrize","dailyDate"):
+   x.pop(k,None)
+  prev=prior.get(x.get("id"),{})
+  if prev.get("dailyDate")==today and prev.get("directUrl")==x.get("directUrl"):
+   for k in ("answer","answerSource","answerKind","question","dailyPrize","dailyDate"):
+    if k in prev: x[k]=prev[k]
+  x["dailyAttempt"]=prev.get("dailyAttempt","")
+ if now.month!=12: return
+ checked=0
+ for x in sorted(candidates,key=lambda x:x.get("dailyAttempt","")):
+  if x.get("dailyDate")==today and x.get("dailyPrize") and x.get("answer"): continue
+  u=x.get("directUrl")
+  if not u or checked>=24: continue
+  q=urllib.parse.urlsplit(u)
+  if q.scheme!="https" or not q.hostname or q.username or q.password: continue
+  checked+=1
+  x["dailyAttempt"]=now.isoformat()
+  try:
+   rp=urllib.robotparser.RobotFileParser(); rp.set_url(q.scheme+"://"+q.netloc+"/robots.txt")
+   rp.parse(get(rp.url).splitlines())
+   if not rp.can_fetch(AGENT,u): continue
+   p=AnswerPage(); p.feed(get(u))
+   lines=[" ".join(v.split()) for v in "".join(p.parts).splitlines() if v.strip()]
+   # Require the date and explicit prize/answer label on the same line.
+   date=rf"(?:{now.day}\.\s*Dezember|0?{now.day}\.12\.{now.year}|{today})"
+   for line in lines:
+    m=re.fullmatch(date+r"\s*[:–-]\s*(?:Tagesgewinn|Heutiger Gewinn|Gewinn des Tages)\s*:\s*(.{3,180})",line,re.I)
+    if m: x.update(dailyPrize=m[1],dailyDate=today)
+    m=re.fullmatch(date+r"\s*[:–-]\s*(?:Richtige Antwort|Lösungswort|Gewinnspiellösung)\s*:\s*(.{1,120})",line,re.I)
+    if m and usable_answer(m[1]): x.update(answer=m[1],answerSource=u,answerKind="published",dailyDate=today)
+  except Exception as e: print("Daily detail unavailable",type(e).__name__)
+  finally: time.sleep(1)
+ print("Daily pages checked:",checked,"dated prizes:",sum(bool(x.get("dailyPrize")) for x in candidates))
+
 def get(u):
  req=urllib.request.Request(u,headers={"User-Agent":AGENT})
  with urllib.request.urlopen(req,timeout=25) as f: return f.read(4000000).decode("utf-8","replace")
@@ -418,5 +461,6 @@ if __name__=="__main__":
  manual=[x for x in manual if not x.get("excluded") and (not x.get("id","").startswith("orig-") or x.get("end","")>=now.date().isoformat())]
  combined=[x for x in manual+items if not x.get("instagram") and not re.search(r"instagram", " ".join(str(x.get(k,"")) for k in ("title","url","directUrl")),re.I) and (not x.get("end") or x["end"]>=now.date().isoformat())]
  verify_originals(combined,old["items"],now)
+ daily_details(combined,old["items"],now)
  print("Published non-Instagram active candidates:",len(combined))
  path.write_text(json.dumps({"updated":now.isoformat(),"items":combined},ensure_ascii=False,indent=2))
