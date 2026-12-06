@@ -26,7 +26,7 @@ def parse(html,now):
   a=c["attrs"]; title=c["title"]; ident=a.get("data-id","")
   if not ident.isdigit() or not title or a.get("data-kauf","").lower() in ("ja","yes","1") or "de" not in re.split(r"[,;\s]+",a.get("data-laender","")): continue
   instagram=bool(re.search(r"instagram",title+" "+a.get("data-suche","")+" "+c["text"],re.I))
-  if a.get("data-ampel") in ("r","rot","red") and not instagram: continue
+  if instagram or a.get("data-ampel") in ("r","rot","red"): continue
   review=a.get("data-ampel")!="g" or a.get("data-kauf")!="nein"
   if re.search(r"abo nötig|kaufbeleg|sammelpostkarten|kaufaktion",c["text"],re.I): continue
   if re.search(r"werbeeinwilligung|adresshändler",a.get("data-suche","")+" "+c["text"],re.I): continue
@@ -86,7 +86,7 @@ def assess_conditions(html,x):
  de=bool(re.search(r"wohnsitz (?:in|innerhalb) (?:der bundesrepublik )?deutschland|teilnahmeberechtigt.{0,100}wohnsitz.{0,30}deutschland",body,re.I))
  no_news=bool(re.search(r"ohne newsletter(?:-abo)?|kein newsletter erforderlich|newsletter.{0,25}freiwillig",body,re.I))
  social=bool(re.search(r"instagram|facebook|tiktok",x.get("title",""),re.I))
- risk=bool(re.search(r"kauf erforderlich|kaufbeleg hochladen|freunde markieren|beitrag teilen|(?:uns|unserem account) folgen|nur für (?:österreich|die schweiz)",body,re.I))
+ risk=bool(re.search(r"(?<!kein )kauf erforderlich|kaufbeleg hochladen|freunde markieren|beitrag teilen|(?:uns|unserem account) folgen|nur für (?:österreich|die schweiz)",body,re.I))
  if free and de and not social and not risk:
   x.update(needsReview=False,review="Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",conditionsSchema=2)
  else:
@@ -97,17 +97,17 @@ def enrich(items,robots,now):
  old=json.loads(Path("giveaways.json").read_text())
  prior={x.get("id"):x for x in old.get("items",[]) if x.get("id")}
  checked=0
- for x in items:
+ for x in sorted(items,key=lambda x: prior.get(x["id"],{}).get("linkChecked","")):
   prev=prior.get(x["id"],{})
   for k in ("directUrl","answer","answerSource","answerChecked","linkChecked"):
    if prev.get(k): x[k]=prev[k]
-  if prev.get("linkChecked")==now.date().isoformat() and prev.get("conditionsSchema")==2 and not x.get("daily"):
+  if prev.get("linkChecked")==now.date().isoformat() and prev.get("conditionsSchema")==2  :
    for k in ("needsReview","review","conditionsSchema"):
     if k in prev: x[k]=prev[k]
    for k in ("answer","answerSource","answerChecked"):
     if k in prev: x[k]=prev[k]
    continue
-  if checked>=24 or not robots.can_fetch(AGENT,x["url"]): continue
+  if checked>=32 or not robots.can_fetch(AGENT,x["url"]): continue
   try:
    checked+=1
    html=get(x["url"]); answer=extract_answer(html)
@@ -156,6 +156,7 @@ def twelve(now):
    if end<now.date(): continue
    lines=[" ".join(x.split()) for x in block.splitlines() if x.strip()]
    titles=[x for x in lines if re.search(r"gewinnen|verlost|gewinnspiel|adventskalender",x,re.I) and len(x)>20 and not x.startswith(("1x","2x","3x","24x"))]
+   if re.search(r"instagram",block,re.I): continue
    if not titles: continue
    ident="12g-"+re.match(r"^/gewinnspiel/(\d+)",path)[1]
    out[ident]=dict(id=ident,title=titles[0],url=u,end=end.isoformat(),daily=False,instagram=bool(re.search(r"instagram",block,re.I)),needsReview=True,source=source,review="Wohnsitz und Teilnahmebedingungen noch prüfen")
@@ -176,7 +177,7 @@ def enrich_twelve(items,now,old):
    for k in ("detailSchema","detailChecked","needsReview","conditionsSchema","directUrl","answer","answerSource","review","daily","prize","organizer","prizeValue","excluded"):
     if k in prev: x[k]=prev[k]
    continue
-  if checked>=20 or not robots.can_fetch(AGENT,x["url"]): continue
+  if checked>=28 or not robots.can_fetch(AGENT,x["url"]): continue
   checked+=1
   try:
    html=get(x["url"]); p=AnswerPage(); p.feed(html)
@@ -371,4 +372,6 @@ if __name__=="__main__":
   manual=list({x["id"]:x for x in manual+extras}.values())
  except Exception as e: print("Extra directories unavailable:",type(e).__name__)
  manual=[x for x in manual if not x.get("excluded") and (not x.get("id","").startswith("orig-") or x.get("end","")>=now.date().isoformat())]
- path.write_text(json.dumps({"updated":now.isoformat(),"items":manual+items},ensure_ascii=False,indent=2))
+ combined=[x for x in manual+items if not x.get("instagram") and not re.search(r"instagram", " ".join(str(x.get(k,"")) for k in ("title","url","directUrl")),re.I) and (not x.get("end") or x["end"]>=now.date().isoformat())]
+ print("Published non-Instagram active candidates:",len(combined))
+ path.write_text(json.dumps({"updated":now.isoformat(),"items":combined},ensure_ascii=False,indent=2))
