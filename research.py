@@ -438,16 +438,30 @@ def more_directories(now):
  return list(out.values())
 
 if __name__=="__main__":
- robots=urllib.robotparser.RobotFileParser(); robots.set_url(urllib.parse.urljoin(SOURCE,"/robots.txt")); robots.parse(get(robots.url).splitlines())
- if not robots.can_fetch(AGENT,SOURCE): raise RuntimeError("Source disallows crawling")
- now=datetime.datetime.now(ZoneInfo("Europe/Berlin")); items=parse(get(SOURCE),now)
- full=urllib.parse.urljoin(SOURCE,"/gewinnspiele/")
- if robots.can_fetch(AGENT,full):
-  try: items=list({x["id"]:x for x in items+parse(get(full),now)}.values())
-  except Exception as e: print("Full list unavailable:",type(e).__name__)
- if not items: raise RuntimeError("No matching cards; keeping existing feed")
- enrich(items,robots,now)
- path=Path("giveaways.json"); old=json.loads(path.read_text()); manual=[x for x in old["items"] if not x.get("id","").startswith("gsc-")]
+ now=datetime.datetime.now(ZoneInfo("Europe/Berlin"))
+ path=Path("giveaways.json"); old=json.loads(path.read_text(encoding="utf-8"))
+ manual=[x for x in old["items"] if not x.get("id","").startswith("gsc-")]
+ previous=[x for x in old["items"] if x.get("id","").startswith("gsc-")]
+ items=[]; health={}
+ try:
+  robots=urllib.robotparser.RobotFileParser(); robots.set_url(urllib.parse.urljoin(SOURCE,"/robots.txt")); robots.parse(get(robots.url).splitlines())
+  for source in (SOURCE,urllib.parse.urljoin(SOURCE,"/gewinnspiele/")):
+   try:
+    if not robots.can_fetch(AGENT,source):
+     health[source]="robots_denied"; continue
+    found=parse(get(source),now)
+    health[source]="ok" if found else "empty"
+    items.extend(found)
+   except Exception as e: health[source]=type(e).__name__
+  items=list({x["id"]:x for x in items}.values())
+  if items:
+   try: enrich(items,robots,now)
+   except Exception as e: health["mainEnrichment"]=type(e).__name__
+ except Exception as e: health["mainSource"]=type(e).__name__
+ if not items or any(v!="ok" for v in health.values()):
+  fresh={x["id"]:x for x in items}
+  items=list({**{x["id"]:dict(x,needsReview=True,review="Quelle vorübergehend nicht vollständig geprüft") for x in previous},**fresh}.values())
+ print("Main source health:",health)
  try:
   extra=twelve(now)
   if extra: manual=[x for x in manual if not x.get("id","").startswith("12g-")]+extra
@@ -472,8 +486,14 @@ if __name__=="__main__":
  except Exception as e: print("Extra directories unavailable:",type(e).__name__)
  manual=[x for x in manual if not x.get("excluded") and (not x.get("id","").startswith("orig-") or x.get("end","")>=now.date().isoformat())]
  combined=[x for x in manual+items if not x.get("instagram") and not re.search(r"instagram", " ".join(str(x.get(k,"")) for k in ("title","url","directUrl")),re.I) and (not x.get("end") or x["end"]>=now.date().isoformat())]
- verify_originals(combined,old["items"],now)
- daily_details(combined,old["items"],now)
+ try: verify_originals(combined,old["items"],now)
+ except Exception as e: health["originalVerification"]=type(e).__name__
+ try: daily_details(combined,old["items"],now)
+ except Exception as e:
+  health["dailyDetails"]=type(e).__name__
+  for x in combined:
+   if is_calendar(x) and x.get("dailyDate")!=now.date().isoformat():
+    for k in ("answer","answerSource","answerKind","question","dailyPrize","dailyDate"): x.pop(k,None)
  print("Published non-Instagram active candidates:",len(combined))
  stats={}
  for x in combined:
@@ -483,4 +503,7 @@ if __name__=="__main__":
   for field,flag in (("review","needsReview"),("direct","directUrl"),("answers","answer"),("verified","originalVerified")):
    row[field]+=int(bool(x.get(flag)))
  print("Source statistics:",json.dumps({"inventory":stats,"originalScan":SOURCE_RUN},ensure_ascii=False))
- path.write_text(json.dumps({"updated":now.isoformat(),"items":combined,"sourceStats":stats,"originalScan":SOURCE_RUN},ensure_ascii=False,indent=2))
+ if not combined: raise RuntimeError("Empty feed; previous file retained")
+ tmp=path.with_suffix(".tmp")
+ tmp.write_text(json.dumps({"updated":now.isoformat(),"items":combined,"sourceStats":stats,"originalScan":SOURCE_RUN,"health":health},ensure_ascii=False,indent=2),encoding="utf-8")
+ tmp.replace(path)
