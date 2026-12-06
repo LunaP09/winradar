@@ -66,6 +66,8 @@ def extract_answer(html):
   if m:
    answer=m[1].strip()
    if usable_answer(answer): return answer
+  elif re.fullmatch(r"(?:richtige antwort|gewinnspiellösung|lösungswort|lösung des gewinnspiels)\s*:?",line,re.I) and i+1<len(lines) and usable_answer(lines[i+1]) and len(lines[i+1])<=120:
+   return lines[i+1]
  return None
 def direct_link(html,base):
  p=AnswerPage(); p.feed(html)
@@ -372,6 +374,15 @@ def directory(now):
  print("Directory candidates:",len(out)); return out
 
 SOURCE_RUN={}
+def explicit_deadline(body,now):
+ months={"januar":1,"februar":2,"märz":3,"april":4,"mai":5,"juni":6,"juli":7,"august":8,"september":9,"oktober":10,"november":11,"dezember":12}
+ prefix=r"(?:teilnahmeschluss|einsendeschluss|aktionsende|teilnahme\s+(?:ist\s+)?(?:möglich\s+)?bis|mitmachen\s+bis)\s*(?:ist|am|:|bis|zum|\s)*"
+ dates=set()
+ for m in re.finditer(prefix+r"(\d{1,2})\.\s*(\d{1,2}|"+ "|".join(months)+r")\.?\s*(20\d{2})",body,re.I):
+  try: dates.add(datetime.date(int(m[3]),int(m[2]) if m[2].isdigit() else months[m[2].lower()],int(m[1])))
+  except ValueError: pass
+ return next(iter(dates)) if len(dates)==1 else None
+
 def original_sources(now):
  import hashlib,time
  out=[]
@@ -383,7 +394,7 @@ def original_sources(now):
   ("https://www.fuersie.de/gewinnspiele","FÜR SIE",r"^/.*(?:gewinnspiel|verlosung)[^/]*"),
   ("https://www.essen-und-trinken.de/gewinnspiele","essen & trinken",r"^/.*(?:gewinnspiel|verlosung)[^/]*"),
   ("https://www.freundin.de/lifestyle/gewinnspiele","freundin",r"^/lifestyle/gewinnspiele/[^/]+"),
-  ("https://buechermenschen.de/","büchermenschen",r"^/gewinnspiel/[^/]+"),
+  ("https://buechermenschen.de/gewinnspiel/","büchermenschen",r"^/gewinnspiel/[^/]+"),
   ("https://www.antenne.de/programm/aktionen/","ANTENNE BAYERN",r"^/programm/aktionen/[^/]+"),
   ("https://www.starradio.bayern/winzone/","Star Radio Bayern",r"^/winzone/[^/]+"),
  ):
@@ -405,11 +416,13 @@ def original_sources(now):
      metric["checked"]+=1
      time.sleep(1); html=get(u); p=AnswerPage(); p.feed(html); body=" ".join(" ".join(p.parts).split())
      if re.search(r"leider zu spät|gewinnspiel ist abgelaufen|kaufbeleg hochladen|kostenpflichtige hotline|freunde markieren|beitrag teilen",body,re.I): continue
-     m=re.search(r"(?:teilnahmeschluss|einsendeschluss)\s*(?:ist|am|:)?\s*(\d{1,2}\.\d{1,2}\.\d{4})",body,re.I)
-     if not m: continue
-     end=datetime.datetime.strptime(m[1],"%d.%m.%Y").date()
-     if end<now.date(): continue
-     if not re.search(r"formular|online teilnehmen|online mitmachen",body,re.I): continue
+     end=explicit_deadline(body,now)
+     if not end:
+      metric["noDeadline"]=metric.get("noDeadline",0)+1; continue
+     if end<now.date():
+      metric["expired"]=metric.get("expired",0)+1; continue
+     if not re.search(r"formular|online teilnehmen|online mitmachen|jetzt mitmachen|jetzt teilnehmen|hier teilnehmen|hier mitmachen",body,re.I) and not re.search(r"<form\b",html,re.I):
+      metric["noParticipation"]=metric.get("noParticipation",0)+1; continue
      if re.search(r"teilnahme (?:erfolgt )?ausschließlich (?:über|per) (?:whatsapp|instagram)|live im radio mitspielen",body,re.I): continue
      x=dict(id="orig-"+hashlib.sha256(u.encode()).hexdigest()[:20],title=title,url=u,directUrl=u,organizer=organizer,end=end.isoformat(),daily=False,source=source,needsReview=True,review="Originalquelle: Teilnahmebedingungen prüfen")
      a=extract_answer(html)
