@@ -119,6 +119,48 @@ def enrich(items,robots,now):
    if answer: x.update(answer=answer,answerSource=x["url"],answerKind="published")
   except Exception as e: print("Answer lookup failed:",x["id"],type(e).__name__)
   time.sleep(1)
+def verify_originals(items,old,now):
+ import time
+ prior={x.get("id"):x for x in old}
+ robots_cache={}
+ checked=0
+ today=now.date().isoformat()
+ for x in sorted(items,key=lambda x: prior.get(x.get("id"),{}).get("originalChecked","")):
+  u=x.get("directUrl")
+  if not u or x.get("instagram"): continue
+  q=urllib.parse.urlsplit(u)
+  if q.scheme!="https" or not q.hostname or q.username or q.password: continue
+  if q.hostname in ("gewinnspielchecker.de","www.12gewinn.de","12gewinn.de"): continue
+  prev=prior.get(x.get("id"),{})
+  if prev.get("directUrl")==u and prev.get("originalChecked")==today:
+   for k in ("originalChecked","originalReview","originalVerified","answer","answerSource","answerKind"):
+    if k in prev: x[k]=prev[k]
+   if prev.get("originalVerified"): x["needsReview"]=False
+   continue
+  if checked>=24: continue
+  try:
+   origin=q.scheme+"://"+q.netloc
+   if origin not in robots_cache:
+    rp=urllib.robotparser.RobotFileParser(); rp.set_url(origin+"/robots.txt")
+    rp.parse(get(rp.url).splitlines()); robots_cache[origin]=rp
+   if not robots_cache[origin].can_fetch(AGENT,u): continue
+   checked+=1
+   html=get(u); p=AnswerPage(); p.feed(html)
+   body=" ".join(" ".join(p.parts).split())
+   probe={**x}; assess_conditions(html,probe)
+   form=bool(re.search(r"<form\\b",html,re.I))
+   risk=bool(re.search(r"teilnahme (?:erfolgt )?ausschließlich (?:über|per) (?:whatsapp|instagram|facebook)|kostenpflichtige (?:sms|hotline)|kaufbeleg hochladen",body,re.I))
+   x["originalChecked"]=today
+   x["originalVerified"]=bool(form and not risk and not probe["needsReview"])
+   x["originalReview"]="Originalseite geprüft; Bedingungen vollständig bestätigt" if x["originalVerified"] else "Originalseite geprüft; Bedingungen noch offen"
+   if x["originalVerified"]: x["needsReview"]=False
+   elif risk: x["needsReview"]=True
+   a=extract_answer(html)
+   if a: x.update(answer=a,answerSource=u,answerKind="published")
+  except Exception as e: print("Original verification unavailable",type(e).__name__)
+  time.sleep(1)
+ print("Original pages checked:",checked)
+
 def get(u):
  req=urllib.request.Request(u,headers={"User-Agent":AGENT})
  with urllib.request.urlopen(req,timeout=25) as f: return f.read(4000000).decode("utf-8","replace")
@@ -270,6 +312,7 @@ def original_sources(now):
  import hashlib,time
  out=[]
  for source,organizer,pattern in (
+  ("https://www.fantasy.de/aktionen-events/aktuelle-programm-aktionen","Radio Fantasy",r"^/aktionen-events/aktuelle-programm-aktionen/[^/]+"),
   ("https://www.freundin.de/lifestyle/gewinnspiele","freundin",r"^/lifestyle/gewinnspiele/[^/]+"),
   ("https://buechermenschen.de/","büchermenschen",r"^/gewinnspiel/[^/]+"),
   ("https://www.antenne.de/programm/aktionen/","ANTENNE BAYERN",r"^/programm/aktionen/[^/]+"),
@@ -295,6 +338,7 @@ def original_sources(now):
      end=datetime.datetime.strptime(m[1],"%d.%m.%Y").date()
      if end<now.date(): continue
      if not re.search(r"formular|online teilnehmen|online mitmachen",body,re.I): continue
+     if re.search(r"teilnahme (?:erfolgt )?ausschließlich (?:über|per) (?:whatsapp|instagram)|live im radio mitspielen",body,re.I): continue
      x=dict(id="orig-"+hashlib.sha256(u.encode()).hexdigest()[:20],title=title,url=u,directUrl=u,organizer=organizer,end=end.isoformat(),daily=False,source=source,needsReview=True,review="Originalquelle: Teilnahmebedingungen prüfen")
      a=extract_answer(html)
      if a: x.update(answer=a,answerSource=u,answerKind="published")
@@ -373,5 +417,6 @@ if __name__=="__main__":
  except Exception as e: print("Extra directories unavailable:",type(e).__name__)
  manual=[x for x in manual if not x.get("excluded") and (not x.get("id","").startswith("orig-") or x.get("end","")>=now.date().isoformat())]
  combined=[x for x in manual+items if not x.get("instagram") and not re.search(r"instagram", " ".join(str(x.get(k,"")) for k in ("title","url","directUrl")),re.I) and (not x.get("end") or x["end"]>=now.date().isoformat())]
+ verify_originals(combined,old["items"],now)
  print("Published non-Instagram active candidates:",len(combined))
  path.write_text(json.dumps({"updated":now.isoformat(),"items":combined},ensure_ascii=False,indent=2))
