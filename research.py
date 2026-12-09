@@ -26,7 +26,7 @@ def parse(html,now):
   a=c["attrs"]; title=c["title"]; ident=a.get("data-id","")
   if not ident.isdigit() or not title or a.get("data-kauf","").lower() in ("ja","yes","1") or "de" not in re.split(r"[,;\s]+",a.get("data-laender","")): continue
   instagram=bool(re.search(r"instagram",title+" "+a.get("data-suche","")+" "+c["text"],re.I))
-  if instagram or a.get("data-ampel") in ("r","rot","red"): continue
+  if a.get("data-ampel") in ("r","rot","red"): continue
   review=a.get("data-ampel")!="g" or a.get("data-kauf")!="nein"
   if re.search(r"abo nötig|kaufbeleg|sammelpostkarten|kaufaktion",c["text"],re.I): continue
   if re.search(r"werbeeinwilligung|adresshändler",a.get("data-suche","")+" "+c["text"],re.I): continue
@@ -263,7 +263,7 @@ def twelve(now):
    if end<now.date(): continue
    lines=[" ".join(x.split()) for x in block.splitlines() if x.strip()]
    titles=[x for x in lines if re.search(r"gewinnen|verlost|gewinnspiel|adventskalender",x,re.I) and len(x)>20 and not x.startswith(("1x","2x","3x","24x"))]
-   if re.search(r"instagram",block,re.I): continue
+   
    if not titles: continue
    ident="12g-"+re.match(r"^/gewinnspiel/(\d+)",path)[1]
    out[ident]=dict(id=ident,title=titles[0],url=u,end=end.isoformat(),daily=False,instagram=bool(re.search(r"instagram",block,re.I)),needsReview=True,source=source,review="Wohnsitz und Teilnahmebedingungen noch prüfen")
@@ -518,7 +518,11 @@ if __name__=="__main__":
   manual=list({x["id"]:x for x in manual+extras}.values())
  except Exception as e: print("Extra directories unavailable:",type(e).__name__)
  manual=[x for x in manual if not x.get("excluded") and (not x.get("id","").startswith("orig-") or x.get("end","")>=now.date().isoformat())]
- combined=[x for x in manual+items if not x.get("instagram") and not re.search(r"instagram", " ".join(str(x.get(k,"")) for k in ("title","url","directUrl")),re.I) and (not x.get("end") or x["end"]>=now.date().isoformat())]
+ combined=[x for x in manual+items if (not x.get("end") or x["end"]>=now.date().isoformat())]
+ for x in combined:
+  if x.get("instagram") or re.search(r"instagram", " ".join(str(x.get(k,"")) for k in ("title","url","directUrl")),re.I):
+   x.update(instagram=True,needsReview=True)
+ combined=[x for x in combined if not x.get("instagram") or x.get("end")]
  try: verify_originals(combined,old["items"],now)
  except Exception as e: health["originalVerification"]=type(e).__name__
  try: daily_details(combined,old["items"],now)
@@ -527,7 +531,7 @@ if __name__=="__main__":
   for x in combined:
    if is_calendar(x) and x.get("dailyDate")!=now.date().isoformat():
     for k in ("answer","answerSource","answerKind","question","dailyPrize","dailyDate"): x.pop(k,None)
- print("Published non-Instagram active candidates:",len(combined))
+ print("Published active candidates:",len(combined))
  stats={}
  for x in combined:
   key=x.get("source") or "unknown"
