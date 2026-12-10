@@ -494,6 +494,8 @@ def more_directories(now):
  return list(out.values())
 
 if __name__=="__main__":
+ import time
+ started=time.monotonic()
  now=datetime.datetime.now(ZoneInfo("Europe/Berlin"))
  path=Path("giveaways.json"); old=json.loads(path.read_text(encoding="utf-8"))
  manual=[x for x in old["items"] if not x.get("id","").startswith("gsc-")]
@@ -569,6 +571,35 @@ if __name__=="__main__":
   for x in combined:
    if is_calendar(x) and x.get("dailyDate")!=now.date().isoformat():
     for k in ("answer","answerSource","answerKind","question","dailyPrize","dailyDate"): x.pop(k,None)
+ # Discover candidate organizer domains from already extracted original links.
+ discovered={}
+ for x in combined:
+  u=x.get("directUrl","")
+  try:
+   q=urllib.parse.urlsplit(u)
+   if q.scheme!="https" or not q.hostname or q.username or q.password: continue
+   if re.search(r"instagram|facebook|tiktok|google|gewinnspielchecker|12gewinn|gewinnhai|gleam|typeform|linktr",q.hostname,re.I): continue
+   origin=q.scheme+"://"+q.netloc
+   discovered[origin]=discovered.get(origin,0)+1
+  except ValueError: continue
+ health["candidateSources"]=str(len(discovered))+" mögliche Veranstalterdomains"
+ # Flag malformed destinations; never invent missing metadata or remove uncertain contests.
+ for x in combined:
+  for field in ("url","directUrl"):
+   if not x.get(field): continue
+   try:
+    q=urllib.parse.urlsplit(x[field])
+    valid=q.scheme in ("http","https") and bool(q.hostname) and not q.username and not q.password
+   except ValueError: valid=False
+   if not valid:
+    x["needsReview"]=True
+    x["review"]="Ungültiger Link; Teilnahme prüfen"
+    if field=="directUrl": x.pop(field,None)
+  if not x.get("end"):
+   x["needsReview"]=True
+   x["review"]="Teilnahmefrist nicht bestätigt"
+ old_ids={x.get("id") for x in old["items"]}
+ new_count=len({x.get("id") for x in combined}-old_ids)
  print("Published active candidates:",len(combined))
  stats={}
  for x in combined:
@@ -580,5 +611,5 @@ if __name__=="__main__":
  print("Source statistics:",json.dumps({"inventory":stats,"originalScan":SOURCE_RUN},ensure_ascii=False))
  if not combined: raise RuntimeError("Empty feed; previous file retained")
  tmp=path.with_suffix(".tmp")
- tmp.write_text(json.dumps({"updated":now.isoformat(),"items":combined,"sourceStats":stats,"originalScan":SOURCE_RUN,"health":health,"lastVerification":last_verify},ensure_ascii=False,indent=2),encoding="utf-8")
+ tmp.write_text(json.dumps({"updated":now.isoformat(),"items":combined,"sourceStats":stats,"originalScan":SOURCE_RUN,"health":health,"lastVerification":last_verify,"durationSeconds":round(time.monotonic()-started,1),"newCount":new_count,"candidateSources":dict(sorted(discovered.items(),key=lambda kv:-kv[1])[:100])},ensure_ascii=False,indent=2),encoding="utf-8")
  tmp.replace(path)
