@@ -169,7 +169,7 @@ def verify_originals(items,old,now):
    html=get(u); p=AnswerPage(); p.feed(html)
    body=" ".join(" ".join(p.parts).split())
    probe={**x}; assess_conditions(html,probe)
-   form=bool(re.search(r"<form\\b",html,re.I))
+   form=bool(re.search(r"<form\b",html,re.I))
    risk=bool(re.search(r"teilnahme (?:erfolgt )?ausschließlich (?:über|per) (?:whatsapp|instagram|facebook)|kostenpflichtige (?:sms|hotline)|kaufbeleg hochladen",body,re.I))
    x["originalChecked"]=today
    x["originalVerified"]=bool(form and not risk and not probe["needsReview"])
@@ -203,6 +203,9 @@ def daily_details(items,old,now):
  checked=0
  for x in sorted(candidates,key=lambda x:x.get("dailyAttempt","")):
   if x.get("dailyDate")==today and x.get("dailyPrize") and x.get("answer"): continue
+  try:
+   if (now-datetime.datetime.fromisoformat(x["dailyAttempt"])).total_seconds()<3600: continue
+  except (ValueError,TypeError,KeyError): pass
   u=x.get("directUrl")
   if not u or checked>=24: continue
   q=urllib.parse.urlsplit(u)
@@ -226,9 +229,13 @@ def daily_details(items,old,now):
   finally: time.sleep(1)
  print("Daily pages checked:",checked,"dated prizes:",sum(bool(x.get("dailyPrize")) for x in candidates))
 
+FETCH_CACHE={}
 def get(u):
+ if u in FETCH_CACHE: return FETCH_CACHE[u]
  req=urllib.request.Request(u,headers={"User-Agent":AGENT})
- with urllib.request.urlopen(req,timeout=25) as f: return f.read(4000000).decode("utf-8","replace")
+ with urllib.request.urlopen(req,timeout=25) as f: body=f.read(4000000).decode("utf-8","replace")
+ FETCH_CACHE[u]=body
+ return body
 class Twelve(HTMLParser):
  def __init__(self): super().__init__(); self.parts=[]; self.link=None; self.links=[]; self.headings=[]; self.heading=None
  def handle_starttag(self,t,attrs):
@@ -539,7 +546,22 @@ if __name__=="__main__":
   if x.get("instagram") or re.search(r"instagram", " ".join(str(x.get(k,"")) for k in ("title","url","directUrl")),re.I):
    x.update(instagram=True,needsReview=True)
  combined=[x for x in combined if not x.get("instagram") or x.get("end")]
- try: verify_originals(combined,old["items"],now)
+ last_verify=old.get("lastVerification","")
+ try:
+  due=not last_verify or (now-datetime.datetime.fromisoformat(last_verify)).total_seconds()>=21600
+ except (ValueError,TypeError): due=True
+ try:
+  if due:
+   verify_originals(combined,old["items"],now)
+   last_verify=now.isoformat()
+  else:
+   prior={x.get("id"):x for x in old["items"]}
+   for x in combined:
+    prev=prior.get(x.get("id"),{})
+    if x.get("directUrl") and prev.get("directUrl")==x.get("directUrl"):
+     for k in ("originalChecked","originalReview","originalVerified"):
+      if k in prev: x[k]=prev[k]
+     if prev.get("originalVerified"): x["needsReview"]=False
  except Exception as e: health["originalVerification"]=type(e).__name__
  try: daily_details(combined,old["items"],now)
  except Exception as e:
@@ -558,5 +580,5 @@ if __name__=="__main__":
  print("Source statistics:",json.dumps({"inventory":stats,"originalScan":SOURCE_RUN},ensure_ascii=False))
  if not combined: raise RuntimeError("Empty feed; previous file retained")
  tmp=path.with_suffix(".tmp")
- tmp.write_text(json.dumps({"updated":now.isoformat(),"items":combined,"sourceStats":stats,"originalScan":SOURCE_RUN,"health":health},ensure_ascii=False,indent=2),encoding="utf-8")
+ tmp.write_text(json.dumps({"updated":now.isoformat(),"items":combined,"sourceStats":stats,"originalScan":SOURCE_RUN,"health":health,"lastVerification":last_verify},ensure_ascii=False,indent=2),encoding="utf-8")
  tmp.replace(path)
