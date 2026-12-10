@@ -71,7 +71,7 @@ def extract_answer(html):
  return None
 def direct_link(html,base):
  p=AnswerPage(); p.feed(html)
- blocked=("gewinnspielchecker.de","12gewinn.de","gewinnspielverzeichnis.de","gute-adventskalender.de","google.com","doubleclick.net")
+ blocked=("gewinnspielchecker.de","12gewinn.de","gewinnspielverzeichnis.de","gute-adventskalender.de","gewinnhai.de","gewinnguide.de","gewinnspiele-markt.de","google.com","doubleclick.net")
  for href,label in p.links:
   label=" ".join(label.split())
   if not re.fullmatch(r"(?:jetzt\s+)?(?:kostenlos\s+)?(?:teilnehmen|mitmachen|zum gewinnspiel|zur teilnahme|zum veranstalter|direkt zum gewinnspiel|direkt zum veranstalter|zum teilnahmeformular|gewinnspiel öffnen)(?:\s*[→»↗])?",label,re.I): continue
@@ -504,6 +504,39 @@ def more_directories(now):
   except Exception as e: print("Extra directory unavailable",source,type(e).__name__)
  return list(out.values())
 
+def enrich_extra(items, old, now):
+ prior={x.get("id"):x for x in old if x.get("id")}
+ checked=0
+ robots_cache={}
+ for x in sorted((v for v in items if v.get("id","").startswith("extra-")),key=lambda v:prior.get(v["id"],{}).get("extraChecked","")):
+  prev=prior.get(x["id"],{})
+  if prev.get("url")==x.get("url"):
+   for k in ("directUrl","extraChecked","answer","answerSource","review","needsReview"):
+    if k in prev: x[k]=prev[k]
+  if checked>=12 or x.get("extraChecked")==now.date().isoformat(): continue
+  u=x.get("url","")
+  try:
+   q=urllib.parse.urlsplit(u)
+   if q.scheme!="https" or not q.hostname or q.username or q.password: continue
+   if q.hostname not in ("www.gewinnhai.de","gewinnhai.de","gewinnguide.de","www.gewinnguide.de","www.gewinnspiele-markt.de","gewinnspiele-markt.de"):
+    x["directUrl"]=u
+    continue
+   checked+=1
+   origin=q.scheme+"://"+q.netloc
+   if origin not in robots_cache:
+    robot=urllib.robotparser.RobotFileParser()
+    robot.set_url(origin+"/robots.txt")
+    robot.parse(get(robot.url).splitlines())
+    robots_cache[origin]=robot
+   if not robots_cache[origin].can_fetch(AGENT,u): continue
+   html=get(u)
+   link=direct_link(html,u)
+   if link: x["directUrl"]=link
+   x["extraChecked"]=now.date().isoformat()
+  except Exception as e:
+   print("Extra detail unavailable",type(e).__name__)
+ print("Extra details checked:",checked)
+
 def merge_candidates(existing, incoming):
  # Preserve legacy entries without IDs; never discard an entire source for one missing ID.
  merged={}
@@ -584,6 +617,7 @@ if __name__=="__main__":
  try:
   extras=more_directories(now)
   manual=merge_candidates(manual,extras)
+  enrich_extra(manual,old["items"],now)
  except Exception as e:
   health["extraDirectories"]=type(e).__name__
   print("Extra directories unavailable:",type(e).__name__,str(e))
