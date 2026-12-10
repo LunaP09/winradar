@@ -32,6 +32,8 @@ jobs:
           print("Research smoke tests passed")
           PY
       - run: python3 research.py
+        env:
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
       - run: |
           git config user.name "WinRadar Research"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
