@@ -248,10 +248,23 @@ class Twelve(HTMLParser):
 def twelve(now):
  base="https://www.12gewinn.de"; robots=urllib.robotparser.RobotFileParser(); robots.set_url(base+"/robots.txt"); robots.parse(get(robots.url).splitlines())
  out={}
- for page in ("/kostenlose-gewinnspiele","/adventskalender-gewinnspiele","/gewinnspiele","/gewinnspiele-ohne-newsletter"):
+ pages=["/kostenlose-gewinnspiele","/adventskalender-gewinnspiele","/gewinnspiele","/gewinnspiele-ohne-newsletter"]
+ seen=set()
+ for page in pages:
+  if page in seen or len(seen)>=16: continue
+  seen.add(page)
   source=base+page
   if not robots.can_fetch(AGENT,source): continue
-  p=Twelve(); p.feed(get(source)); body="".join(p.parts); last=0
+  try: html=get(source)
+  except Exception as e: print("12Gewinn page unavailable",source,type(e).__name__); continue
+  nav=AnswerPage(); nav.feed(html)
+  for href,label in nav.links:
+   q=urllib.parse.urlsplit(urllib.parse.urljoin(source,href))
+   if q.hostname!="www.12gewinn.de" or not re.fullmatch(r"/(?:kostenlose-gewinnspiele|adventskalender-gewinnspiele|gewinnspiele|gewinnspiele-ohne-newsletter)(?:/seite/\d+)?/?",q.path): continue
+   if not (re.fullmatch(r"\s*(?:\d+|weiter|nächste(?: seite)?|»|›)\s*",label,re.I) or re.search(r"(?:^|&)(?:page|seite|p)=\d+(?:&|$)",q.query)): continue
+   target=q.path+("?" + q.query if q.query else "")
+   if target not in pages and len(pages)<16: pages.append(target)
+  p=Twelve(); p.feed(html); body="".join(p.parts); last=0
   for pos,href,label in p.links:
    u=urllib.parse.urljoin(base,href); path=urllib.parse.urlsplit(u).path
    if not re.match(r"^/gewinnspiel/\d+",path) or urllib.parse.urlsplit(u).netloc!="www.12gewinn.de": continue
@@ -275,11 +288,14 @@ def enrich_twelve(items,now,old):
  prior={x.get("id"):x for x in old}
  robots=urllib.robotparser.RobotFileParser(); robots.set_url("https://www.12gewinn.de/robots.txt"); robots.parse(get(robots.url).splitlines())
  checked=0
- for x in items:
+ for x in sorted(items,key=lambda x: prior.get(x.get("id"),{}).get("detailChecked","")):
   if not x.get("id","").startswith("12g-"): continue
   prev=prior.get(x["id"],{})
   for k in ("directUrl","prize","organizer","prizeValue","answer","answerSource"):
    if prev.get("detailSchema")==8 and prev.get(k): x.setdefault(k,prev[k])
+  if prev.get("detailSchema")==8 and prev.get("url")==x.get("url"):
+   for k in ("detailSchema","detailChecked","needsReview","conditionsSchema","review","daily","excluded","answerKind"):
+    if k in prev: x[k]=prev[k]
   if prev.get("detailChecked")==now.date().isoformat() and prev.get("detailSchema")==8:
    for k in ("detailSchema","detailChecked","needsReview","conditionsSchema","directUrl","answer","answerSource","review","daily","prize","organizer","prizeValue","excluded"):
     if k in prev: x[k]=prev[k]
@@ -439,7 +455,7 @@ def original_sources(now):
 def more_directories(now):
  import hashlib
  out={}
- for source in ("https://www.gewinnhai.de/kostenlose-gewinnspiele","https://gewinnguide.de/gewinnspiele/","https://www.gewinnspiele-markt.de/aktuelle-gewinnspiele.html"):
+ for source in ("https://www.gewinnhai.de/gewinnspiele","https://www.gewinnhai.de/kostenlose-gewinnspiele","https://gewinnguide.de/gewinnspiele/","https://www.gewinnspiele-markt.de/aktuelle-gewinnspiele.html"):
   try:
    robots=urllib.robotparser.RobotFileParser(); robots.set_url(urllib.parse.urljoin(source,"/robots.txt")); robots.parse(get(robots.url).splitlines())
    if not robots.can_fetch(AGENT,source): continue
