@@ -537,6 +537,13 @@ def enrich_extra(items, old, now):
    print("Extra detail unavailable",type(e).__name__)
  print("Extra details checked:",checked)
 
+NICHE_BLOCKED=("gewinnspielchecker.de","12gewinn.de","gewinnhai.de","gewinnspiele-markt.de","gewinnspielverzeichnis.de","gute-adventskalender.de","gewinnguide.de","gewinnspiele.de","gewinnspiel.de","instagram.com","facebook.com","pinterest.com","tiktok.com")
+def niche_url(u):
+ try:
+  q=urllib.parse.urlsplit(u); host=q.hostname or ""
+  return q.scheme=="https" and bool(host) and not q.username and not q.password and not any(host==d or host.endswith("."+d) for d in NICHE_BLOCKED)
+ except ValueError: return False
+
 def niche_search(now, old, health):
  import os, hashlib
  key=os.environ.get("TAVILY_API_KEY")
@@ -551,40 +558,52 @@ def niche_search(now, old, health):
  if budget.get("slot")==slot or budget.get("used",0)>=900: return []
  budget["slot"]=slot
  queries=[
-  "Gewinnspiel Augsburg Schwaben wir verlosen Teilnahmeschluss",
-  "kleiner Onlineshop Manufaktur Gewinnspiel Einsendeschluss Deutschland",
-  "Stadtmagazin regionale Verlosung Teilnahmeschluss Deutschland",
-  "Kundenmagazin Gewinnspiel Einsendeschluss Deutschland",
-  "Tourismus Ferienregion Gewinnspiel Verlosung Deutschland",
-  "Hofladen Einzelhandel Gewinnspiel Teilnahmeschluss",
-  "Gewinnspiel per E-Mail unter allen Einsendungen Deutschland",
-  "kleiner Verlag Buch Gewinnspiel Einsendeschluss",
-  "lokaler Radiosender Verlosung Gewinnspiel Bayern",
-  "Gewinnspiel mehrere Gewinner Selbstabholung Deutschland"]
- out=[]
- seen=set()
+  '"wir verlosen" "Teilnahmeschluss" Augsburg Schwaben',
+  '"zu gewinnen" "Einsendeschluss" Manufaktur Onlineshop',
+  '"wir verlosen" "Teilnahmeschluss" Stadtmagazin',
+  '"Gewinnspiel" "Einsendeschluss" Kundenmagazin',
+  '"Gewinnspiel" "Teilnahmeschluss" Tourismus Ferienregion',
+  '"wir verlosen" "Gewinnspiel" Hofladen Einzelhandel',
+  '"unter allen Einsendungen" "Gewinnspiel" E-Mail',
+  '"wir verlosen" "Einsendeschluss" Verlag',
+  '"Gewinnspiel" "Teilnahmeschluss" Lokalradio Bayern',
+  '"Gewinnspiel" "Selbstabholung" "Teilnahmeschluss"']
+ out=[]; seen=set(); checked=0; rejected=0
  offset=(now.day*3+now.hour//8)*3 % len(queries)
+ months=("Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember")
  for query in (queries+queries)[offset:offset+3]:
   if budget["used"]>=900: break
   budget["used"]+=1
   try:
-   payload=json.dumps({"query":query+" "+str(now.year),"search_depth":"basic","max_results":5,"include_answer":False,"include_raw_content":False,"exclude_domains":["gewinnspielchecker.de","12gewinn.de","gewinnhai.de","instagram.com","facebook.com"]}).encode()
+   payload=json.dumps({"query":query+" "+months[now.month-1]+" "+str(now.year),"search_depth":"basic","max_results":15,"include_answer":False,"include_raw_content":False,"exclude_domains":list(NICHE_BLOCKED)}).encode()
    req=urllib.request.Request("https://api.tavily.com/search",data=payload,headers={"Authorization":"Bearer "+key,"Content-Type":"application/json"})
    with urllib.request.urlopen(req,timeout=20) as response: data=json.load(response)
    for result in data.get("results",[]):
-    u=result.get("url",""); q=urllib.parse.urlsplit(u)
-    if q.scheme!="https" or not q.hostname or q.username or q.password or u in seen: continue
+    u=result.get("url","")
+    if not niche_url(u) or u in seen: continue
     seen.add(u)
-    body=result.get("content",""); title=result.get("title","").strip()
+    title=result.get("title","").strip(); body=result.get("content","")
+    if not title or re.search(r"seite\s+\d+|gewinnspielübersicht|alle gewinnspiele|gewinnspielportal",title,re.I): continue
+    if not re.search(r"gewinnspiel|verlos|zu gewinnen",title+" "+body,re.I): continue
+    if checked>=9: continue
+    checked+=1
+    try:
+     robot=urllib.robotparser.RobotFileParser()
+     robot.set_url(urllib.parse.urljoin(u,"/robots.txt"))
+     robot.parse(get(robot.url).splitlines())
+     if not robot.can_fetch(AGENT,u): continue
+     p=AnswerPage(); p.feed(get(u)); body=" ".join(" ".join(p.parts).split())
+    except Exception: continue
     end=explicit_deadline(body,now)
-    if not end or end<now.date() or not title or not re.search(r"gewinnspiel|verlos|zu gewinnen",title+" "+body,re.I): continue
-    if re.search(r"kaufbeleg hochladen|kaufpflicht|kostenpflichtige teilnahme|nur für (?:österreich|die schweiz)",body,re.I): continue
+    if not end or end<now.date() or not re.search(r"teilnehmen|mitmachen|einsenden|teilnahmeformular|einsendung",body,re.I):
+     rejected+=1; continue
+    if re.search(r"kaufbeleg hochladen|(?<!keine )(?<!ohne )kaufpflicht|kostenpflichtige teilnahme|nur für (?:österreich|die schweiz)",body,re.I): continue
     ident="niche-"+hashlib.sha256(u.encode()).hexdigest()[:20]
-    out.append(dict(id=ident,title=title,url=u,directUrl=u,end=end.isoformat(),daily=False,source="Tavily Nischenrecherche",needsReview=True,review="Suchtreffer: Teilnahmebedingungen auf Originalseite prüfen"))
+    out.append(dict(id=ident,title=title,url=u,directUrl=u,end=end.isoformat(),daily=False,source="Tavily Nischenrecherche",needsReview=True,review="Originalseite geprüft; Teilnahmebedingungen noch nicht vollständig bestätigt"))
   except Exception as e:
    health["Tavily"]="Suchfehler: "+type(e).__name__
    break
- health.setdefault("Tavily",str(len(out))+" Kandidaten; "+str(budget["used"])+" Suchversuche im Monat")
+ health.setdefault("Tavily",str(len(out))+" Kandidaten; "+str(checked)+" Originalseiten geprüft; "+str(rejected)+" ohne eindeutige Frist/Teilnahme; "+str(budget["used"])+" Suchversuche im Monat")
  return out
 
 def merge_candidates(existing, incoming):
@@ -673,6 +692,7 @@ if __name__=="__main__":
   print("Extra directories unavailable:",type(e).__name__,str(e))
  try: manual=merge_candidates(manual,niche_search(now,old,health))
  except Exception as e: health["Tavily"]=type(e).__name__
+ manual=[x for x in manual if not x.get("id","").startswith("niche-") or niche_url(x.get("url",""))]
  manual=[x for x in manual if not x.get("excluded") and (not x.get("id","").startswith("orig-") or x.get("end","")>=now.date().isoformat())]
  combined=[x for x in manual+items if (not x.get("end") or x["end"]>=now.date().isoformat())]
  for x in combined:
