@@ -478,7 +478,8 @@ def more_directories(now):
     if re.search(r"Kaufbeleg nötig|Teilnahme\s*Kauf\b|Loskauf|kostenpflichtig|Kaufpflicht",block,re.I): continue
     dates=re.findall(r"(?:Enddatum|Teilnahmeschluss|Einsendeschluss|bis|–)\s*:?\s*(\d{1,2}\.\d{1,2}\.\d{4})",block,re.I)
     if not dates: continue
-    end=datetime.datetime.strptime(dates[-1],"%d.%m.%Y").date()
+    try: end=datetime.datetime.strptime(dates[-1],"%d.%m.%Y").date()
+    except ValueError: continue
     if end<now.date(): continue
     links=[]
     for offset,href,label in p.links:
@@ -496,6 +497,14 @@ def more_directories(now):
    print("Extra directory",source,"cumulative",len(out))
   except Exception as e: print("Extra directory unavailable",source,type(e).__name__)
  return list(out.values())
+
+def merge_candidates(existing, incoming):
+ # Preserve legacy entries without IDs; never discard an entire source for one missing ID.
+ merged={}
+ for i,x in enumerate(existing+incoming):
+  key=x.get("id") or ("legacy",x.get("url") or "",x.get("title") or "",x.get("end") or "")
+  merged[key]=x
+ return list(merged.values())
 
 if __name__=="__main__":
  import time
@@ -560,12 +569,16 @@ if __name__=="__main__":
    return age/interval
   selected=tuple(sorted(candidates,key=priority,reverse=True)[:2])
   originals=original_sources(now,selected)
-  manual=list({x["id"]:x for x in manual+originals}.values())
- except Exception as e: print("Original sources unavailable:",type(e).__name__)
+  manual=merge_candidates(manual,originals)
+ except Exception as e:
+  health["originalSources"]=type(e).__name__
+  print("Original sources unavailable:",type(e).__name__,str(e))
  try:
   extras=more_directories(now)
-  manual=list({x["id"]:x for x in manual+extras}.values())
- except Exception as e: print("Extra directories unavailable:",type(e).__name__)
+  manual=merge_candidates(manual,extras)
+ except Exception as e:
+  health["extraDirectories"]=type(e).__name__
+  print("Extra directories unavailable:",type(e).__name__,str(e))
  manual=[x for x in manual if not x.get("excluded") and (not x.get("id","").startswith("orig-") or x.get("end","")>=now.date().isoformat())]
  combined=[x for x in manual+items if (not x.get("end") or x["end"]>=now.date().isoformat())]
  for x in combined:
