@@ -537,6 +537,56 @@ def enrich_extra(items, old, now):
    print("Extra detail unavailable",type(e).__name__)
  print("Extra details checked:",checked)
 
+def niche_search(now, old, health):
+ import os, hashlib
+ key=os.environ.get("TAVILY_API_KEY")
+ if not key:
+  health["Tavily"]="API-Key fehlt"
+  return []
+ month=now.strftime("%Y-%m")
+ budget=old.get("nicheBudget",{})
+ if budget.get("month")!=month: budget={"month":month,"used":0}
+ old["nicheBudget"]=budget
+ slot=now.strftime("%Y-%m-%d")+"-"+str(now.hour//8)
+ if budget.get("slot")==slot or budget.get("used",0)>=900: return []
+ budget["slot"]=slot
+ queries=[
+  "Gewinnspiel Augsburg Schwaben wir verlosen Teilnahmeschluss",
+  "kleiner Onlineshop Manufaktur Gewinnspiel Einsendeschluss Deutschland",
+  "Stadtmagazin regionale Verlosung Teilnahmeschluss Deutschland",
+  "Kundenmagazin Gewinnspiel Einsendeschluss Deutschland",
+  "Tourismus Ferienregion Gewinnspiel Verlosung Deutschland",
+  "Hofladen Einzelhandel Gewinnspiel Teilnahmeschluss",
+  "Gewinnspiel per E-Mail unter allen Einsendungen Deutschland",
+  "kleiner Verlag Buch Gewinnspiel Einsendeschluss",
+  "lokaler Radiosender Verlosung Gewinnspiel Bayern",
+  "Gewinnspiel mehrere Gewinner Selbstabholung Deutschland"]
+ out=[]
+ seen=set()
+ offset=(now.day*3+now.hour//8)*3 % len(queries)
+ for query in (queries+queries)[offset:offset+3]:
+  if budget["used"]>=900: break
+  budget["used"]+=1
+  try:
+   payload=json.dumps({"query":query+" "+str(now.year),"search_depth":"basic","max_results":5,"include_answer":False,"include_raw_content":False,"exclude_domains":["gewinnspielchecker.de","12gewinn.de","gewinnhai.de","instagram.com","facebook.com"]}).encode()
+   req=urllib.request.Request("https://api.tavily.com/search",data=payload,headers={"Authorization":"Bearer "+key,"Content-Type":"application/json"})
+   with urllib.request.urlopen(req,timeout=20) as response: data=json.load(response)
+   for result in data.get("results",[]):
+    u=result.get("url",""); q=urllib.parse.urlsplit(u)
+    if q.scheme!="https" or not q.hostname or q.username or q.password or u in seen: continue
+    seen.add(u)
+    body=result.get("content",""); title=result.get("title","").strip()
+    end=explicit_deadline(body,now)
+    if not end or end<now.date() or not title or not re.search(r"gewinnspiel|verlos|zu gewinnen",title+" "+body,re.I): continue
+    if re.search(r"kaufbeleg hochladen|kaufpflicht|kostenpflichtige teilnahme|nur für (?:österreich|die schweiz)",body,re.I): continue
+    ident="niche-"+hashlib.sha256(u.encode()).hexdigest()[:20]
+    out.append(dict(id=ident,title=title,url=u,directUrl=u,end=end.isoformat(),daily=False,source="Tavily Nischenrecherche",needsReview=True,review="Suchtreffer: Teilnahmebedingungen auf Originalseite prüfen"))
+  except Exception as e:
+   health["Tavily"]="Suchfehler: "+type(e).__name__
+   break
+ health.setdefault("Tavily",str(len(out))+" Kandidaten; "+str(budget["used"])+" Suchversuche im Monat")
+ return out
+
 def merge_candidates(existing, incoming):
  # Preserve legacy entries without IDs; never discard an entire source for one missing ID.
  merged={}
@@ -621,6 +671,8 @@ if __name__=="__main__":
  except Exception as e:
   health["extraDirectories"]=type(e).__name__
   print("Extra directories unavailable:",type(e).__name__,str(e))
+ try: manual=merge_candidates(manual,niche_search(now,old,health))
+ except Exception as e: health["Tavily"]=type(e).__name__
  manual=[x for x in manual if not x.get("excluded") and (not x.get("id","").startswith("orig-") or x.get("end","")>=now.date().isoformat())]
  combined=[x for x in manual+items if (not x.get("end") or x["end"]>=now.date().isoformat())]
  for x in combined:
@@ -699,5 +751,5 @@ if __name__=="__main__":
  print("Source statistics:",json.dumps({"inventory":stats,"originalScan":SOURCE_RUN},ensure_ascii=False))
  if not combined: raise RuntimeError("Empty feed; previous file retained")
  tmp=path.with_suffix(".tmp")
- tmp.write_text(json.dumps({"updated":now.isoformat(),"items":combined,"sourceStats":stats,"originalScan":SOURCE_RUN,"health":health,"lastVerification":last_verify,"durationSeconds":round(time.monotonic()-started,1),"newCount":new_count,"candidateSources":dict(sorted(discovered.items(),key=lambda kv:-kv[1])[:100]),"sourcePerformance":performance,"researchHistory":history[-200:]},ensure_ascii=False,indent=2),encoding="utf-8")
+ tmp.write_text(json.dumps({"updated":now.isoformat(),"items":combined,"sourceStats":stats,"originalScan":SOURCE_RUN,"health":health,"lastVerification":last_verify,"durationSeconds":round(time.monotonic()-started,1),"newCount":new_count,"candidateSources":dict(sorted(discovered.items(),key=lambda kv:-kv[1])[:100]),"sourcePerformance":performance,"researchHistory":history[-200:],"nicheBudget":old.get("nicheBudget",{})},ensure_ascii=False,indent=2),encoding="utf-8")
  tmp.replace(path)
