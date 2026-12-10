@@ -18,9 +18,30 @@ jobs:
       - run: |
           git config user.name "WinRadar Research"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Always integrate other changes made while discovery was running.
+          # Rebase only the generated feed; preserve all upstream code changes.
           git add giveaways.json
-          git diff --cached --quiet || git commit -m "Refresh giveaway feed"
-          git push
+          if git diff --cached --quiet; then
+            echo "No feed changes to publish."
+            exit 0
+          fi
+          git commit -m "Refresh giveaway feed"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            if ! git rebase -X theirs origin/main; then
+              echo "Feed rebase conflict; stopping without force-pushing."
+              git rebase --abort || true
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              echo "Feed published successfully."
+              exit 0
+            fi
+            echo "Another commit landed during publish; retry $attempt."
+            sleep 3
+          done
+          echo "Unable to publish feed after retries."
+          exit 1
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
