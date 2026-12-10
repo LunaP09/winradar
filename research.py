@@ -179,7 +179,11 @@ def verify_originals(items,old,now):
    a=extract_answer(html)
    if a: x.update(answer=a,answerSource=u,answerKind="published")
    quiz_details(html,x)
-  except Exception as e: print("Original verification unavailable",type(e).__name__)
+  except Exception as e:
+   x["originalReview"]="Originalseite derzeit nicht erreichbar oder nicht prüfbar"
+   x["needsReview"]=True
+   x["originalVerified"]=False
+   print("Original verification unavailable",type(e).__name__)
   time.sleep(1)
  print("Original pages checked:",checked)
 
@@ -406,7 +410,7 @@ def explicit_deadline(body,now):
   except ValueError: pass
  return next(iter(dates)) if len(dates)==1 else None
 
-def original_sources(now):
+def original_sources(now, discovered=()):
  import hashlib,time
  out=[]
  for source,organizer,pattern in (
@@ -420,7 +424,7 @@ def original_sources(now):
   ("https://buechermenschen.de/gewinnspiel/","büchermenschen",r"^/gewinnspiel/[^/]+"),
   ("https://www.antenne.de/programm/aktionen/","ANTENNE BAYERN",r"^/programm/aktionen/[^/]+"),
   ("https://www.starradio.bayern/winzone/","Star Radio Bayern",r"^/winzone/[^/]+"),
- ):
+ )+tuple(discovered):
   metric=SOURCE_RUN[source]={"status":"started","links":0,"checked":0,"accepted":0}
   try:
    robots=urllib.robotparser.RobotFileParser(); robots.set_url(urllib.parse.urljoin(source,"/robots.txt")); robots.parse(get(robots.url).splitlines())
@@ -433,7 +437,7 @@ def original_sources(now):
     label=" ".join(label.split())
     if len(label)>12 and len(label)<250 and "teilnahmebedingungen" not in label.lower(): links.setdefault(u,label)
    metric["links"]=len(links)
-   for u,title in list(links.items())[:8]:
+   for u,title in list(links.items())[:(3 if (source,organizer,pattern) in discovered else 8)]:
     if not robots.can_fetch(AGENT,u): continue
     try:
      metric["checked"]+=1
@@ -535,7 +539,21 @@ if __name__=="__main__":
   if directory_items: manual=[x for x in manual if not x.get("id","").startswith("gsv-")]+directory_items
  except Exception as e: print("Directory unavailable:",type(e).__name__,str(e))
  try:
-  originals=original_sources(now)
+  candidates=[]
+  domains=old.get("candidateSources",{})
+  # Rotate a bounded set of public organizer domains, never guess contest entries.
+  import ipaddress
+  for origin in sorted(domains):
+   try:
+    q=urllib.parse.urlsplit(origin)
+    host=q.hostname or ""
+    if q.scheme!="https" or q.username or q.password or q.port not in (None,443) or not re.fullmatch(r"[a-z0-9.-]+\.(?:de|at|ch|com|org|net)",host): continue
+    if re.search(r"(^|\.)(localhost|local|internal)$",host): continue
+    candidates.append((origin+"/",host,r"^/.*(?:gewinnspiel|verlosung|adventskalender)[^/]*"))
+   except ValueError: continue
+  offset=(now.toordinal()*24+now.hour)*2
+  selected=tuple(candidates[(offset+j)%len(candidates)] for j in range(min(2,len(candidates)))) if candidates else ()
+  originals=original_sources(now,selected)
   manual=list({x["id"]:x for x in manual+originals}.values())
  except Exception as e: print("Original sources unavailable:",type(e).__name__)
  try:
@@ -595,6 +613,8 @@ if __name__=="__main__":
     x["needsReview"]=True
     x["review"]="Ungültiger Link; Teilnahme prüfen"
     if field=="directUrl": x.pop(field,None)
+  if x.get("originalReview")=="Originalseite derzeit nicht erreichbar oder nicht prüfbar":
+   x["needsReview"]=True
   if not x.get("end"):
    x["needsReview"]=True
    x["review"]="Teilnahmefrist nicht bestätigt"
