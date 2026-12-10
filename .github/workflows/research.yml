@@ -14,6 +14,23 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+      - name: Validate research code
+        run: |
+          python3 -m py_compile research.py
+          python3 - <<'PY'
+          import datetime
+          from research import merge_candidates, explicit_deadline
+          now = datetime.datetime(2026, 12, 10)
+          legacy = {"title": "Legacy", "url": "https://example.org/a"}
+          new = {"id": "test", "title": "Test"}
+          assert merge_candidates([legacy], [new]) == [legacy, new]
+          assert len(merge_candidates([new], [new])) == 1
+          for label in ("Teilnahmeschluss: 24.12.2026", "Einsendeschluss am 24. Dezember 2026", "Teilnahmefrist: 2026-12-24"):
+              assert explicit_deadline(label, now) == datetime.date(2026, 12, 24), label
+          assert explicit_deadline("Teilnahmeschluss: 31.02.2026", now) is None
+          assert explicit_deadline("Teilnahmeschluss: 24.12.2026; Einsendeschluss: 25.12.2026", now) is None
+          print("Research smoke tests passed")
+          PY
       - run: python3 research.py
       - run: |
           git config user.name "WinRadar Research"
