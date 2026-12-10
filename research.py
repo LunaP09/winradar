@@ -403,10 +403,13 @@ def directory(now):
 SOURCE_RUN={}
 def explicit_deadline(body,now):
  months={"januar":1,"februar":2,"märz":3,"april":4,"mai":5,"juni":6,"juli":7,"august":8,"september":9,"oktober":10,"november":11,"dezember":12}
- prefix=r"(?:teilnahmeschluss|einsendeschluss|aktionsende|teilnahme\s+(?:ist\s+)?(?:möglich\s+)?bis|mitmachen\s+bis)\s*(?:ist|am|:|bis|zum|\s)*"
+ prefix=r"(?:teilnahmeschluss|einsendeschluss|aktionsende|enddatum|teilnahmefrist|teilnahme\s+(?:ist\s+)?(?:möglich\s+)?bis|mitmachen\s+bis)\s*(?:ist|am|:|bis|zum|\s)*"
  dates=set()
  for m in re.finditer(prefix+r"(\d{1,2})\.\s*(\d{1,2}|"+ "|".join(months)+r")\.?\s*(20\d{2})",body,re.I):
   try: dates.add(datetime.date(int(m[3]),int(m[2]) if m[2].isdigit() else months[m[2].lower()],int(m[1])))
+  except ValueError: pass
+ for m in re.finditer(prefix+r"(20\d{2})-(\d{2})-(\d{2})",body,re.I):
+  try: dates.add(datetime.date(int(m[1]),int(m[2]),int(m[3])))
   except ValueError: pass
  return next(iter(dates)) if len(dates)==1 else None
 
@@ -477,9 +480,11 @@ def more_directories(now):
     if len(title)<12 or not re.search(r"gewinn|verlos|advent",title,re.I): continue
     if re.search(r"Kaufbeleg nötig|Teilnahme\s*Kauf\b|Loskauf|kostenpflichtig|Kaufpflicht",block,re.I): continue
     dates=re.findall(r"(?:Enddatum|Teilnahmeschluss|Einsendeschluss|bis|–)\s*:?\s*(\d{1,2}\.\d{1,2}\.\d{4})",block,re.I)
-    if not dates: continue
-    try: end=datetime.datetime.strptime(dates[-1],"%d.%m.%Y").date()
-    except ValueError: continue
+    end=explicit_deadline(block,now)
+    if not end and dates and len(set(dates))==1:
+     try: end=datetime.datetime.strptime(dates[0],"%d.%m.%Y").date()
+     except ValueError: pass
+    if not end: continue
     if end<now.date(): continue
     links=[]
     for offset,href,label in p.links:
@@ -488,6 +493,7 @@ def more_directories(now):
      if q.scheme=="https" and q.hostname and not q.username and not q.password and u!=source: links.append(u)
     if not links: continue
     u=links[0]; ident="extra-"+hashlib.sha256((source+"|"+title+"|"+u).encode()).hexdigest()[:20]
+    if any(v["url"]==u and v["end"]==end.isoformat() for v in out.values()): continue
     x=dict(id=ident,title=title,url=u,end=end.isoformat(),daily=False,source=source,needsReview=True,instagram=bool(re.search(r"instagram",title,re.I)),review="Neue Quelle: Teilnahmebedingungen prüfen")
     span=re.search(r"(\d{1,2})\.(\d{1,2})\.\s*[–-]\s*\d{1,2}\.\d{1,2}\.(\d{4})",block)
     if span:
@@ -535,8 +541,10 @@ if __name__=="__main__":
  print("Main source health:",health)
  try:
   extra=twelve(now)
-  if extra: manual=[x for x in manual if not x.get("id","").startswith("12g-")]+extra
- except Exception as e: print("12Gewinn source unavailable:",type(e).__name__,str(e))
+  if extra: manual=merge_candidates(manual,extra)
+ except Exception as e:
+  health["12Gewinn"]=type(e).__name__
+  print("12Gewinn source unavailable:",type(e).__name__,str(e))
  try: enrich_twelve(manual,now,old["items"])
  except Exception as e: print("Detail enrichment unavailable:",type(e).__name__)
  try:
