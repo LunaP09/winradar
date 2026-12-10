@@ -551,8 +551,14 @@ if __name__=="__main__":
     if re.search(r"(^|\.)(localhost|local|internal)$",host): continue
     candidates.append((origin+"/",host,r"^/.*(?:gewinnspiel|verlosung|adventskalender)[^/]*"))
    except ValueError: continue
-  offset=(now.toordinal()*24+now.hour)*2
-  selected=tuple(candidates[(offset+j)%len(candidates)] for j in range(min(2,len(candidates)))) if candidates else ()
+  history=old.get("sourcePerformance",{})
+  def priority(candidate):
+   p=history.get(candidate[0],{})
+   try: age=(now-datetime.datetime.fromisoformat(p["last"])).total_seconds()/3600
+   except (KeyError,ValueError,TypeError): return 1000000
+   interval=6 if p.get("new",0)>0 else min(48,6*max(1,p.get("emptyStreak",1)))
+   return age/interval
+  selected=tuple(sorted(candidates,key=priority,reverse=True)[:2])
   originals=original_sources(now,selected)
   manual=list({x["id"]:x for x in manual+originals}.values())
  except Exception as e: print("Original sources unavailable:",type(e).__name__)
@@ -620,6 +626,13 @@ if __name__=="__main__":
    x["review"]="Teilnahmefrist nicht bestätigt"
  old_ids={x.get("id") for x in old["items"]}
  new_count=len({x.get("id") for x in combined}-old_ids)
+ performance=dict(old.get("sourcePerformance",{}))
+ for source,metric in SOURCE_RUN.items():
+  p=performance.get(source,{})
+  n=len({x.get("id") for x in combined if x.get("source")==source}-old_ids)
+  performance[source]={"last":now.isoformat(),"new":n,"emptyStreak":0 if n else min(20,p.get("emptyStreak",0)+1),"totalNew":p.get("totalNew",0)+n,"status":metric.get("status")}
+ history=[v for v in old.get("researchHistory",[]) if v.get("updated","") >= (now-datetime.timedelta(days=7)).isoformat()]
+ history.append({"updated":now.isoformat(),"total":len(combined),"newCount":new_count,"durationSeconds":round(time.monotonic()-started,1)})
  print("Published active candidates:",len(combined))
  stats={}
  for x in combined:
@@ -631,5 +644,5 @@ if __name__=="__main__":
  print("Source statistics:",json.dumps({"inventory":stats,"originalScan":SOURCE_RUN},ensure_ascii=False))
  if not combined: raise RuntimeError("Empty feed; previous file retained")
  tmp=path.with_suffix(".tmp")
- tmp.write_text(json.dumps({"updated":now.isoformat(),"items":combined,"sourceStats":stats,"originalScan":SOURCE_RUN,"health":health,"lastVerification":last_verify,"durationSeconds":round(time.monotonic()-started,1),"newCount":new_count,"candidateSources":dict(sorted(discovered.items(),key=lambda kv:-kv[1])[:100])},ensure_ascii=False,indent=2),encoding="utf-8")
+ tmp.write_text(json.dumps({"updated":now.isoformat(),"items":combined,"sourceStats":stats,"originalScan":SOURCE_RUN,"health":health,"lastVerification":last_verify,"durationSeconds":round(time.monotonic()-started,1),"newCount":new_count,"candidateSources":dict(sorted(discovered.items(),key=lambda kv:-kv[1])[:100]),"sourcePerformance":performance,"researchHistory":history[-200:]},ensure_ascii=False,indent=2),encoding="utf-8")
  tmp.replace(path)
