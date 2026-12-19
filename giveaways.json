@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:39:03.034780+01:00",
+  "updated": "2026-12-19T07:25:44.314858+01:00",
   "items": [
     {
       "title": "Spielplatz.de – täglicher Adventskalender (ab 1.12.)",
@@ -204,7 +204,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://aktion.saechsische.de/kalender/adventskalender26",
       "prize": "Einsendeschluss",
@@ -473,13 +473,13 @@
     },
     {
       "id": "12g-70853",
-      "title": "Reise · Smartphone · Adventskalender",
+      "title": "Alle aktuellen Gewinnspiele, Seite 5 | 12Gewinn",
       "url": "https://www.12gewinn.de/gewinnspiel/70853-kreissparkasse-goppingen-adventskalender",
       "end": "2026-12-24",
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://www.ksk-gp.de/de/home/aktionen/sparkassen-adventskalender.html",
       "prize": "Wärmepumpe",
@@ -487,8 +487,7 @@
       "prizeValue": "100.000 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-19",
-      "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-17T12:02:39.856196+01:00"
+      "conditionsSchema": 2
     },
     {
       "id": "12g-69022",
@@ -536,7 +535,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://tupperware-eu.com/de",
       "prize": "Kurzreise",
@@ -545,7 +544,7 @@
       "detailSchema": 8,
       "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-13T07:53:41.405678+01:00"
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "12g-69518",
@@ -558,11 +557,11 @@
       "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://toom.de/angebote-aktionen/adventskalender/",
-      "prize": "Gutschein",
-      "organizer": "Südkurier",
-      "prizeValue": "770 €",
+      "prize": "Kurzreise",
+      "organizer": "Landlust",
+      "prizeValue": "6.281 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-13",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-18T09:26:29.485459+01:00"
     },
@@ -606,13 +605,13 @@
     },
     {
       "id": "12g-68050",
-      "title": "Adventskalender · BRISANT ohne Newsletter/Social",
+      "title": "Alle aktuellen Gewinnspiele, Seite 2 | 12Gewinn",
       "url": "https://www.12gewinn.de/gewinnspiel/68050-brisant-adventskalender",
       "end": "2026-12-25",
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.brisant.de/redaktion/adventskalender-2026-gewinnspiel-preise-weihnachten,adventskalender-gewinnspiel-2026-100.html",
       "prize": "Überraschungspaket",
@@ -620,8 +619,7 @@
       "prizeValue": "420 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-13",
-      "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-19T01:39:03.034780+01:00"
+      "conditionsSchema": 2
     },
     {
       "id": "12g-70525",
@@ -707,7 +705,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.rhein-zeitung.de/weihnachtsgewinnspiel_arid-4002581.html",
       "prize": "Auto",
@@ -743,7 +741,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.berliner-sparkasse.de/de/home/aktionen/sparkassen-adventskalender.html?n=true",
       "prize": "Wärmepumpe",
@@ -840,7 +838,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://www.funke.fun/gewinnspiele/adventskalender",
       "prize": "Kamera",
@@ -853,13 +851,13 @@
     },
     {
       "id": "12g-69652",
-      "title": "Adventskalender · BikeX ohne Newsletter/Social",
+      "title": "Alle aktuellen Gewinnspiele, Seite 6 | 12Gewinn",
       "url": "https://www.12gewinn.de/gewinnspiel/69652-bikex-adventskalender",
       "end": "2026-12-31",
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.bike-x.de/blog/bikex-weihnachts-gewinnspiel-2026-abus-granit-super-extreme-2500/",
       "prize": "Gutschein",
@@ -867,8 +865,7 @@
       "prizeValue": "770 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-13",
-      "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-18T09:26:29.485459+01:00"
+      "conditionsSchema": 2
     },
     {
       "id": "12g-67412",
@@ -1104,7 +1101,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.ybpn.de/aktionen/online-adventskalender/",
       "prize": "Tagesgewinne",
@@ -1114,8 +1111,8 @@
       "detailChecked": "2026-12-14",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-18T09:26:29.485459+01:00"
     },
     {
@@ -1136,8 +1133,8 @@
       "detailChecked": "2026-12-14",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-18T16:50:03.329817+01:00"
     },
     {
@@ -1241,8 +1238,8 @@
       "detailChecked": "2026-12-14",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-17T22:21:56.239520+01:00"
     },
     {
@@ -1284,8 +1281,8 @@
       "detailChecked": "2026-12-14",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-18T09:26:29.485459+01:00"
     },
     {
@@ -1306,8 +1303,8 @@
       "detailChecked": "2026-12-14",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-17T00:06:34.641396+01:00"
     },
     {
@@ -1348,8 +1345,8 @@
       "detailChecked": "2026-12-14",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-17T22:21:56.239520+01:00"
     },
     {
@@ -1370,8 +1367,8 @@
       "detailChecked": "2026-12-14",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-18T09:26:29.485459+01:00"
     },
     {
@@ -1382,7 +1379,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.fritz-berger.de/adventskalender",
       "prize": "Gutschein",
@@ -1392,8 +1389,8 @@
       "detailChecked": "2026-12-15",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-18T09:26:29.485459+01:00"
     },
     {
@@ -1404,7 +1401,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.kisssalis.de/adventskalender",
       "prize": "Gutschein",
@@ -1414,8 +1411,8 @@
       "detailChecked": "2026-12-15",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-18T02:31:11.842425+01:00"
     },
     {
@@ -1458,8 +1455,8 @@
       "detailChecked": "2026-12-15",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-17T22:21:56.239520+01:00"
     },
     {
@@ -1470,7 +1467,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.therme-erding.de/adventskalender/",
       "prize": "Tagesgewinne",
@@ -1480,8 +1477,8 @@
       "detailChecked": "2026-12-15",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-18T16:50:03.329817+01:00"
     },
     {
@@ -1502,8 +1499,8 @@
       "detailChecked": "2026-12-15",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-18T09:26:29.485459+01:00"
     },
     {
@@ -1524,8 +1521,8 @@
       "detailChecked": "2026-12-15",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-18T16:50:03.329817+01:00"
     },
     {
@@ -1587,8 +1584,8 @@
       "detailChecked": "2026-12-15",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-17T00:06:34.641396+01:00"
     },
     {
@@ -1630,8 +1627,8 @@
       "detailChecked": "2026-12-15",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-19T01:39:03.034780+01:00"
     },
     {
@@ -1652,8 +1649,8 @@
       "detailChecked": "2026-12-16",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-18T16:50:03.329817+01:00"
     },
     {
@@ -1696,8 +1693,8 @@
       "detailChecked": "2026-12-16",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
-      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false
     },
     {
       "id": "12g-69272",
@@ -1751,7 +1748,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://euronics-adventskalender.de/",
       "prize": "Kamera",
@@ -1762,7 +1759,7 @@
       "conditionsSchema": 2,
       "originalReview": "Originalseite derzeit nicht erreichbar oder nicht prüfbar",
       "originalVerified": false,
-      "dailyAttempt": "2026-12-13T07:53:41.405678+01:00"
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "12g-70010",
@@ -1772,7 +1769,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.diy-academy.eu/adventskalender/",
       "prize": "Gutschein",
@@ -1854,7 +1851,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.leadingspa.com/de/service/adventskalender-2026/",
       "prize": "Wellnessurlaub",
@@ -1863,7 +1860,7 @@
       "detailSchema": 8,
       "detailChecked": "2026-12-16",
       "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-13T07:53:41.405678+01:00"
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "12g-69762",
@@ -1885,7 +1882,7 @@
       "originalChecked": "2026-12-18",
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
       "originalVerified": false,
-      "dailyAttempt": "2026-12-13T07:53:41.405678+01:00"
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "12g-69218",
@@ -1914,7 +1911,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.beat.de/news/giveaways-wert-ueber-7000-euro-jetzt-beat-adventskalender-10077469.html",
       "prize": "Powerbank",
@@ -1933,7 +1930,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.penny.de/penny-app",
       "prize": "Gutschein",
@@ -1942,7 +1939,7 @@
       "detailSchema": 8,
       "detailChecked": "2026-12-16",
       "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-13T07:53:41.405678+01:00"
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "12g-67137",
@@ -1952,7 +1949,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://zaphira.games/adventskalender/",
       "prize": "Bargeld",
@@ -2002,7 +1999,7 @@
       "detailSchema": 8,
       "detailChecked": "2026-12-16",
       "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-13T07:53:41.405678+01:00"
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "12g-69469",
@@ -2031,7 +2028,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.mdr.de/sachsenradio/programm/aktionen/teilnahmebedingungen-adventskalender-holzkunst-erzgebirge-100.html",
       "prize": "Gutschein",
@@ -2119,7 +2116,7 @@
       "detailSchema": 8,
       "detailChecked": "2026-12-17",
       "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-13T07:53:41.405678+01:00",
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00",
       "originalChecked": "2026-12-18",
       "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen"
@@ -2197,7 +2194,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.berchtesgaden.de/staade-zeit/advent-gewinnspiel",
       "prize": "Hotelübernachtung",
@@ -2207,9 +2204,9 @@
       "detailChecked": "2026-12-17",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
-      "dailyAttempt": "2026-12-13T07:53:41.405678+01:00"
+      "originalVerified": false,
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "12g-69533",
@@ -2229,8 +2226,8 @@
       "detailChecked": "2026-12-17",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-18T21:36:09.387622+01:00"
     },
     {
@@ -2251,8 +2248,8 @@
       "detailChecked": "2026-12-17",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-19",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-18T02:31:11.842425+01:00"
     },
     {
@@ -2332,13 +2329,13 @@
     },
     {
       "id": "12g-70172",
-      "title": "Alle aktuellen Gewinnspiele, Seite 6 | 12Gewinn",
+      "title": "Adventskalender · NEWS ohne Newsletter/Social",
       "url": "https://www.12gewinn.de/gewinnspiel/70172-news-adventskalender",
       "end": "2026-12-24",
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.news.at/specials/adventkalender-2026-tag-3",
       "prize": "Konsole",
@@ -2346,7 +2343,8 @@
       "prizeValue": "725 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-17",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "12g-69290",
@@ -2486,7 +2484,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.erzgebirge.de/freizeit/gewinnspiele",
       "prize": "Auto",
@@ -2518,7 +2516,7 @@
     },
     {
       "id": "12g-68858",
-      "title": "Reise · Adventskalender",
+      "title": "Alle aktuellen Gewinnspiele, Seite 7 | 12Gewinn",
       "url": "https://www.12gewinn.de/gewinnspiel/68858-ameropa-adventskalender",
       "end": "2026-12-26",
       "daily": false,
@@ -2532,8 +2530,7 @@
       "prizeValue": "1.250 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-17",
-      "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-17T12:02:39.856196+01:00"
+      "conditionsSchema": 2
     },
     {
       "id": "12g-69400",
@@ -2764,7 +2761,7 @@
     },
     {
       "id": "12g-69203",
-      "title": "Alle aktuellen Gewinnspiele, Seite 2 | 12Gewinn",
+      "title": "Reise · Smartphone · Adventskalender",
       "url": "https://www.12gewinn.de/gewinnspiel/69203-sparkasse-trier-adventskalender",
       "end": "2026-12-24",
       "daily": false,
@@ -2778,7 +2775,8 @@
       "prizeValue": "100.000 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-17",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "12g-68988",
@@ -3143,7 +3141,7 @@
     },
     {
       "id": "12g-65975",
-      "title": "Alle aktuellen Gewinnspiele, Seite 5 | 12Gewinn",
+      "title": "Auto · Crabstone Gewinnspiel ohne Newsletter/Social",
       "url": "https://www.12gewinn.de/gewinnspiel/65975-wohnmobil-gewinnspiel-bei-crabstone-luxus-wohnmobil-gewinnen",
       "end": "2026-12-31",
       "daily": false,
@@ -3826,7 +3824,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://highlights.urlaubspiraten.de/adventskalender-2026",
       "prize": "Reisegutschein",
@@ -3854,7 +3852,7 @@
       "detailSchema": 8,
       "detailChecked": "2026-12-17",
       "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-13T07:53:41.405678+01:00"
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "12g-68637",
@@ -3921,7 +3919,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://www.lg.com/de/teilnahmebedingungen/lg-adventskalender-2026/",
       "prize": "Auto",
@@ -4301,7 +4299,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.markenroyal.de/",
       "prize": "Reise",
@@ -4529,7 +4527,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.petonline.de/pet/adventskalender.html",
       "prize": "Auto",
@@ -4962,7 +4960,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-18"
+      "extraChecked": "2026-12-19"
     },
     {
       "id": "extra-2a5a34e3abb121057527",
@@ -4974,7 +4972,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-18"
+      "extraChecked": "2026-12-19"
     },
     {
       "id": "extra-91dc1a5c12cff81c8eb2",
@@ -4986,7 +4984,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-18"
+      "extraChecked": "2026-12-19"
     },
     {
       "id": "extra-c2840c8d991ee8bb0218",
@@ -4998,7 +4996,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-18"
+      "extraChecked": "2026-12-19"
     },
     {
       "id": "extra-2213d3f5c07be65cf4fb",
@@ -5010,7 +5008,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-18",
+      "extraChecked": "2026-12-19",
       "dailyAttempt": ""
     },
     {
@@ -5023,7 +5021,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-18"
+      "extraChecked": "2026-12-19"
     },
     {
       "id": "extra-97e41befa405c1a6b195",
@@ -5035,7 +5033,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-18"
+      "extraChecked": "2026-12-19"
     },
     {
       "id": "orig-a93631455ff7d58a730d",
@@ -5057,7 +5055,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.hellwegradio.de/artikel/der-hellweg-radio-adventskalender-2810105",
       "prize": "Auto",
@@ -5246,7 +5244,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://almdudler.com/at/10k-gewinnspiel",
       "prize": "Geldgewinn",
@@ -5302,7 +5300,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://adventkalender-steiermark.raiffeisen.at/",
       "prize": "Auto",
@@ -5359,7 +5357,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://www.bdk.de/adventskalender/tuer2",
       "prize": "Tankgutschein",
@@ -5466,7 +5464,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.kreuzfahrtpiraten.de/aida-adventskalender/",
       "prize": "Reisegutschein",
@@ -5540,7 +5538,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://app.engelmann.com/advent/de/",
       "prize": "Kopfhörer",
@@ -5931,11 +5929,11 @@
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.malibu-carthago.com/adventskalender-2026/",
-      "prize": "Tagesgewinne",
-      "organizer": "Rheinpfalz",
-      "prizeValue": "117.062 €",
+      "prize": "Kurzreise",
+      "organizer": "Landlust",
+      "prizeValue": "6.281 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-18T21:36:09.387622+01:00"
     },
@@ -5950,11 +5948,11 @@
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://shop.mera-petfood.com/pages/mera-adventskalender-2026",
-      "prize": "Gutschein",
-      "organizer": "Südkurier",
-      "prizeValue": "770 €",
+      "prize": "Kurzreise",
+      "organizer": "Landlust",
+      "prizeValue": "6.281 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-18T21:36:09.387622+01:00"
     },
@@ -5969,11 +5967,11 @@
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.genussguide-hamburg.com/news/adventskalender-2026/",
-      "prize": "Auto",
-      "organizer": "Kaufland",
-      "prizeValue": "56.245 €",
+      "prize": "Reise",
+      "organizer": "Welt",
+      "prizeValue": "40.000 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-19T01:39:03.034780+01:00"
     },
@@ -5988,11 +5986,11 @@
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://seinerzeit-berlin.com/collections/adventsgewinnspiel-2026",
-      "prize": "Kamera",
-      "organizer": "HÖRZU",
-      "prizeValue": "2.478 €",
+      "prize": "Gutschein",
+      "organizer": "Avocadostore",
+      "prizeValue": "2.750 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-19T01:39:03.034780+01:00"
     },
@@ -6006,7 +6004,7 @@
       "needsReview": false,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "detailSchema": 8,
       "prize": "Smartphone",
       "organizer": "shinie",
@@ -6027,10 +6025,10 @@
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.badewelt-sinsheim.de/de/weihnachten/adventskalender.php",
       "prize": "Kurzurlaub",
-      "organizer": "Kitzbüheler Alpen",
-      "prizeValue": "582 €",
+      "organizer": "Gemeinde Runding",
+      "prizeValue": "650 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-18T02:31:11.842425+01:00"
     },
@@ -6044,18 +6042,18 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "detailSchema": 8,
-      "prize": "Tagesgewinne",
-      "organizer": "Rheinpfalz",
-      "prizeValue": "117.062 €",
+      "prize": "Tickets",
+      "organizer": "BerlinMagazine.de",
+      "prizeValue": "600 €",
       "directUrl": "https://www.bwegt.de/adventskalender",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-19T01:39:03.034780+01:00"
     },
     {
       "id": "12g-70414",
-      "title": "Alle aktuellen Gewinnspiele, Seite 7 | 12Gewinn",
+      "title": "Adventskalender · MAZ Newsletter-Pflicht",
       "url": "https://www.12gewinn.de/gewinnspiel/70414-maz-adventskalender",
       "end": "2026-12-24",
       "daily": false,
@@ -6065,11 +6063,12 @@
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://aktion.maz-online.de/kalender/adventskalender26/",
       "prize": "Musical-Tickets",
-      "organizer": "Walensee-Bühne",
-      "prizeValue": "310 €",
+      "organizer": "Vilsa",
+      "prizeValue": "1.200 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
-      "conditionsSchema": 2
+      "detailChecked": "2026-12-19",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "orig-454f1d9fefaeb4c581b7",
@@ -6093,7 +6092,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-18"
+      "extraChecked": "2026-12-19"
     },
     {
       "id": "12g-71457",
@@ -6107,10 +6106,10 @@
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://cannazen.de/xmas-gewinnspiel-ps5-gta-6-gewinnen-weihnachtskalender/",
       "prize": "Konsole",
-      "organizer": "Eneba",
-      "prizeValue": "10.558 €",
+      "organizer": "Sparkasse Westholstein",
+      "prizeValue": "500 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-18T02:31:11.842425+01:00"
     },
@@ -6126,10 +6125,10 @@
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.sparkasse-wa-fkb.de/de/home/aktionen/sparkassen-adventskalender.html",
       "prize": "Wärmepumpe",
-      "organizer": "Kreissparkasse Ahrweiler",
-      "prizeValue": "100.000 €",
+      "organizer": "Wärmewende Burgenland",
+      "prizeValue": "21.100 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-17T04:18:49.168610+01:00"
     },
@@ -6145,10 +6144,10 @@
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.meinbezirk.at/eisenstadt/c-wirtschaft/neue-waermepumpe-im-wert-von-20000-euro-gewinnen_a9066233",
       "prize": "Wärmepumpe",
-      "organizer": "Kreissparkasse Ahrweiler",
+      "organizer": "Berliner Sparkasse",
       "prizeValue": "100.000 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2
     },
     {
@@ -6163,10 +6162,10 @@
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.roterhahn.it/de/gewinnspiel",
       "prize": "Reise",
-      "organizer": "Berge & Meer",
-      "prizeValue": "5.800 €",
+      "organizer": "Hit Radio FFH",
+      "prizeValue": "9.000 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2
     },
     {
@@ -6184,7 +6183,7 @@
       "organizer": "LVM Versicherung",
       "prizeValue": "3.350 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2
     },
     {
@@ -6198,11 +6197,11 @@
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.watson.ch/watson-adventskalender/679710181-gewinne-ein-gartenmoebel-set-von-schaffner",
-      "prize": "Gutschein",
-      "organizer": "Südkurier",
-      "prizeValue": "770 €",
+      "prize": "Kurzreise",
+      "organizer": "Landlust",
+      "prizeValue": "6.281 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-19T01:39:03.034780+01:00"
     },
@@ -6218,12 +6217,12 @@
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.nispa.de/de/home/aktionen/sparkassen-adventskalender.html",
       "prize": "HiFi-Anlage",
-      "organizer": "Sparkasse Schwarzwald-Baar",
+      "organizer": "Ostsächsische Sparkasse Dresden",
       "prizeValue": "100.000 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-12T18:00:08.210897+01:00"
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "12g-69288",
@@ -6236,13 +6235,13 @@
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://dieburgenlaenderin.at/lifestyle/adventkalender-2026-mitmachen-gewinnen/",
-      "prize": "Tagesgewinne",
-      "organizer": "OVB Heimatzeitungen",
-      "prizeValue": "117.062 €",
+      "prize": "Pflegeprodukt",
+      "organizer": "Hildegard Braukmann",
+      "prizeValue": "282 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-12T18:00:08.210897+01:00"
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "12g-71073",
@@ -6255,13 +6254,13 @@
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://berlinmagazine.de/adventskalender-2026/",
-      "prize": "Tagesgewinne",
-      "organizer": "OVB Heimatzeitungen",
-      "prizeValue": "117.062 €",
+      "prize": "Tickets",
+      "organizer": "Bundesliga",
+      "prizeValue": "600 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-12T18:00:08.210897+01:00"
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "12g-71137",
@@ -6274,13 +6273,13 @@
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://plus.krombacher.de/aktionen-gewinnspiele/schlittenfahrt2026",
-      "prize": "Kamera",
-      "organizer": "HÖRZU",
-      "prizeValue": "2.478 €",
+      "prize": "Gutschein",
+      "organizer": "Avocadostore",
+      "prizeValue": "2.750 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-12T18:00:08.210897+01:00"
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "12g-69389",
@@ -6294,12 +6293,12 @@
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://www.sparkasse-mainfranken.de/de/home/aktionen/sparkassen-adventskalender.html",
       "prize": "HiFi-Anlage",
-      "organizer": "Sparkasse Schwarzwald-Baar",
+      "organizer": "Niederrheinische Sparkasse RheinLippe",
       "prizeValue": "100.000 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-12T18:00:08.210897+01:00"
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "12g-67851",
@@ -6313,12 +6312,12 @@
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.hifi-journal.de/adventskalender-2026",
       "prize": "Lautsprecher",
-      "organizer": "ALDI Nord",
-      "prizeValue": "4.040 €",
+      "organizer": "Playboy",
+      "prizeValue": "550 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-12T18:00:08.210897+01:00"
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "12g-71004",
@@ -6332,12 +6331,12 @@
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.robinson.com/de/de/gewinnspiele/robinson-stars-adventskalender/",
       "prize": "Reise",
-      "organizer": "Berge & Meer",
-      "prizeValue": "5.800 €",
+      "organizer": "Hit Radio FFH",
+      "prizeValue": "9.000 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-12T18:00:08.210897+01:00"
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "12g-71441",
@@ -6351,10 +6350,10 @@
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.awmagazin.de/gewinnspiele/glockna",
       "prize": "Reise",
-      "organizer": "Berge & Meer",
-      "prizeValue": "5.800 €",
+      "organizer": "Hit Radio FFH",
+      "prizeValue": "9.000 €",
       "detailSchema": 8,
-      "detailChecked": "2026-12-12",
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2
     },
     {
@@ -6367,7 +6366,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-18"
+      "extraChecked": "2026-12-19"
     },
     {
       "id": "extra-6d542b9900bd11c48c66",
@@ -6379,7 +6378,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-18"
+      "extraChecked": "2026-12-19"
     },
     {
       "id": "extra-ba8e0077e4fd3f3950fd",
@@ -6391,7 +6390,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-18"
+      "extraChecked": "2026-12-19"
     },
     {
       "id": "extra-d21b347a49a757d6803f",
@@ -6403,7 +6402,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-18",
+      "extraChecked": "2026-12-19",
       "dailyAttempt": ""
     },
     {
@@ -6591,7 +6590,7 @@
       "detailSchema": 8,
       "detailChecked": "2026-12-13",
       "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-13T07:53:41.405678+01:00"
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "12g-71498",
@@ -6713,7 +6712,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.citydog24.de/tolle-preise-im-adventskalender-von-city-dog/",
       "prize": "Gutschein",
@@ -6913,7 +6912,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.rheinenergie.com/html/adventskalender/",
       "prize": "VIP-Tickets",
@@ -6951,7 +6950,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.allkauf-ausbauhaus.de/de/aktionen/adventskalender",
       "prize": "Reise",
@@ -7081,7 +7080,7 @@
     },
     {
       "id": "12g-71612",
-      "title": "Alle aktuellen Gewinnspiele, Seite 4 | 12Gewinn",
+      "title": "Reise · Adventskalender",
       "url": "https://www.12gewinn.de/gewinnspiel/71612-sonnenklar-tv-adventskalender",
       "end": "2026-12-26",
       "daily": false,
@@ -7095,7 +7094,8 @@
       "prizeValue": "37.000 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-14",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "12g-71659",
@@ -7246,7 +7246,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.landkreis-deggendorf.de/adventskalender-2026/",
       "prize": "Reise",
@@ -7265,7 +7265,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://stadtmarketing-weiden.de/digitaler-adventskalender/",
       "prize": "Goldbarren",
@@ -7320,7 +7320,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.weilimdorfer-reisebuero.de/gewinnspiel",
       "prize": "Reise",
@@ -7619,7 +7619,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.medimax.de/adventsgewinnspiel",
       "prize": "Heißluftfritteuse",
@@ -8094,7 +8094,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://hworldinternational.campaign.playable.com/de-book-direct-festival",
       "prize": "Auto",
@@ -8130,7 +8130,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.elevator.de/xmas-verlosung",
       "prize": "Auto",
@@ -8337,7 +8337,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.aok.de/mk/plus/gewinnspiel-gesundheitsmagazin/",
       "prize": "Freikarten",
@@ -8589,7 +8589,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://www.pyroland-gewinnspiel.de/",
       "prize": "Fernseher",
@@ -8749,7 +8749,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.kolaczek-gmbh.de/marke_hersteller_produkte/kaldewei/neuheiten/weihnachtsgewinnspiel-2026",
       "prize": "Hotelübernachtung",
@@ -8767,7 +8767,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://aida.de/buchung/aktionen/gewinnspiele/handball-wm",
       "prize": "VIP-Tickets",
@@ -8785,7 +8785,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.trampelpfadlauf.de/adventskalender/",
       "prize": "Einsendeschluss",
@@ -8947,7 +8947,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://www.funke.fun/gewinnspiele/myself/detail-20",
       "prize": "Warmluftbürste",
@@ -9117,12 +9117,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-12-19",
-      "detailSchema": 8,
+      "directUrl": "https://www.kluth-shop.de/adventskalender",
       "prize": "Kurzreise",
       "organizer": "Landlust",
       "prizeValue": "6.281 €",
-      "directUrl": "https://www.kluth-shop.de/adventskalender",
+      "detailSchema": 8,
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-19T01:39:03.034780+01:00"
     },
@@ -9134,14 +9134,14 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-12-19",
-      "detailSchema": 8,
+      "directUrl": "https://de.personalshop.com/tpl_gewinnspiel_gross%2ehtm?websale8=personalshop&tpl=tpl_gewinnspiel_gross.htm",
       "prize": "Reise",
       "organizer": "Hit Radio FFH",
       "prizeValue": "9.000 €",
-      "directUrl": "https://de.personalshop.com/tpl_gewinnspiel_gross%2ehtm?websale8=personalshop&tpl=tpl_gewinnspiel_gross.htm",
+      "detailSchema": 8,
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2
     },
     {
@@ -9154,12 +9154,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-12-19",
-      "detailSchema": 8,
+      "directUrl": "https://www.inside-digital.de/adventskalender",
       "prize": "Smartphone",
       "organizer": "MittelrheinBahn",
       "prizeValue": "1.481 €",
-      "directUrl": "https://www.inside-digital.de/adventskalender",
+      "detailSchema": 8,
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-19T01:39:03.034780+01:00"
     },
@@ -9171,14 +9171,14 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-12-19",
-      "detailSchema": 8,
+      "directUrl": "https://www.chip.de/news/gewinnspiele/teilnahmebedingungen-chip-chat-folge-50_2f4b649b-b9bc-402b-9c50-bd1953ddf99f.html",
       "prize": "Smartphone",
       "organizer": "Samsung",
       "prizeValue": "1.877 €",
-      "directUrl": "https://www.chip.de/news/gewinnspiele/teilnahmebedingungen-chip-chat-folge-50_2f4b649b-b9bc-402b-9c50-bd1953ddf99f.html",
+      "detailSchema": 8,
+      "detailChecked": "2026-12-19",
       "conditionsSchema": 2
     },
     {
@@ -9218,6 +9218,110 @@
       "directUrl": "https://www.sueddeutsche.de/magazin/gewinnen/adventskalender-gewinnspiel-salomon-ski-li.3588335",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-19T01:39:03.034780+01:00"
+    },
+    {
+      "id": "niche-86463ef69e69e76c84f2",
+      "title": "nau.ch-Wettbewerb: Gewinnen Sie ein Paar Anova Schuhe nach Wahl › Anova Schuhe",
+      "url": "https://www.anova-schuhe.ch/nau-wettbewerb",
+      "directUrl": "https://www.anova-schuhe.ch/nau-wettbewerb",
+      "end": "2026-12-31",
+      "daily": false,
+      "source": "Tavily Nischenrecherche",
+      "needsReview": true,
+      "review": "Originalseite geprüft; Teilnahmebedingungen noch nicht vollständig bestätigt"
+    },
+    {
+      "id": "12g-69977",
+      "title": "Adventskalender · MoreCore ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/69977-morecore-adventskalender",
+      "end": "2026-12-24",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-19",
+      "detailSchema": 8,
+      "prize": "Ticket",
+      "organizer": "Radio 88.6",
+      "prizeValue": "30 €",
+      "directUrl": "https://www.morecore.de/adventskalender",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
+    },
+    {
+      "id": "12g-67896",
+      "title": "Best Western Weihnachtsgewinnspiel: Hotelgutschein für zwei Personen gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/67896-best-western-weihnachtsgewinnspiel-hotelgutschein-fur-zwei-personen-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "instagram": false,
+      "needsReview": false,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
+      "detailChecked": "2026-12-19",
+      "detailSchema": 8,
+      "prize": "Hotelgutschein",
+      "organizer": "Bayerische Eisenbahngesellschaft",
+      "prizeValue": "850 €",
+      "directUrl": "https://www.bestwestern.de/winterzeit26.html",
+      "conditionsSchema": 2
+    },
+    {
+      "id": "12g-72359",
+      "title": "Gewinnspiel · Antenne Thüringen ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/72359-antenne-thuringen-gewinnspiel-familientickets-fur-die-ehrlich-brothers-show",
+      "end": "2026-12-23",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-19",
+      "detailSchema": 8,
+      "prize": "Show-Tickets",
+      "organizer": "Presse Augsburg",
+      "prizeValue": "360 €",
+      "directUrl": "https://www.antennethueringen.de/mitmachen/ehrlich-brothers-familientickets",
+      "conditionsSchema": 2
+    },
+    {
+      "id": "12g-71043",
+      "title": "Geld · Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/71043-pyrofighter-feuerwerke-adventskalender",
+      "end": "2026-12-24",
+      "daily": false,
+      "instagram": false,
+      "needsReview": false,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
+      "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
+      "detailChecked": "2026-12-19",
+      "detailSchema": 8,
+      "prize": "Gutschein",
+      "organizer": "Yellowchair",
+      "prizeValue": "678 €",
+      "directUrl": "https://www.pyrofighter-feuerwerke.de/adventskalender/pyrofighter-adventskalender.html",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
+    },
+    {
+      "id": "12g-70984",
+      "title": "Adventskalender · Deutsches Obst-Sorten-Konsortium nur mit Anmeldung",
+      "url": "https://www.12gewinn.de/gewinnspiel/70984-deutsches-obst-sorten-konsortium-adventskalender",
+      "end": "2026-12-24",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-19",
+      "detailSchema": 8,
+      "organizer": "Landlust",
+      "prizeValue": "6.281 €",
+      "prize": "Kurzreise",
+      "directUrl": "https://adventskalender.fraeulein.de/",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-19T07:25:44.314858+01:00"
     },
     {
       "id": "gad-75668a320612e3986ce2",
@@ -10141,17 +10245,6 @@
       "review": "Teilnahmebedingungen beim Veranstalter prüfen"
     },
     {
-      "id": "niche-86463ef69e69e76c84f2",
-      "title": "nau.ch-Wettbewerb: Gewinnen Sie ein Paar Anova Schuhe nach Wahl › Anova Schuhe",
-      "url": "https://www.anova-schuhe.ch/nau-wettbewerb",
-      "directUrl": "https://www.anova-schuhe.ch/nau-wettbewerb",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "Tavily Nischenrecherche",
-      "needsReview": true,
-      "review": "Originalseite geprüft; Teilnahmebedingungen noch nicht vollständig bestätigt"
-    },
-    {
       "id": "gsc-6344",
       "title": "150-Euro-REWE-Gutschein im „Kühlschrankquiz“ (Bremen Vier)",
       "url": "https://gewinnspielchecker.de/gewinnspiel/150-rewe-gutschein-kuehlschrankquiz-6344/",
@@ -10296,6 +10389,34 @@
       "linkChecked": "2026-12-15"
     },
     {
+      "id": "gsc-7072",
+      "title": "5x Naro Pinosa Wandkalender 2027 (queer.de, Galerie Kunstbehandlung)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/naro-pinosa-kalender-2027-queer-de-7072/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7189",
+      "title": "Comic-Bundle von Panini: Storm 2, Waffe X-Men und Wolverine und Kitty Pryde (3. Advent, filmspleen)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/panini-comic-bundle-3-advent-7189/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
       "id": "gsc-839",
       "title": "KALDEWEI Geschenkesuche 2026 (4 Wochenrunden)",
       "url": "https://gewinnspielchecker.de/gewinnspiel/preise-der-geschenkesuche-4-wochenrunden-839/",
@@ -10320,6 +10441,20 @@
       "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
       "answerChecked": "2026-12-16",
       "linkChecked": "2026-12-16"
+    },
+    {
+      "id": "gsc-7106",
+      "title": "be quiet! Light Mount TKL Silent Linear mit Dark Perk Ergo (Tastatur+Maus) und Creative Sound Blaster Audigy Fx Pro (Hardware-Helden.de)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/be-quiet-tastatur-maus-set-soundkarte-7106/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
     },
     {
       "id": "gsc-5874",
@@ -11174,6 +11309,202 @@
       "linkChecked": "2026-12-18"
     },
     {
+      "id": "gsc-7076",
+      "title": "2 Exemplare des Kalenders „Copy Cats 2027“ von Daniel Gebhart de Koekkoek (fotoMAGAZIN)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/katzenkalender-copy-cats-2027-fotomagazin-7076/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7081",
+      "title": "2 Pakete aus Dupin-Tasse und Buch Bretonischer Glanz (Kiepenheuer & Witsch)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/dupin-tasse-und-buch-bretonischer-glanz-7081/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7082",
+      "title": "3 Einkaufsgutscheine à 1.000 Euro für den Schöffel Onlineshop (Win your Wishlist)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3x-1-000-euro-schoeffel-gutschein-7082/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7098",
+      "title": "1x Turtle Beach Victrix Pro BFG Reloaded Wireless Controller für Xbox (XboxDynasty)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/victrix-pro-bfg-controller-xboxdynasty-7098/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7141",
+      "title": "Freikarten für das Eishockeyspiel Adler Mannheim gegen Augsburger Panther am 15.01.2027, SAP Arena Mannheim (Wochenblatt Reporter)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/tickets-adler-mannheim-augsburger-panther-7141/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7161",
+      "title": "3 Tage Europa-Park-Aufenthalt für 4 Personen inkl. Rulantica und SC-Freiburg-Spiel (Hamburger Abendblatt)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/europa-park-wochenende-fuer-4-7161/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7163",
+      "title": "3x FRITZ!Box 5690 Pro, Weihnachtsgewinnspiel (BILD.de)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3x-fritz-box-5690-pro-7163/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7175",
+      "title": "5x2 Tickets für die Arena Tour und das FC Bayern Museum, Allianz Arena (Abendzeitung München)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/5x2-tickets-arena-tour-fc-bayern-museum-7175/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7177",
+      "title": "1 Exemplar des Romans „Stadt der Schmerzen“ von Meti Kamberi (engels)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/roman-stadt-der-schmerzen-1-exemplar-7177/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7188",
+      "title": "1 Roman \"Stadt der Schmerzen\" von Meti Kamberi (Verlosung, choices)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/roman-stadt-der-schmerzen-7188/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7190",
+      "title": "1 Roman \"An der Grand Central Station setzte ich mich hin und weinte\" von Elizabeth Smart (Verlosung, engels)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/roman-grand-central-station-smart-7190/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7192",
+      "title": "1 Roman „An der Grand Central Station setzte ich mich hin und weinte“ von Elizabeth Smart (choices)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/elizabeth-smart-roman-choices-7192/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7193",
+      "title": "1 Roman „An der Grand Central Station setzte ich mich hin und weinte“ von Elizabeth Smart (trailer)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/elizabeth-smart-roman-trailer-7193/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7196",
+      "title": "1 Exemplar des Romans „Stadt der Schmerzen“ von Meti Kamberi (trailer)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/roman-stadt-der-schmerzen-trailer-7196/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
       "id": "gsc-6259",
       "title": "5x Powerbank und 5x Glas Honig beim Wichtel-Wimmelbild auf Instagram (Maintal-Werke)",
       "url": "https://gewinnspielchecker.de/gewinnspiel/powerbank-oder-honig-maintal-werke-6259/",
@@ -11240,6 +11571,20 @@
       "linkChecked": "2026-12-16"
     },
     {
+      "id": "gsc-7145",
+      "title": "12 Schokoladen-Pakete mit kinder Schokolade von Ferrero (Ostseewelle)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/12-pakete-kinder-schokolade-ostseewelle-7145/",
+      "end": "2026-12-21",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
       "id": "gsc-6294",
       "title": "3 Goldbarren (1 g, 2,5 g, 5 g) beim GOLD-&-WEISS-Gewinnspiel",
       "url": "https://gewinnspielchecker.de/gewinnspiel/gold-weiss-3-goldbarren-6294/",
@@ -11264,6 +11609,20 @@
       "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
       "answerChecked": "2026-12-16",
       "linkChecked": "2026-12-16"
+    },
+    {
+      "id": "gsc-7094",
+      "title": "15x signierte Ausgabe „100 Staple Pieces“ von Ben Bernschneider (Ullstein)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/signierte-ausgabe-100-staple-pieces-7094/",
+      "end": "2026-12-21",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
     },
     {
       "id": "gsc-2252",
@@ -11420,6 +11779,20 @@
       "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
       "answerChecked": "2026-12-18",
       "linkChecked": "2026-12-18"
+    },
+    {
+      "id": "gsc-7125",
+      "title": "Tchibo-Gutschein über 100 Euro (TV Movie)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/tchibo-gutschein-100-euro-7125/",
+      "end": "2026-12-21",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
     },
     {
       "id": "gsc-6640",
@@ -11658,6 +12031,104 @@
       "linkChecked": "2026-12-17"
     },
     {
+      "id": "gsc-7089",
+      "title": "Veganes Paket Fattoria La Vialla und 3 LIGASANO-Tassen beim Advents-Rätsel",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/veganes-paket-la-vialla-3-tassen-ligamed-7089/",
+      "end": "2026-12-22",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7091",
+      "title": "TOPDON Smartphone-Wärmebildkamera und 10 Bücher „Alles, was Sie über Energiesparen wissen müssen“",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/waermebildkamera-10-buecher-hottgenroth-7091/",
+      "end": "2026-12-22",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7097",
+      "title": "2x Blu-ray „Resident Evil“ (Daily-Media)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2x-blu-ray-resident-evil-7097/",
+      "end": "2026-12-22",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7105",
+      "title": "2x2 Freikarten für den Film Jumanji: Open World (MUCKE UND MEHR)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2x2-freikarten-jumanji-open-world-7105/",
+      "end": "2026-12-22",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7144",
+      "title": "2 CDs „December Nights“ (Weihnachts-EP von Bunch of Ace), Verlosung FIPPS Freiburg",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2x-cd-december-nights-fipps-7144/",
+      "end": "2026-12-22",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7173",
+      "title": "5x2 Tickets Absolute 80s - die große 80er Jahre Show, 19.03.2027, Weiden (Onetz)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/5x2-tickets-absolute-80s-weiden-7173/",
+      "end": "2026-12-22",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7174",
+      "title": "6 Hörbücher „Die kleine Schnecke Monika Häuschen 82: Warum schillern Eisvögel blaugrün?“ (Onetz)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/6-hoerbuecher-schnecke-monika-haeuschen-7174/",
+      "end": "2026-12-22",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
       "id": "gsc-5794",
       "title": "ARDEXmas Adventsgewinnspiel 2026: Weihnachtspakete, Koffer, Kühltaschen und eine Palette Baustoffe",
       "url": "https://gewinnspielchecker.de/gewinnspiel/ardexmas-adventsgewinnspiel-5794/",
@@ -11802,6 +12273,78 @@
       "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
       "answerChecked": "2026-12-18",
       "linkChecked": "2026-12-18"
+    },
+    {
+      "id": "gsc-7073",
+      "title": "2x Aufenthalt auf Langeoog für 2 Personen (4 Nächte, Hotel Bethanien oder Silt&Sand) plus 5 Goodiebags THALGO COSMETIC",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/aufenthalt-auf-langeoog-fuer-2-insel-auszeit-7073/",
+      "end": "2026-12-23",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7090",
+      "title": "2x Blu-ray „WASTEMAN“ (Daily-Media.net)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2x-blu-ray-wasteman-daily-media-7090/",
+      "end": "2026-12-23",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7129",
+      "title": "Urlaubsgutschein: 3 Nächte für 2 Personen mit Halbpension in einem Cross Country Ski Holidays Hotel (Sport Conrad)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3-naechte-cross-country-ski-holidays-hotel-7129/",
+      "end": "2026-12-23",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19"
+    },
+    {
+      "id": "gsc-7165",
+      "title": "Täglich 500 Euro Weihnachtsgeld beim ffn Weihnachtshit (radio ffn, Niedersachsen)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/500-euro-weihnachtsgeld-ffn-weihnachtshits-7165/",
+      "end": "2026-12-23",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19",
+      "dailyAttempt": ""
+    },
+    {
+      "id": "gsc-7201",
+      "title": "Galaktobox mit Kikaninchen-Token und 3 Überraschungspakete mit Kikaninchen-Kuscheltier (KiKA Adventsgewinnspiel)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/kika-galaktobox-kuscheltier-pakete-7201/",
+      "end": "2026-12-23",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-19",
+      "answerChecked": "2026-12-19",
+      "dailyAttempt": ""
     },
     {
       "id": "gsc-6967",
@@ -13268,8 +13811,8 @@
     },
     {
       "id": "gsc-5089",
-      "title": "top agrar Weihnachtsgewinnspiel 2026, Türchen 18: Massey-Ferguson-Sondermodell MF 9S.425 und MF Smartwatch",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/mf-sondermodell-und-smartwatch-bei-top-agrar-5089/",
+      "title": "top agrar Weihnachtsgewinnspiel 2026, Türchen 19: Fliegl-Fanpaket mit Thermoflasche, Pulli, Mütze, Meterstab und Schafkopf-Spiel",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/fliegl-fanpaket-bei-top-agrar-5089/",
       "end": "2026-12-24",
       "daily": true,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
@@ -14286,8 +14829,8 @@
     },
     {
       "id": "gsc-5543",
-      "title": "MyTopDeals Adventskalender 2026, Türchen 17: 5x 50-€-LIDL-Gutschein",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/5-lidl-gutscheine-50-bei-mytopdeals-5543/",
+      "title": "MyTopDeals Adventskalender 2026, Türchen 19: 9x waipu.tv Stick",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/9-waipu-tv-sticks-bei-mytopdeals-5543/",
       "end": "2026-12-24",
       "daily": true,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
@@ -16835,6 +17378,161 @@
       "linkChecked": "2026-12-18"
     },
     {
+      "id": "gsc-7061",
+      "title": "ENERGY NRW Adventskalender 2026: täglich Partnerpreise (z. B. PAROOKAVILLE-Tickets)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/taeglich-preise-hinter-24-tuerchen-nrw-7061/",
+      "end": "2026-12-24",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "dailyAttempt": ""
+    },
+    {
+      "id": "gsc-7062",
+      "title": "radio SAW Adventskalender 2026 mit Allee-Center Magdeburg: täglich Einkaufsgutschein ab 100 Euro",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/taeglich-einkaufsgutschein-24-12-250-euro-7062/",
+      "end": "2026-12-24",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "dailyAttempt": ""
+    },
+    {
+      "id": "gsc-7063",
+      "title": "Freie Presse Adventskalender 2026: 27 Türchen mit Preisen lokaler Partner",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/27-tuerchen-mit-gewinnen-sachsen-7063/",
+      "end": "2026-12-24",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "dailyAttempt": ""
+    },
+    {
+      "id": "gsc-7064",
+      "title": "NDR.de Adventskalender 2026: täglich Verlosungen (Konzerttickets, Bücher u. a.)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/taeglich-verlosung-hinter-tuerchen-ndr-7064/",
+      "end": "2026-12-24",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "dailyAttempt": ""
+    },
+    {
+      "id": "gsc-7065",
+      "title": "LEXA Adventskalender 2026: täglich Gewinne und Gutscheine",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/24-tuerchen-mit-produkten-und-gutscheinen-7065/",
+      "end": "2026-12-24",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "dailyAttempt": ""
+    },
+    {
+      "id": "gsc-7066",
+      "title": "sino AG Adventskalender 2026: Geschenke hinter 24 Türchen",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/24-tagesgewinnspiele-mit-geschenken-7066/",
+      "end": "2026-12-24",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "dailyAttempt": ""
+    },
+    {
+      "id": "gsc-7067",
+      "title": "erzgebirge.de Adventskalender 2026: Türchen mit Verlosung",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/taeglich-tuerchen-mit-erzgebirge-verlosung-7067/",
+      "end": "2026-12-24",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "dailyAttempt": ""
+    },
+    {
+      "id": "gsc-7068",
+      "title": "GUV/FAKULTA Adventskalender 2026: täglich eine Überraschung zu gewinnen",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/taeglich-ein-tuerchen-mit-gewinn-guv-fakulta-7068/",
+      "end": "2026-12-24",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "dailyAttempt": ""
+    },
+    {
+      "id": "gsc-7069",
+      "title": "Frankfurter Stadtevents Adventskalender 2026: täglich Karten für Führungen und Events",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/taeglich-1x2-karten-fuer-events-in-frankfurt-7069/",
+      "end": "2026-12-24",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "dailyAttempt": ""
+    },
+    {
+      "id": "gsc-7070",
+      "title": "Gewürzmühle Brecht Adventskalender 2026: täglich Gewürz-Highlights",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/taeglich-ein-tuerchen-mit-gewuerz-gewinnen-7070/",
+      "end": "2026-12-24",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen",
+      "dailyAttempt": ""
+    },
+    {
+      "id": "gsc-7071",
+      "title": "MERRY MINI Adventskalender 2026: tägliche Türchen-Verlosung",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/digitaler-adventskalender-mit-tuerchen-preisen-7071/",
+      "end": "2026-12-24",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "dailyAttempt": ""
+    },
+    {
+      "id": "gsc-7178",
+      "title": "15 More-Gutscheine à 100 € (More Wrapped 2026, Instagram-Story teilen)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/15x-100-more-gutschein-more-wrapped-7178/",
+      "end": "2026-12-24",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": true,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-7187",
+      "title": "3 RTS-Gewinnpakete mit GREENKEEPER 35 kV Set, Gras-Flock-Set und Sträuchern (Instagram-Adventsgewinnspiel)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/rts-greenkeeper-35-kv-set-instagram-7187/",
+      "end": "2026-12-24",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": true,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "dailyAttempt": ""
+    },
+    {
       "id": "gsc-3088",
       "title": "Stadtgärtner Adventskalender 2026: täglich ein Gewinnspiel (u. a. Anzuchthaus)",
       "url": "https://gewinnspielchecker.de/gewinnspiel/stadtgaertner-adventskalender-2026-3088/",
@@ -16875,6 +17573,17 @@
       "answerChecked": "2026-12-10",
       "linkChecked": "2026-12-10",
       "dailyAttempt": ""
+    },
+    {
+      "id": "gsc-7086",
+      "title": "3x2 Freikarten und 3 Fanpakete für Jumanji: Open World (queer.de)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3x2-tickets-und-3-fanpakete-jumanji-7086/",
+      "end": "2026-12-25",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
     },
     {
       "id": "gsc-4208",
@@ -17000,6 +17709,17 @@
       "answerChecked": "2026-12-17",
       "linkChecked": "2026-12-17",
       "dailyAttempt": ""
+    },
+    {
+      "id": "gsc-7130",
+      "title": "Salomon S/Pro Alpha C BOA 130 Skischuh inkl. Bootfitting in einer Sport-Conrad-Filiale",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/salomon-skischuh-bootfitting-sport-conrad-7130/",
+      "end": "2026-12-25",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
       "id": "gsc-841",
@@ -17532,6 +18252,29 @@
       "linkChecked": "2026-12-18"
     },
     {
+      "id": "gsc-7074",
+      "title": "3 RYDZ Gear LUCKY NINE Cartbags im Perfect Eagle Golf Design (2 über Website, 1 über Instagram)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/rydz-lucky-nine-cartbag-perfect-eagle-7074/",
+      "end": "2026-12-26",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": true,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-7147",
+      "title": "Magische Weihnachten: 100.000 Euro Geldgewinn (Gratis-Online-Teilnahme bei winario, Zeitraum bis 26.12.2026)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/100-000-euro-magische-weihnachten-winario-7147/",
+      "end": "2026-12-26",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "dailyAttempt": ""
+    },
+    {
       "id": "gsc-3066",
       "title": "BILDspielt Adventskalender 2026: Hauptpreis 10.000 € in bar (ATU) plus tägliche Tagespreise",
       "url": "https://gewinnspielchecker.de/gewinnspiel/bildspielt-adventskalender-2026-10-000-3066/",
@@ -17782,6 +18525,29 @@
       "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
       "answerChecked": "2026-12-17",
       "linkChecked": "2026-12-17"
+    },
+    {
+      "id": "gsc-7146",
+      "title": "Gewinnspiel „Sternmomente“: Hauptpreis BMW 330e xDrive Touring, dazu u. a. 5 iPhone 17 Air, 55 Stoov Wärmekissen, 555 ALDI-Gutscheine à 10 Euro, 1.555 Back-Sets",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/bmw-330e-iphone-air-u-a-ferrero-aldi-sued-7146/",
+      "end": "2026-12-27",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "dailyAttempt": ""
+    },
+    {
+      "id": "gsc-7085",
+      "title": "10x2 Tickets für den BRASS-Cup am 10.01.2027 in Aschaffenburg (FuPa)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/10x2-tickets-brass-cup-aschaffenburg-7085/",
+      "end": "2026-12-28",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
     },
     {
       "id": "gsc-4929",
@@ -19311,350 +20077,6 @@
       "linkChecked": "2026-12-18"
     },
     {
-      "id": "gsc-6264",
-      "title": "2x Osprey-Winterrucksack Glade 12 bzw. Glade 20 (SportFits)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/osprey-glade-winterrucksack-sportfits-6264/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-12-18",
-      "linkChecked": "2026-12-18"
-    },
-    {
-      "id": "gsc-6315",
-      "title": "15 Ernährungs-Coach-Bücher vom TRIAS Verlag (Buchszene)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/15x-trias-ernaehrungscoach-buch-6315/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-12-18",
-      "linkChecked": "2026-12-18"
-    },
-    {
-      "id": "gsc-6321",
-      "title": "3x Hörspiel „Die kleine Schnecke Monika Häuschen“ über Eisvögel (Kultur-macht)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/3x-hoerspiel-monika-haeuschen-6321/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-12-18",
-      "linkChecked": "2026-12-18"
-    },
-    {
-      "id": "gsc-6323",
-      "title": "Hasbro-Fan-Paket mit 2x Switch-2-Spiel Hasbro Games Junior Collection, Cluedo und Spiel des Lebens (KidsLife)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/kidslife-hasbro-fan-paket-6323/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-12-18",
-      "linkChecked": "2026-12-18"
-    },
-    {
-      "id": "gsc-6325",
-      "title": "500-€-Amazon-Gutschein für Medizinstudierende (MLP Medi-Chance)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/mlp-500-amazon-fuer-medizinstudierende-6325/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-12-18",
-      "linkChecked": "2026-12-18"
-    },
-    {
-      "id": "gsc-6327",
-      "title": "Monatlich ein Oberwesel-Fanpaket unter Teilnehmern der Gästebefragung",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/oberwesel-fanpaket-gaestebefragung-6327/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-12-18",
-      "linkChecked": "2026-12-18"
-    },
-    {
-      "id": "gsc-6330",
-      "title": "Ein Paar Ski Fischer The Curv Noize DTX mit Bindung (SportFits)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/sportfits-fischer-the-curv-ski-6330/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-12-18",
-      "linkChecked": "2026-12-18"
-    },
-    {
-      "id": "gsc-6345",
-      "title": "5 Cozy-Sets mit Bücher-Orakel, Tasse und Socken (Buchszene)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/5-cozy-sets-buchszene-6345/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-12-18",
-      "linkChecked": "2026-12-18"
-    },
-    {
-      "id": "gsc-6353",
-      "title": "Trikotsatz und Mannschaftsshootings für Frauenteams aus Ostdeutschland (3 Gewinnerteams)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/trikotsatz-fuer-frauenteams-ost-6353/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
-    },
-    {
-      "id": "gsc-6373",
-      "title": "50x Kochbuch „Fingerfood“ für Newsletter-Anmeldung (Ahornsirup aus Kanada)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/50x-kochbuch-fingerfood-6373/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
-    },
-    {
-      "id": "gsc-6385",
-      "title": "3 Neuland-Warengutscheine (100 €, 75 €, 45 €) (iamstudent)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/neuland-gutscheine-100-75-45-6385/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
-    },
-    {
-      "id": "gsc-6419",
-      "title": "10x 50 € Gutschein für das Einkaufszentrum Limbecker Platz (Sparkasse Essen)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/10x-50-limbecker-platz-6419/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
-    },
-    {
-      "id": "gsc-6432",
-      "title": "CD „Liebe Glaube Monster“ von Unheilig (Hamburger Allgemeine Rundschau)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/unheilig-cd-liebe-glaube-monster-6432/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
-    },
-    {
-      "id": "gsc-6469",
-      "title": "Laufmamalauf Adventskalender 2026: 24 Türchen mit Mama-Geschenken",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/laufmamalauf-adventskalender-2026-6469/",
-      "end": "2026-12-31",
-      "daily": true,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19",
-      "dailyAttempt": ""
-    },
-    {
-      "id": "gsc-6481",
-      "title": "DrWho.de Adventskalender-Gewinnspiel 2026: 24 Bilderrätsel",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/drwho-de-adventskalender-gewinnspiel-2026-6481/",
-      "end": "2026-12-31",
-      "daily": true,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19",
-      "dailyAttempt": ""
-    },
-    {
-      "id": "gsc-6540",
-      "title": "500 € Spende für einen Verein oder ein Projekt nach Wahl (Vivat!-Spendenverlosung)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/vivat-500-spende-fuer-deinen-verein-6540/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
-    },
-    {
-      "id": "gsc-6544",
-      "title": "Taucheruhr Sicura HEXA 400 im Wert von 1.450 € (The Watchmaker)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/watchmaker-uhr-sicura-hexa-400-6544/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
-    },
-    {
-      "id": "gsc-6546",
-      "title": "Familienpaket RUHR.TOPCARD 2027 (Wir in Dortmund)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/ruhr-topcard-familienpaket-6546/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
-    },
-    {
-      "id": "gsc-6568",
-      "title": "2x2 Tickets für das Vierfalt-Festival 2027 in Bingen (RNN)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-vierfalt-festival-rnn-6568/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
-    },
-    {
-      "id": "gsc-6607",
-      "title": "Übernachtung für 2 mit Drei-Gänge-Menü im Wald & Schlosshotel Friedrichsruhe (auto motor und sport)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/uebernachtung-schlosshotel-friedrichsruhe-6607/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
-    },
-    {
-      "id": "gsc-6608",
-      "title": "100-€-Wein-Gutschein der Felsengartenkellerei Besigheim (auto motor und sport)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/100-gutschein-felsengartenkellerei-6608/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
-    },
-    {
-      "id": "gsc-6609",
-      "title": "CMP Ski-Outfit im Wert von über 400 € (#bergzeitclub-Gewinnspiel von Bergzeit)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/cmp-ski-outfit-bergzeit-club-6609/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
-    },
-    {
-      "id": "gsc-6610",
-      "title": "Winterwochenende am Achensee mit geführten Skitouren für 2 Personen (Bergzeit Frischluftkick mit Kari Traa)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/skitouren-wochenende-achensee-fuer-2-6610/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
-    },
-    {
-      "id": "gsc-6665",
-      "title": "Genuss-Paket Fürst von Metternich Riesling Sekt mit ZWIESEL-GLAS-Sektgläsern (petra)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/fuerst-von-metternich-genuss-paket-6665/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
-    },
-    {
-      "id": "gsc-6820",
-      "title": "MONOLITH ONE.55 Kamado-Grill (1299,90 Euro), Winter-BBQ-Fleischpaket und weitere Partnerpreise (MONOLITH)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/monolith-kamado-grill-bbq-pakete-6820/",
-      "end": "2026-12-31",
-      "daily": false,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
-    },
-    {
       "id": "gsc-2417",
       "title": "hitchecker.de Verlosung: Roman „Pedalpilot Doppel-Zwo” von Wolf Schmid",
       "url": "https://gewinnspielchecker.de/gewinnspiel/roman-pedalpilot-doppel-zwo-von-wolf-schmid-2417/",
@@ -19664,9 +20086,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-19",
       "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-2418",
@@ -19678,9 +20100,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-19",
       "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-2419",
@@ -19692,9 +20114,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-19",
       "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-4121",
@@ -19706,9 +20128,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-19",
       "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-4531",
@@ -19720,9 +20142,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-19",
       "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-5397",
@@ -19734,9 +20156,111 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-19",
       "linkChecked": "2026-12-19",
-      "answerChecked": "2026-12-19"
+      "conditionsSchema": 2
+    },
+    {
+      "id": "gsc-4314",
+      "title": "NDR Niedersachsen Adventskalender: Preise bis 200 €",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/24x-individueller-preis-bis-200-fuer-4314/",
+      "end": "2026-12-20",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "dailyAttempt": ""
+    },
+    {
+      "id": "gsc-4323",
+      "title": "100-€-Führerschein-Gutschein bei Fahrschule KD München",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/100-gutschein-fuer-den-fuehrerschein-anzahl-legt-4323/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-5439",
+      "title": "SEINERZEIT Adventsgewinnspiel 2026: Schmuck an jedem Adventsonntag",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/seinerzeit-schmuck-zum-advent-5439/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "dailyAttempt": ""
+    },
+    {
+      "id": "gsc-2414",
+      "title": "hitchecker.de Verlosung: DVD zur ARD-Reihe „Der Usedom-Krimi“",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/dvd-zur-ard-reihe-der-usedom-krimi-2414/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-2415",
+      "title": "hitchecker.de Verlosung: Roman „Hass“ von Jack Carr",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/roman-hass-von-jack-carr-2415/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-2636",
+      "title": "CityGuide Verlosung: 2 Tickets BOPPIN‘ B ROCKABILLY X-MAS WIPE-OUT + special guests: Sons Of A Gun in Aschaffenburg",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-boppin-b-rockabilly-x-mas-wipe-out-2636/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-2638",
+      "title": "CityGuide Verlosung: 2 Tickets DIE APOKALYPTISCHEN REITER in Aschaffenburg",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-die-apokalyptischen-reiter-2638/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-2639",
+      "title": "CityGuide Verlosung: 2 Tickets MOTÖRBLAST – SUPP.: ROCKY LEWIS 20th Anniversary in Aschaffenburg",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-motoerblast-supp-rocky-lewis-20th-2639/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-4114",
+      "title": "AMIGO Adventsgewinnspiel 2026: wöchentlich Spiele auf Social Media",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/spielepakete-im-amigo-adventsgewinnspiel-4114/",
+      "end": "2026-12-20",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "dailyAttempt": ""
     }
   ],
   "sourceStats": {
@@ -19748,16 +20272,16 @@
       "verified": 0
     },
     "https://www.12gewinn.de/gewinnspiele": {
-      "active": 7,
-      "review": 6,
-      "direct": 4,
+      "active": 6,
+      "review": 5,
+      "direct": 3,
       "answers": 0,
       "verified": 0
     },
     "https://www.12gewinn.de/gewinnspiele-ohne-newsletter": {
-      "active": 42,
+      "active": 43,
       "review": 36,
-      "direct": 37,
+      "direct": 38,
       "answers": 0,
       "verified": 0
     },
@@ -19769,58 +20293,58 @@
       "verified": 0
     },
     "https://www.12gewinn.de/gewinnspiele?seite=4": {
-      "active": 31,
-      "review": 28,
-      "direct": 31,
-      "answers": 0,
-      "verified": 0
-    },
-    "https://www.12gewinn.de/gewinnspiele?seite=3": {
-      "active": 32,
-      "review": 26,
-      "direct": 32,
-      "answers": 0,
-      "verified": 0
-    },
-    "https://www.12gewinn.de/gewinnspiele?seite=6": {
-      "active": 32,
-      "review": 30,
-      "direct": 32,
+      "active": 30,
+      "review": 27,
+      "direct": 30,
       "answers": 0,
       "verified": 0
     },
     "https://www.12gewinn.de/gewinnspiele?seite=5": {
       "active": 31,
-      "review": 26,
+      "review": 27,
       "direct": 31,
       "answers": 0,
       "verified": 0
     },
+    "https://www.12gewinn.de/gewinnspiele?seite=3": {
+      "active": 33,
+      "review": 27,
+      "direct": 33,
+      "answers": 0,
+      "verified": 0
+    },
     "https://www.12gewinn.de/gewinnspiele?seite=7": {
-      "active": 45,
-      "review": 36,
-      "direct": 45,
+      "active": 44,
+      "review": 37,
+      "direct": 44,
+      "answers": 0,
+      "verified": 0
+    },
+    "https://www.12gewinn.de/gewinnspiele?seite=6": {
+      "active": 32,
+      "review": 27,
+      "direct": 32,
       "answers": 0,
       "verified": 0
     },
     "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7": {
-      "active": 162,
-      "review": 122,
-      "direct": 162,
+      "active": 165,
+      "review": 124,
+      "direct": 165,
       "answers": 0,
       "verified": 1
     },
     "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6": {
       "active": 38,
-      "review": 32,
+      "review": 33,
       "direct": 38,
       "answers": 0,
       "verified": 0
     },
     "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5": {
-      "active": 4,
-      "review": 4,
-      "direct": 4,
+      "active": 7,
+      "review": 6,
+      "direct": 7,
       "answers": 0,
       "verified": 0
     },
@@ -19874,8 +20398,8 @@
       "verified": 0
     },
     "https://gewinnspielchecker.de/kostenlose-gewinnspiele/": {
-      "active": 707,
-      "review": 594,
+      "active": 742,
+      "review": 624,
       "direct": 0,
       "answers": 0,
       "verified": 0
@@ -19943,19 +20467,20 @@
       "noDeadline": 7
     },
     "https://www.starradio.bayern/winzone/": {
-      "status": "completed",
+      "status": "URLError",
       "links": 0,
       "checked": 0,
       "accepted": 0
     },
-    "https://www.ewe.de/": {
+    "https://www.chip.de/": {
       "status": "completed",
-      "links": 0,
-      "checked": 0,
-      "accepted": 0
+      "links": 3,
+      "checked": 3,
+      "accepted": 0,
+      "noDeadline": 3
     },
-    "https://www.festool.de/": {
-      "status": "TimeoutError",
+    "https://www.freundin.de/": {
+      "status": "completed",
       "links": 0,
       "checked": 0,
       "accepted": 0
@@ -19964,12 +20489,11 @@
   "health": {
     "https://gewinnspielchecker.de/kostenlose-gewinnspiele/": "ok",
     "https://gewinnspielchecker.de/gewinnspiele/": "ok",
-    "Tavily": "1 Kandidaten; 9 Originalseiten geprüft; 7 ohne eindeutige Frist/Teilnahme; 54 Suchversuche im Monat",
-    "candidateSources": "435 mögliche Veranstalterdomains"
+    "candidateSources": "440 mögliche Veranstalterdomains"
   },
   "lastVerification": "2026-12-19T01:39:03.034780+01:00",
-  "durationSeconds": 346.2,
-  "newCount": 7,
+  "durationSeconds": 359.4,
+  "newCount": 65,
   "candidateSources": {
     "https://www.funke.fun": 4,
     "https://www.ndr.de": 4,
@@ -20074,74 +20598,74 @@
   },
   "sourcePerformance": {
     "https://www.fantasy.de/aktionen-events/aktuelle-programm-aktionen": {
-      "last": "2026-12-19T01:39:03.034780+01:00",
+      "last": "2026-12-19T07:25:44.314858+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "HTTPError"
     },
     "https://www.br.de/radio/bayern1/": {
-      "last": "2026-12-19T01:39:03.034780+01:00",
+      "last": "2026-12-19T07:25:44.314858+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.radioarabella.de/": {
-      "last": "2026-12-19T01:39:03.034780+01:00",
+      "last": "2026-12-19T07:25:44.314858+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.rockantenne.de/aktionen/": {
-      "last": "2026-12-19T01:39:03.034780+01:00",
+      "last": "2026-12-19T07:25:44.314858+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.fuersie.de/gewinnspiele": {
-      "last": "2026-12-19T01:39:03.034780+01:00",
+      "last": "2026-12-19T07:25:44.314858+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.essen-und-trinken.de/gewinnspiele": {
-      "last": "2026-12-19T01:39:03.034780+01:00",
+      "last": "2026-12-19T07:25:44.314858+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.freundin.de/lifestyle/gewinnspiele": {
-      "last": "2026-12-19T01:39:03.034780+01:00",
+      "last": "2026-12-19T07:25:44.314858+01:00",
       "new": 0,
-      "emptyStreak": 19,
+      "emptyStreak": 20,
       "totalNew": 2,
       "status": "completed"
     },
     "https://buechermenschen.de/gewinnspiel/": {
-      "last": "2026-12-19T01:39:03.034780+01:00",
+      "last": "2026-12-19T07:25:44.314858+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.antenne.de/programm/aktionen/": {
-      "last": "2026-12-19T01:39:03.034780+01:00",
+      "last": "2026-12-19T07:25:44.314858+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.starradio.bayern/winzone/": {
-      "last": "2026-12-19T01:39:03.034780+01:00",
+      "last": "2026-12-19T07:25:44.314858+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
-      "status": "completed"
+      "status": "URLError"
     },
     "https://2026.ovb-adventskalender.de/": {
       "last": "2026-12-10T09:29:10.532824+01:00",
@@ -20506,15 +21030,23 @@
       "emptyStreak": 1,
       "totalNew": 0,
       "status": "TimeoutError"
+    },
+    "https://www.chip.de/": {
+      "last": "2026-12-19T07:25:44.314858+01:00",
+      "new": 0,
+      "emptyStreak": 1,
+      "totalNew": 0,
+      "status": "completed"
+    },
+    "https://www.freundin.de/": {
+      "last": "2026-12-19T07:25:44.314858+01:00",
+      "new": 0,
+      "emptyStreak": 1,
+      "totalNew": 0,
+      "status": "completed"
     }
   },
   "researchHistory": [
-    {
-      "updated": "2026-12-12T02:37:30.110767+01:00",
-      "total": 1028,
-      "newCount": 29,
-      "durationSeconds": 311.6
-    },
     {
       "updated": "2026-12-12T18:00:08.210897+01:00",
       "total": 1156,
@@ -20616,6 +21148,12 @@
       "total": 1293,
       "newCount": 7,
       "durationSeconds": 346.2
+    },
+    {
+      "updated": "2026-12-19T07:25:44.314858+01:00",
+      "total": 1333,
+      "newCount": 65,
+      "durationSeconds": 359.4
     }
   ],
   "nicheBudget": {
