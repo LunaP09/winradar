@@ -167,6 +167,7 @@ def verify_originals(items,old,now):
    if prev.get("originalVerified"): x["needsReview"]=False
    continue
   if checked>=24: continue
+  page_attempted=False
   try:
    origin=q.scheme+"://"+q.netloc
    if origin not in robots_cache:
@@ -174,8 +175,14 @@ def verify_originals(items,old,now):
     rp.parse(get(rp.url).splitlines()); robots_cache[origin]=rp
    if not robots_cache[origin].can_fetch(AGENT,u): continue
    checked+=1
+   page_attempted=True
    html=get(u); p=AnswerPage(); p.feed(html)
    body=" ".join(" ".join(p.parts).split())
+   deadline=explicit_deadline(body,now)
+   if deadline and deadline<now.date():
+    x["qualityRejected"]="Originalseite: Teilnahmefrist abgelaufen"
+   elif deadline and x.get("end") and deadline.isoformat()!=x["end"]:
+    x["end"]=deadline.isoformat(); x["needsReview"]=True
    probe={**x}; assess_conditions(html,probe)
    form=bool(re.search(r"<form\b",html,re.I))
    risk=bool(re.search(r"teilnahme (?:erfolgt )?ausschließlich (?:über|per) (?:whatsapp|instagram|facebook)|kostenpflichtige (?:sms|hotline)|kaufbeleg hochladen",body,re.I))
@@ -188,6 +195,8 @@ def verify_originals(items,old,now):
    if a: x.update(answer=a,answerSource=u,answerKind="published")
    quiz_details(html,x)
   except Exception as e:
+   if isinstance(e,urllib.error.HTTPError) and e.code in (404,410) and page_attempted:
+    x["brokenDirectUrl"]=u
    x["originalReview"]="Originalseite derzeit nicht erreichbar oder nicht prüfbar"
    x["needsReview"]=True
    x["originalVerified"]=False
@@ -740,6 +749,14 @@ if __name__=="__main__":
     for k in ("answer","answerSource","answerKind","question","dailyPrize","dailyDate"): x.pop(k,None)
  for x in combined:
   if terms_link(x.get("directUrl")): x.pop("directUrl",None)
+ rejected_quality=sum(bool(x.get("qualityRejected")) for x in combined)
+ combined=[x for x in combined if not x.get("qualityRejected") and (not x.get("end") or x["end"]>=now.date().isoformat())]
+ for x in combined:
+  if x.get("brokenDirectUrl")==x.get("directUrl") and x.get("brokenDirectUrl"):
+   if x.get("url")==x["brokenDirectUrl"]: x["qualityRejected"]="Originalseite nicht mehr vorhanden"
+   else: x.pop("directUrl",None)
+ combined=[x for x in combined if not x.get("qualityRejected")]
+ health["qualityControl"]=str(rejected_quality)+" bestätigte abgelaufene Treffer entfernt; Original-Links auf 404/410 geprüft"
  # Discover candidate organizer domains from already extracted original links.
  discovered={}
  for x in combined:
