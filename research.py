@@ -69,6 +69,14 @@ def extract_answer(html):
   elif re.fullmatch(r"(?:richtige antwort|gewinnspiellösung|lösungswort|lösung des gewinnspiels)\s*:?",line,re.I) and i+1<len(lines) and usable_answer(lines[i+1]) and len(lines[i+1])<=120:
    return lines[i+1]
  return None
+def warning_title(title):
+ return bool(re.search(r"fake[\s-]*gewinnspiel|gewinnspiel[\s-]*(?:betrug|masche)|(?:warnung|warnung vor|vorsicht|betrug|faktencheck|abzocke).{0,80}(?:gewinnspiel|verlosung)|(?:gewinnspiel|verlosung).{0,80}(?:gefälscht|betrügerisch|fake|abzocke)|gewinnspiele im (?:januar|februar|märz|april|mai|juni|juli|august|september|oktober|november|dezember)|gewinnspielübersicht",title or "",re.I))
+def terms_link(u):
+ return bool(re.search(r"teilnahmebedingungen|gewinnspielbedingungen|terms[-_/]?and[-_/]?conditions|(?:^|[/#?&=_-])(?:agb|impressum|datenschutz)(?:$|[/#?&=_.-])",urllib.parse.unquote(u or ""),re.I))
+def seasonal(x):
+ return bool(re.search(r"adventskalender|adventsgewinnspiel|weihnachtskalender|advent\s*[-–·]",x.get("title",""),re.I) or "gute-adventskalender.de" in x.get("source",""))
+def advent_active(now):
+ return (11,15)<= (now.month,now.day) <= (12,24)
 def direct_link(html,base):
  p=AnswerPage(); p.feed(html)
  blocked=("gewinnspielchecker.de","12gewinn.de","gewinnspielverzeichnis.de","gute-adventskalender.de","gewinnhai.de","gewinnguide.de","gewinnspiele-markt.de","google.com","doubleclick.net")
@@ -77,7 +85,7 @@ def direct_link(html,base):
   if not re.fullmatch(r"(?:jetzt\s+)?(?:kostenlos\s+)?(?:teilnehmen|mitmachen|zum gewinnspiel|zur teilnahme|zum veranstalter|direkt zum gewinnspiel|direkt zum veranstalter|zum teilnahmeformular|gewinnspiel öffnen)(?:\s*[→»↗])?",label,re.I): continue
   u=urllib.parse.urljoin(base,href); q=urllib.parse.urlsplit(u); h=q.hostname or ""
   if q.scheme!="https" or not h or q.username or q.password or any(h==b or h.endswith("."+b) for b in blocked): continue
-  if h==urllib.parse.urlsplit(base).hostname: continue
+  if terms_link(u) or h==urllib.parse.urlsplit(base).hostname: continue
   return u
  return None
 def assess_conditions(html,x):
@@ -259,7 +267,8 @@ class Twelve(HTMLParser):
 def twelve(now):
  base="https://www.12gewinn.de"; robots=urllib.robotparser.RobotFileParser(); robots.set_url(base+"/robots.txt"); robots.parse(get(robots.url).splitlines())
  out={}
- pages=["/kostenlose-gewinnspiele","/adventskalender-gewinnspiele","/gewinnspiele","/gewinnspiele-ohne-newsletter"]
+ pages=["/kostenlose-gewinnspiele","/gewinnspiele","/gewinnspiele-ohne-newsletter"]
+ if advent_active(now): pages.append("/adventskalender-gewinnspiele")
  seen=set()
  for page in pages:
   if page in seen or len(seen)>=16: continue
@@ -578,22 +587,27 @@ def niche_search(now, old, health):
    payload=json.dumps({"query":query+" "+months[now.month-1]+" "+str(now.year),"search_depth":"basic","max_results":15,"include_answer":False,"include_raw_content":False,"exclude_domains":list(NICHE_BLOCKED)}).encode()
    req=urllib.request.Request("https://api.tavily.com/search",data=payload,headers={"Authorization":"Bearer "+key,"Content-Type":"application/json"})
    with urllib.request.urlopen(req,timeout=20) as response: data=json.load(response)
+   query_checked=0
    for result in data.get("results",[]):
     u=result.get("url","")
     if not niche_url(u) or u in seen: continue
     seen.add(u)
     title=result.get("title","").strip(); body=result.get("content","")
-    if not title or re.search(r"seite\s+\d+|gewinnspielübersicht|alle gewinnspiele|gewinnspielportal",title,re.I): continue
+    if not title or warning_title(title) or terms_link(u) or re.search(r"seite\s+\d+|gewinnspielübersicht|alle gewinnspiele|gewinnspielportal",title,re.I): continue
     if not re.search(r"gewinnspiel|verlos|zu gewinnen",title+" "+body,re.I): continue
-    if checked>=9: continue
-    checked+=1
+    if checked>=18 or query_checked>=6: continue
+    checked+=1; query_checked+=1
     try:
      robot=urllib.robotparser.RobotFileParser()
      robot.set_url(urllib.parse.urljoin(u,"/robots.txt"))
-     robot.parse(get(robot.url).splitlines())
+     try: robot.parse(get(robot.url).splitlines())
+     except urllib.error.HTTPError as e:
+      if e.code!=404: raise
+      robot.allow_all=True
      if not robot.can_fetch(AGENT,u): continue
      p=AnswerPage(); p.feed(get(u)); body=" ".join(" ".join(p.parts).split())
-    except Exception: continue
+    except Exception as e:
+     print("Niche page unavailable:",type(e).__name__); continue
     end=explicit_deadline(body,now)
     if not end or end<now.date() or not re.search(r"teilnehmen|mitmachen|einsenden|teilnahmeformular|einsendung",body,re.I):
      rejected+=1; continue
@@ -650,7 +664,7 @@ if __name__=="__main__":
  try: enrich_twelve(manual,now,old["items"])
  except Exception as e: print("Detail enrichment unavailable:",type(e).__name__)
  try:
-  advent=advent_table(now)
+  advent=advent_table(now) if advent_active(now) else []
   if advent: manual=[x for x in manual if not x.get("id","").startswith("gad-")]+advent
  except Exception as e: print("Advent table unavailable:",type(e).__name__,str(e))
  try:
@@ -694,7 +708,9 @@ if __name__=="__main__":
  except Exception as e: health["Tavily"]=type(e).__name__
  manual=[x for x in manual if not x.get("id","").startswith("niche-") or niche_url(x.get("url",""))]
  manual=[x for x in manual if not x.get("excluded") and (not x.get("id","").startswith("orig-") or x.get("end","")>=now.date().isoformat())]
- combined=[x for x in manual+items if (not x.get("end") or x["end"]>=now.date().isoformat())]
+ combined=[x for x in manual+items if (not x.get("end") or x["end"]>=now.date().isoformat()) and not warning_title(x.get("title")) and not terms_link(x.get("url")) and (advent_active(now) or not seasonal(x))]
+ for x in combined:
+  if terms_link(x.get("directUrl")): x.pop("directUrl",None)
  for x in combined:
   if x.get("instagram") or re.search(r"instagram", " ".join(str(x.get(k,"")) for k in ("title","url","directUrl")),re.I):
    x.update(instagram=True,needsReview=True)
@@ -722,6 +738,8 @@ if __name__=="__main__":
   for x in combined:
    if is_calendar(x) and x.get("dailyDate")!=now.date().isoformat():
     for k in ("answer","answerSource","answerKind","question","dailyPrize","dailyDate"): x.pop(k,None)
+ for x in combined:
+  if terms_link(x.get("directUrl")): x.pop("directUrl",None)
  # Discover candidate organizer domains from already extracted original links.
  discovered={}
  for x in combined:
