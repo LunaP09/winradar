@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:09:38.745479+01:00",
+  "updated": "2026-12-25T17:40:03.738252+01:00",
   "items": [
     {
       "id": "12g-68831",
@@ -19,8 +19,8 @@
       "detailChecked": "2026-12-23",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-22T11:26:53.338590+01:00"
     },
     {
@@ -41,8 +41,8 @@
       "detailChecked": "2026-12-23",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-25T02:26:16.278118+01:00"
     },
     {
@@ -63,8 +63,8 @@
       "detailChecked": "2026-12-23",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-24T21:41:57.761328+01:00"
     },
     {
@@ -85,8 +85,8 @@
       "detailChecked": "2026-12-23",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
-      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false
     },
     {
       "id": "12g-65017",
@@ -126,8 +126,8 @@
       "detailChecked": "2026-12-23",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-23T12:37:08.932449+01:00"
     },
     {
@@ -169,8 +169,8 @@
       "detailChecked": "2026-12-24",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-23T20:06:11.334549+01:00"
     },
     {
@@ -191,8 +191,8 @@
       "detailChecked": "2026-12-24",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-24T15:54:46.820613+01:00"
     },
     {
@@ -213,8 +213,8 @@
       "detailChecked": "2026-12-24",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-24T15:54:46.820613+01:00"
     },
     {
@@ -283,7 +283,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.holidaycheck.de/adventskalender",
       "prize": "Reise",
@@ -326,7 +326,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.bike-x.de/blog/bikex-weihnachts-gewinnspiel-2026-abus-granit-super-extreme-2500/",
       "prize": "Auto",
@@ -348,7 +348,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://contest.funkemedien.de/quiz/1884473_2279/TA_Adventskalender.html",
       "prize": "Auto",
@@ -391,7 +391,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.cremagazin.de/hohoho/",
       "prize": "Auto",
@@ -435,7 +435,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://www.t-online.de/spiele/online-adventskalender/id_101395860/adventskalender-gewinnspiel-2026-jetzt-mitmachen-kostenlos-online.html",
       "prize": "Reise",
@@ -445,8 +445,8 @@
       "detailChecked": "2026-12-20",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-25T10:09:38.745479+01:00"
     },
     {
@@ -477,7 +477,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.gq-magazin.de/artikel/gq-adventskalender-2026",
       "prize": "Auto",
@@ -487,8 +487,8 @@
       "detailChecked": "2026-12-20",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-25T02:26:16.278118+01:00"
     },
     {
@@ -529,8 +529,8 @@
       "detailChecked": "2026-12-20",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-23T04:26:07.702488+01:00"
     },
     {
@@ -551,8 +551,8 @@
       "detailChecked": "2026-12-20",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-23T00:15:57.991363+01:00"
     },
     {
@@ -563,7 +563,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://adventskalender.sueddeutsche.de/",
       "prize": "E-Bike",
@@ -573,8 +573,8 @@
       "detailChecked": "2026-12-20",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-23T00:15:57.991363+01:00"
     },
     {
@@ -595,8 +595,8 @@
       "detailChecked": "2026-12-20",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
-      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false
     },
     {
       "id": "12g-70008",
@@ -616,8 +616,8 @@
       "detailChecked": "2026-12-20",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-23T00:15:57.991363+01:00"
     },
     {
@@ -682,8 +682,8 @@
       "detailChecked": "2026-12-20",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-23T04:26:07.702488+01:00"
     },
     {
@@ -694,7 +694,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://meteonews.ch/de/Wettbewerb",
       "prize": "Reisegutschein",
@@ -704,8 +704,8 @@
       "detailChecked": "2026-12-20",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-23T04:26:07.702488+01:00"
     },
     {
@@ -748,8 +748,8 @@
       "detailChecked": "2026-12-20",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-23T00:15:57.991363+01:00"
     },
     {
@@ -760,7 +760,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.hyundai.com/de/de/hyundai-welt/sponsoring-und-events/fussball-sponsoring/ioniq-3-gewinnspiel.html",
       "prize": "Elektroauto",
@@ -770,8 +770,8 @@
       "detailChecked": "2026-12-21",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
-      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false
     },
     {
       "id": "12g-70840",
@@ -781,7 +781,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://www.tour-magazin.de/leserumfrage-2026/",
       "prize": "Mountainbike",
@@ -789,7 +789,10 @@
       "prizeValue": "14.690 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-21",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "12g-69145",
@@ -799,7 +802,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.erzgebirge.de/freizeit/gewinnspiele",
       "prize": "Kurzreise",
@@ -809,8 +812,8 @@
       "detailChecked": "2026-12-21",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-23T04:26:07.702488+01:00"
     },
     {
@@ -843,7 +846,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.chip.de/news/software/download-adventskalender-2026_46e4dd19-ad65-455f-9790-fa8bf7528c10.html",
       "prize": "Gutschein",
@@ -853,8 +856,8 @@
       "detailChecked": "2026-12-21",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-25T02:26:16.278118+01:00"
     },
     {
@@ -886,7 +889,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.magiclife.com/de/de/gewinnspiele/advent/",
       "prize": "Reise",
@@ -908,7 +911,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://aida.de/buchung/aktionen/adventskalender",
       "prize": "Reisegutschein",
@@ -972,7 +975,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.deutschland-macht-rente.de/",
       "prize": "Geldgewinn",
@@ -1013,7 +1016,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://rethink-muenchen.de/adventskalender/",
       "prize": "Smartphone",
@@ -1141,7 +1144,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.schauinsland-reisen.de/gewinnspiele/adventskalender",
       "prize": "Hotelgutschein",
@@ -1184,7 +1187,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://highlights.urlaubspiraten.de/adventskalender-2026",
       "prize": "Reisegutschein",
@@ -1205,7 +1208,7 @@
       "daily": false,
       "instagram": true,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.adac.de/rechtliches/teilnahmebedingungen-adventskalender/",
       "prize": "Geld",
@@ -1259,13 +1262,13 @@
     },
     {
       "id": "12g-70146",
-      "title": "Adventskalender · Yayla Social-Pflicht nur mit Anmeldung",
+      "title": "Alle aktuellen Gewinnspiele, Seite 6 | 12Gewinn",
       "url": "https://www.12gewinn.de/gewinnspiel/70146-yayla-adventskalender",
       "end": "2026-12-31",
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://gewinnspiel.yayla.de/",
       "prize": "Spielkonsole",
@@ -1273,8 +1276,7 @@
       "prizeValue": "900 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-22",
-      "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-25T02:26:16.278118+01:00"
+      "conditionsSchema": 2
     },
     {
       "id": "12g-70912",
@@ -1284,7 +1286,7 @@
       "daily": false,
       "instagram": true,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://purelei.com/pages/rechtliche-bedingungen",
       "prize": "Reisegutschein",
@@ -1325,7 +1327,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.gaultmillau.ch/adventskalender-2026",
       "prize": "Reise",
@@ -1335,8 +1337,8 @@
       "detailChecked": "2026-12-23",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-25T10:09:38.745479+01:00"
     },
     {
@@ -1347,7 +1349,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://signature.at/vorteile/adventkalender",
       "prize": "Reise",
@@ -1356,10 +1358,10 @@
       "detailSchema": 8,
       "detailChecked": "2026-12-23",
       "conditionsSchema": 2,
-      "dailyAttempt": "2026-12-25T10:09:38.745479+01:00",
       "originalChecked": "2026-12-25",
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen",
       "originalVerified": false,
-      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
+      "dailyAttempt": "2026-12-25T10:09:38.745479+01:00"
     },
     {
       "id": "12g-68990",
@@ -1369,7 +1371,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.hotel-apollo.de/de/hotel-apollo/adventskalender.html",
       "prize": "Reise",
@@ -1379,8 +1381,8 @@
       "detailChecked": "2026-12-23",
       "conditionsSchema": 2,
       "originalChecked": "2026-12-25",
-      "originalVerified": false,
       "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "originalVerified": false,
       "dailyAttempt": "2026-12-21T21:18:50.310934+01:00"
     },
     {
@@ -1391,7 +1393,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://herlifestyle.de/adventskalender",
       "prize": "Smartwatch",
@@ -1400,6 +1402,9 @@
       "detailSchema": 8,
       "detailChecked": "2026-12-23",
       "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen",
       "dailyAttempt": "2026-12-21T21:18:50.310934+01:00"
     },
     {
@@ -1419,6 +1424,9 @@
       "detailSchema": 8,
       "detailChecked": "2026-12-23",
       "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen",
       "dailyAttempt": "2026-12-22T03:43:29.637142+01:00"
     },
     {
@@ -1437,7 +1445,10 @@
       "organizer": "EDEKA & Ferrero",
       "prizeValue": "19.000 €",
       "directUrl": "https://de.olight.com/blog/why-arktac-contest-win-share-10000-prizes",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "extra-7dbd2e1da35068ae4410",
@@ -1616,7 +1627,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://cloud.info.fischersports.com/zillertal-gewinnspiel",
       "prize": "Skipässe",
@@ -1624,7 +1635,9 @@
       "prizeValue": "2.375 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-23",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "originalReview": "Originalseite derzeit nicht erreichbar oder nicht prüfbar",
+      "originalVerified": false
     },
     {
       "id": "orig-dc20253de225a4fc41f1",
@@ -1636,7 +1649,10 @@
       "daily": false,
       "source": "https://www.freundin.de/lifestyle/gewinnspiele",
       "needsReview": true,
-      "review": "Originalquelle: Teilnahmebedingungen prüfen"
+      "review": "Originalquelle: Teilnahmebedingungen prüfen",
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "12g-71124",
@@ -1646,7 +1662,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.kreuzfahrtpiraten.de/aida-adventskalender/",
       "prize": "Reisegutschein",
@@ -1655,6 +1671,9 @@
       "detailSchema": 8,
       "detailChecked": "2026-12-24",
       "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen",
       "dailyAttempt": "2026-12-25T10:09:38.745479+01:00"
     },
     {
@@ -1673,7 +1692,10 @@
       "prizeValue": "117.062 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-24",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "12g-71028",
@@ -1691,7 +1713,10 @@
       "prizeValue": "1.449 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-24",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "12g-66121",
@@ -1701,7 +1726,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.brigitte.de/gewinnspiele/adventskalender-11205820.html",
       "prize": "E-Bike",
@@ -1710,6 +1735,9 @@
       "detailSchema": 8,
       "detailChecked": "2026-12-24",
       "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen",
       "dailyAttempt": "2026-12-23T04:26:07.702488+01:00"
     },
     {
@@ -1737,7 +1765,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://testingbuddies.de/adventskalender",
       "prize": "Auto",
@@ -1746,6 +1774,9 @@
       "detailSchema": 8,
       "detailChecked": "2026-12-24",
       "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen",
       "dailyAttempt": "2026-12-25T10:09:38.745479+01:00"
     },
     {
@@ -1755,7 +1786,7 @@
       "end": "2026-12-31",
       "daily": false,
       "instagram": false,
-      "needsReview": false,
+      "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://gewinnen-mit-falken.de/",
@@ -1764,7 +1795,9 @@
       "prizeValue": "2.250 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-24",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "originalReview": "Originalseite derzeit nicht erreichbar oder nicht prüfbar",
+      "originalVerified": false
     },
     {
       "id": "orig-454f1d9fefaeb4c581b7",
@@ -1776,7 +1809,10 @@
       "daily": false,
       "source": "https://filiale.kaufland.de/",
       "needsReview": true,
-      "review": "Originalquelle: Teilnahmebedingungen prüfen"
+      "review": "Originalquelle: Teilnahmebedingungen prüfen",
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "extra-cc881ca484ff221a8606",
@@ -1807,6 +1843,9 @@
       "detailSchema": 8,
       "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": true,
+      "originalReview": "Originalseite geprüft; Bedingungen vollständig bestätigt",
       "dailyAttempt": "2026-12-23T04:26:07.702488+01:00"
     },
     {
@@ -1817,7 +1856,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.meinbezirk.at/eisenstadt/c-wirtschaft/neue-waermepumpe-im-wert-von-20000-euro-gewinnen_a9066233",
       "prize": "Wärmepumpe",
@@ -1825,7 +1864,10 @@
       "prizeValue": "100.000 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-19",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "12g-71336",
@@ -1843,7 +1885,10 @@
       "prizeValue": "9.000 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-19",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "12g-70303",
@@ -1861,7 +1906,10 @@
       "prizeValue": "3.350 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-19",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "12g-71441",
@@ -1879,7 +1927,10 @@
       "prizeValue": "9.000 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-19",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "extra-f971a35c9b3baf032d60",
@@ -1903,7 +1954,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-24"
+      "extraChecked": "2026-12-25"
     },
     {
       "id": "extra-ba8e0077e4fd3f3950fd",
@@ -1915,7 +1966,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-24"
+      "extraChecked": "2026-12-25"
     },
     {
       "id": "extra-d21b347a49a757d6803f",
@@ -1927,7 +1978,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-24",
+      "extraChecked": "2026-12-25",
       "dailyAttempt": ""
     },
     {
@@ -1940,7 +1991,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-24"
+      "extraChecked": "2026-12-25"
     },
     {
       "id": "extra-a1cff38ddc8cec74bf94",
@@ -1952,7 +2003,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-24"
+      "extraChecked": "2026-12-25"
     },
     {
       "id": "extra-fe1f303baca42d36fb78",
@@ -1964,7 +2015,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-24",
+      "extraChecked": "2026-12-25",
       "dailyAttempt": ""
     },
     {
@@ -1977,7 +2028,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-24"
+      "extraChecked": "2026-12-25"
     },
     {
       "id": "extra-d78a0a8777e35e56a8eb",
@@ -1989,7 +2040,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-24"
+      "extraChecked": "2026-12-25"
     },
     {
       "id": "extra-35168a225ae23c198972",
@@ -2001,7 +2052,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-24"
+      "extraChecked": "2026-12-25"
     },
     {
       "id": "extra-b00af319e900f9b82a9f",
@@ -2013,7 +2064,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-24"
+      "extraChecked": "2026-12-25"
     },
     {
       "id": "extra-9b7650451718f9467496",
@@ -2025,7 +2076,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-24"
+      "extraChecked": "2026-12-25"
     },
     {
       "id": "12g-71379",
@@ -2060,17 +2111,20 @@
       "prizeValue": "10.000 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-19",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "12g-71141",
-      "title": "Alle aktuellen Gewinnspiele, Seite 3 | 12Gewinn",
+      "title": "MediMax Adventsgewinnspiel: 55-Zoll-QLED-Fernseher gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71141-medimax-adventsgewinnspiel-55-zoll-qled-fernseher-gewinnen",
       "end": "2026-12-26",
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.medimax.de/adventsgewinnspiel",
       "prize": "Fernseher",
@@ -2078,7 +2132,11 @@
       "prizeValue": "999 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-19",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen",
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-68220",
@@ -2096,7 +2154,10 @@
       "prizeValue": "12.316 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-19",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "12g-70666",
@@ -2115,6 +2176,9 @@
       "detailSchema": 8,
       "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen",
       "dailyAttempt": "2026-12-24T15:54:46.820613+01:00"
     },
     {
@@ -2138,7 +2202,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://sebamed.de/de/info/adventskalender2026/",
       "prize": "Pflegeset",
@@ -2147,6 +2211,9 @@
       "detailSchema": 8,
       "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen",
       "dailyAttempt": "2026-12-24T21:41:57.761328+01:00"
     },
     {
@@ -2165,7 +2232,10 @@
       "prizeValue": "2.131 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-19",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "12g-71517",
@@ -2183,7 +2253,10 @@
       "prizeValue": "40.000 €",
       "detailSchema": 8,
       "detailChecked": "2026-12-19",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "12g-71481",
@@ -2193,7 +2266,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.rheinenergie.com/html/adventskalender/",
       "prize": "VIP-Tickets",
@@ -2202,6 +2275,9 @@
       "detailSchema": 8,
       "detailChecked": "2026-12-19",
       "conditionsSchema": 2,
+      "originalChecked": "2026-12-25",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen",
       "dailyAttempt": "2026-12-24T00:45:18.144462+01:00"
     },
     {
@@ -2302,7 +2378,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.ndr.de/n-joy/gewinnspiele/gewinnt-ein-smartphone-jetzt-in-der-ard-sounds-app-mitmachen,ardsounds-smartphone-gewinnspiel-108.html",
       "prize": "Smartphone",
@@ -2338,7 +2414,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.weilimdorfer-reisebuero.de/gewinnspiel",
       "prize": "Reise",
@@ -2392,7 +2468,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://www.dbn.de/privatkunden/angebote/wintergewinnspiel/",
       "prize": "Tankgutschein",
@@ -2410,7 +2486,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.eurogamer.de/",
       "prize": "Kurzreise",
@@ -2441,7 +2517,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.salzburgerland.com/de/via-culinaria-guide-gewinnspiel/",
       "prize": "Auto",
@@ -2459,7 +2535,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.hansa-flex.de/magazin/archiv/dezember-2026/gewinnspiel/",
       "prize": "Gutschein",
@@ -2495,7 +2571,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.kaufhaus-stolz.com/gewinnspiel-spielwaren-prospekt-2026",
       "prize": "Smartphone",
@@ -2567,7 +2643,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.kidsgo.de/adventskalender-2026/",
       "prize": "Gutschein",
@@ -2640,7 +2716,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.bike24.de/kampagnen/newsletter-gewinnspiel",
       "prize": "Fahrrad",
@@ -2704,7 +2780,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://nordseekrimiwelt.de/adventskalender/",
       "prize": "Reise",
@@ -2831,7 +2907,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.glamour.de/artikel/glamour-adventskalender-2026",
       "prize": "Kopfhörer",
@@ -2887,7 +2963,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://bergsteiger.de/aktion/wintergewinnspiel-26/",
       "prize": "Skiurlaub",
@@ -2972,7 +3048,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://aida.de/buchung/aktionen/gewinnspiele/handball-wm",
       "prize": "VIP-Tickets",
@@ -2990,7 +3066,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.grazia-magazin.de/gewinne/perlweiss-sets-mit-50-euro-dm-gutscheinen-zu-gewinnen-62588.html",
       "prize": "Produktpaket",
@@ -3002,7 +3078,7 @@
     },
     {
       "id": "12g-66126",
-      "title": "Alle aktuellen Gewinnspiele, Seite 2 | 12Gewinn",
+      "title": "AUTO BILD Markencheck: zwei Neuwagen im Wert von fast 70.000 Euro gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/66126-auto-bild-markencheck-zwei-neuwagen-im-wert-von-fast-70-000-euro-gewinnen",
       "end": "2027-02-28",
       "daily": false,
@@ -3081,7 +3157,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://de.personalshop.com/tpl_gewinnspiel_gross%2ehtm?websale8=personalshop&tpl=tpl_gewinnspiel_gross.htm",
       "prize": "Reise",
@@ -3099,7 +3175,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.inside-digital.de/adventskalender",
       "prize": "Smartphone",
@@ -3118,7 +3194,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.chip.de/news/gewinnspiele/teilnahmebedingungen-chip-chat-folge-50_2f4b649b-b9bc-402b-9c50-bd1953ddf99f.html",
       "prize": "Smartphone",
@@ -3183,7 +3259,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.lecker.de/gewinnspiele/gewinne-mit-nutella-eine-kitchenaid-2",
       "prize": "Küchenmaschine",
@@ -3238,7 +3314,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.prisma.de/super",
       "prize": "Gutschein",
@@ -3257,7 +3333,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://www.tq-ebike.com/de/dreambike-andreas-wellinger/",
       "prize": "E-Bike",
@@ -3413,7 +3489,7 @@
     },
     {
       "id": "12g-61758",
-      "title": "Alle aktuellen Gewinnspiele, Seite 5 | 12Gewinn",
+      "title": "Nordkurier verlost Mercedes-Benz CLA 200 Shooting Brake",
       "url": "https://www.12gewinn.de/gewinnspiel/61758-nordkurier-verlost-mercedes-benz-cla-200-shooting-brake",
       "end": "2027-01-17",
       "daily": false,
@@ -3437,7 +3513,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.surf-magazin.de/adventskalender/",
       "prize": "Auto",
@@ -3456,7 +3532,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://www.billabong.de/womens-contest-2/",
       "prize": "Gutschein",
@@ -3529,7 +3605,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.serieslyawesome.tv/gewinnspiel-sawentskalender-2026/",
       "prize": "Smartphone",
@@ -3548,7 +3624,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.gigasport.at/gewinnspiel/gewinnspiel-4/",
       "prize": "Reise",
@@ -3602,7 +3678,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.muenchenticket.de/adventskalender/",
       "prize": "Musical-Tickets",
@@ -3621,7 +3697,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.chipstore.de/chip-store-gewinnspiel/",
       "prize": "Fensterputzroboter",
@@ -3657,7 +3733,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://auto.gewinnspiel.gratis/",
       "prize": "Auto",
@@ -3675,7 +3751,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.landundforst.de/luftbild",
       "prize": "Reise",
@@ -3693,7 +3769,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.caravaning.info/das-ist-caravaning/gewinnspiele/caravaning-gewinnspiel",
       "prize": "Auto",
@@ -3711,7 +3787,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.leonardo.de/pages/adventskalender",
       "prize": "Fahrrad",
@@ -3730,7 +3806,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.vrbank-ellwangen.de/aktion/adventskalender-2026.html",
       "prize": "Tablet",
@@ -3785,7 +3861,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.beyondpixels.de/xmas-gewinnspiel-wir-verlosen-ein-grosses-yu-gi-oh-paket/",
       "prize": "Puzzle",
@@ -3803,7 +3879,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.paulaner-fan-experiences.com/de/experience/Bortoletos-Helm/teilnahmebedingungen",
       "prize": "Mini Cooper",
@@ -3821,7 +3897,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.astrowoche.de/gewinnspiele/4x-medisana-warme-wohlfuhlpaket-gewinnen",
       "prize": "Kopfhörer",
@@ -3839,7 +3915,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://selection.faz.net/adventskalender/",
       "prize": "Reise",
@@ -3858,7 +3934,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
       "review": "Mögliche Teilnahmebeschränkung gefunden; Bedingungen prüfen",
       "directUrl": "https://www.pcgameshardware.de/Geforce-RTX-5080-Grafikkarte-281030/News/Zotac-Gaming-Solid-OC-20th-Anniversary-Gewinnspiel-1562517/",
       "prize": "Grafikkarte",
@@ -3876,7 +3952,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.swr.de/swrkultur/events/lesung-benjamin-von-stuckrad-barre-verlosung-100.html",
       "prize": "Tickets",
@@ -3912,7 +3988,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.famila-nordost.de/gewinnspiel/erdinger/",
       "prize": "Rudergerät",
@@ -3930,7 +4006,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.rewe.de/aktionen/gewinnspiele/preussen-muenster",
       "prize": "VIP-Tickets",
@@ -3997,13 +4073,13 @@
     },
     {
       "id": "12g-72569",
-      "title": "Lecker-Gewinnspiel: Wellness-Reise im Hotel Lindenwirt gewinnen",
+      "title": "Alle aktuellen Gewinnspiele, Seite 3 | 12Gewinn",
       "url": "https://www.12gewinn.de/gewinnspiel/72569-lecker-gewinnspiel-wellness-reise-im-hotel-lindenwirt-gewinnen",
       "end": "2027-01-30",
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.lecker.de/gewinnspiele/ein-ort-zum-durchatmen-und-krafttanken",
       "prize": "Reise",
@@ -4015,13 +4091,13 @@
     },
     {
       "id": "12g-72570",
-      "title": "Astrowoche Gewinnspiel: 3 Übernachtungen im Wellnesshotel Lindenwirt",
+      "title": "Alle aktuellen Gewinnspiele, Seite 5 | 12Gewinn",
       "url": "https://www.12gewinn.de/gewinnspiel/72570-astrowoche-gewinnspiel-3-ubernachtungen-im-wellnesshotel-lindenwirt",
       "end": "2027-01-30",
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.astrowoche.de/gewinnspiele/ein-ort-zum-durchatmen-und-krafttanken",
       "prize": "Reise",
@@ -4039,7 +4115,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://www.funke.fun/gewinnspiele/landidee/detail-17",
       "prize": "dm-Gutschein",
@@ -4075,7 +4151,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://schrotundkorn.de/raetsel",
       "prize": "Reise",
@@ -4093,7 +4169,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.frag-mutti.de/gewinnspiel?id=41",
       "prize": "Küchenmaschine",
@@ -4112,7 +4188,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.whos-perfect.de/gewinnspiel-eataly",
       "prize": "Gutschein",
@@ -4185,7 +4261,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.bienenundnatur.de/adventskalender-2026",
       "prize": "Gutschein",
@@ -4271,13 +4347,13 @@
     },
     {
       "id": "12g-72708",
-      "title": "Oui verlost Hotelreise für zwei ins The Capra in der Schweiz",
+      "title": "Alle aktuellen Gewinnspiele, Seite 4 | 12Gewinn",
       "url": "https://www.12gewinn.de/gewinnspiel/72708-oui-verlost-hotelreise-fur-zwei-ins-the-capra-in-der-schweiz",
       "end": "2026-12-31",
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://www.oui.com/eu/de/gewinnspiel/the-capra-luxus-boutique-hotel",
       "prize": "Reise",
@@ -4295,7 +4371,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.alternate.de/Newsletter",
       "prize": "Videokamera",
@@ -4331,7 +4407,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.tesdorpf.de/gewinnspiel-alt/",
       "prize": "Schlitten",
@@ -4343,7 +4419,7 @@
     },
     {
       "id": "12g-72717",
-      "title": "Alle aktuellen Gewinnspiele, Seite 4 | 12Gewinn",
+      "title": "Gewinnspiel · Louis Newsletter-Pflicht",
       "url": "https://www.12gewinn.de/gewinnspiel/72717-louis-newsletter-gewinnspiel-monatlich-100-euro-gutschein-gewinnen",
       "end": "2026-12-31",
       "daily": false,
@@ -4440,7 +4516,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.melitta.de/gewinnspiele",
       "prize": "Kaffeevollautomat",
@@ -4458,7 +4534,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://gewinnspielwelt.net/gewinnspiele/aw-magazin-auszeit-im-glockna-gewinnen",
       "prize": "Reise",
@@ -4476,7 +4552,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://es.fender.com/pages/american-professional-bundle-giveaway?shpxid=4ede5583-21f8-43dd-9b2e-a2f3d9312dbe",
       "prize": "Schlitten",
@@ -4595,13 +4671,13 @@
     },
     {
       "id": "12g-72851",
-      "title": "Kaufland Silvester-Gewinnspiel: 100 Geschenkkarten à 200 Euro",
+      "title": "Alle aktuellen Gewinnspiele, Seite 2 | 12Gewinn",
       "url": "https://www.12gewinn.de/gewinnspiel/72851-kaufland-silvester-gewinnspiel-100-geschenkkarten-a-200-euro",
       "end": "2027-01-10",
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://filiale.kaufland.de/highlights/gewinnspiele/silvester.html",
       "prize": "Geschenkkarte",
@@ -4673,7 +4749,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.medimax.de/promotion/adventsgewinnspiel-vierter-advent",
       "prize": "Tablet",
@@ -4710,7 +4786,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.tvmovie.de/gewinnspiele/gewinne-aufenthalt-im-europa-park-erlebnis-resort",
       "prize": "Reise",
@@ -4728,7 +4804,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.kleinezeitung.at/artikel/41559258/30-kurzurlaube-fuer-zwei-personen-zu-gewinnen",
       "prize": "Kurzreise",
@@ -4740,13 +4816,13 @@
     },
     {
       "id": "12g-71357",
-      "title": "Gewinnspiel · Wiha ohne Newsletter/Social",
+      "title": "Alle aktuellen Gewinnspiele, Seite 7 | 12Gewinn",
       "url": "https://www.12gewinn.de/gewinnspiel/71357-wiha-gewinnspiel-wochentlich-werkzeug-sets-gewinnen",
       "end": "2026-12-30",
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.elektropraktiker.de/nachrichten/nachricht/wiha-werkzeug-glueck",
       "prize": "Auto",
@@ -4764,7 +4840,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://gewinnspiel.homecompany-moebel.com/",
       "prize": "Reise",
@@ -4782,7 +4858,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://rewards.bing.com/redeem/sku/000704000805",
       "prize": "Bargewinn",
@@ -4800,7 +4876,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "directUrl": "https://sagasser.de/weihnachten2026/",
       "prize": "Gasgrill",
@@ -4818,7 +4894,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.bayerndigitalradio.de/advent/",
       "prize": "DAB+ Radio",
@@ -4836,7 +4912,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://tri-d-aix.com/gewinnspiel/adventskalender/",
       "prize": "Smartphone",
@@ -4873,7 +4949,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.hallonachbar.de/de/in-der-freizeit/gewinnspiel-november-2026",
       "prize": "Smartphone",
@@ -4891,7 +4967,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://wissenschaft.de/artikel/bdw-neujahrsraetsel",
       "prize": "Erlebnisgutschein",
@@ -4903,13 +4979,13 @@
     },
     {
       "id": "12g-68006",
-      "title": "Alle aktuellen Gewinnspiele, Seite 7 | 12Gewinn",
+      "title": "Zillertal Tourismus Gewinnspiel: THE GREEN Resort-Urlaub und Skipässe gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/68006-zillertal-tourismus-gewinnspiel-the-green-resort-urlaub-und-skipasse-gewinnen",
       "end": "2026-12-31",
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.zillertal.at/infos/partnerinfo/gewinnspiel",
       "prize": "Reise",
@@ -4927,7 +5003,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.realmadrid.com/de-DE/news/club/sponsors/emirates-visit-dubai-y-el-real-madrid-lanzan-feel-better-una-campana-que-invita-a-descubrir-dubai-este-invierno-22-12-2026",
       "prize": "Reise",
@@ -4945,7 +5021,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.weinviertel.at/gewinnspiel-ferien-messe",
       "prize": "Bargeld",
@@ -4963,7 +5039,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.dein-franz.de/gewinnspiel",
       "prize": "Kurzreise",
@@ -4999,7 +5075,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.nn.de/region/wellness-auszeit-gewinnen-tickets-fur-die-franken-therme-1.15356201",
       "prize": "Auto",
@@ -5017,7 +5093,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "directUrl": "https://www.hall9000.de/html/monatsquiz",
       "prize": "Spielepaket",
@@ -5200,12 +5276,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-12-25",
-      "detailSchema": 8,
+      "directUrl": "https://www.auntsanduncles.com/d/weihnachtsgurke",
       "prize": "Gutschein",
       "organizer": "Vebego",
       "prizeValue": "800 €",
-      "directUrl": "https://www.auntsanduncles.com/d/weihnachtsgurke",
+      "detailSchema": 8,
+      "detailChecked": "2026-12-25",
       "conditionsSchema": 2
     },
     {
@@ -5252,14 +5328,14 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-12-25",
-      "detailSchema": 8,
+      "directUrl": "https://www.ep.de/promotion/jura-gewinnspiel-november-2026",
       "prize": "Kaffeevollautomat",
       "organizer": "Lavazza",
       "prizeValue": "2.217 €",
-      "directUrl": "https://www.ep.de/promotion/jura-gewinnspiel-november-2026",
+      "detailSchema": 8,
+      "detailChecked": "2026-12-25",
       "conditionsSchema": 2
     },
     {
@@ -5324,14 +5400,14 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
-      "detailChecked": "2026-12-25",
-      "detailSchema": 8,
+      "directUrl": "https://www.daily-media.net/component/dailyadvent?view=dailyadvent",
       "prize": "Bargeld",
       "organizer": "Bild",
       "prizeValue": "32.500 €",
-      "directUrl": "https://www.daily-media.net/component/dailyadvent?view=dailyadvent",
+      "detailSchema": 8,
+      "detailChecked": "2026-12-25",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-25T10:09:38.745479+01:00"
     },
@@ -5343,14 +5419,14 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-12-25",
-      "detailSchema": 8,
+      "directUrl": "https://hotel-orphee.de/adventskalender-2026",
       "prize": "Kurzurlaub",
       "organizer": "Stiftung KiBa",
       "prizeValue": "320 €",
-      "directUrl": "https://hotel-orphee.de/adventskalender-2026",
+      "detailSchema": 8,
+      "detailChecked": "2026-12-25",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-25T10:09:38.745479+01:00"
     },
@@ -5364,12 +5440,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-12-25",
-      "detailSchema": 8,
+      "directUrl": "https://www.splashgames.de/php/gewinnspiele/gewinnspiel/2096/splashgames_feiert_weihnachten_mit_disney_pixar_marvel_und_star_wars",
       "prize": "LEGO-Bausatz",
       "organizer": "Moviebreak",
       "prizeValue": "205 €",
-      "directUrl": "https://www.splashgames.de/php/gewinnspiele/gewinnspiel/2096/splashgames_feiert_weihnachten_mit_disney_pixar_marvel_und_star_wars",
+      "detailSchema": 8,
+      "detailChecked": "2026-12-25",
       "conditionsSchema": 2
     },
     {
@@ -5418,12 +5494,12 @@
       "needsReview": false,
       "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
-      "detailChecked": "2026-12-25",
-      "detailSchema": 8,
+      "directUrl": "https://www.heidelberg24.de/sport/fussball/bundesliga-tippspiel-2026-27-mitmachen-mitfiebern-und-gewinnen-zr-94450496.html",
       "prize": "Reise",
       "organizer": "Olight",
       "prizeValue": "8.700 €",
-      "directUrl": "https://www.heidelberg24.de/sport/fussball/bundesliga-tippspiel-2026-27-mitmachen-mitfiebern-und-gewinnen-zr-94450496.html",
+      "detailSchema": 8,
+      "detailChecked": "2026-12-25",
       "conditionsSchema": 2
     },
     {
@@ -5434,14 +5510,14 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-12-25",
-      "detailSchema": 8,
+      "directUrl": "https://geocaching-magazin.com/adventskalender/",
       "prize": "Reise",
       "organizer": "GQ",
       "prizeValue": "2.250 €",
-      "directUrl": "https://geocaching-magazin.com/adventskalender/",
+      "detailSchema": 8,
+      "detailChecked": "2026-12-25",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-25T10:09:38.745479+01:00"
     },
@@ -5471,14 +5547,14 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-12-25",
-      "detailSchema": 8,
+      "directUrl": "https://rewards.bing.com/sweeps/promotion?mkt=de-DE",
       "prize": "Auto",
       "organizer": "Ferrero",
       "prizeValue": "166.000 €",
-      "directUrl": "https://rewards.bing.com/sweeps/promotion?mkt=de-DE",
+      "detailSchema": 8,
+      "detailChecked": "2026-12-25",
       "conditionsSchema": 2
     },
     {
@@ -5489,14 +5565,14 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-12-25",
-      "detailSchema": 8,
+      "directUrl": "https://www.recruiting-now.de/bewerberpool-gewinnspiel",
       "prize": "Smartphone",
       "organizer": "Handyhase",
       "prizeValue": "1.500 €",
-      "directUrl": "https://www.recruiting-now.de/bewerberpool-gewinnspiel",
+      "detailSchema": 8,
+      "detailChecked": "2026-12-25",
       "conditionsSchema": 2
     },
     {
@@ -5561,14 +5637,14 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-12-25",
-      "detailSchema": 8,
+      "directUrl": "https://spielevz.de/adventskalender/",
       "prize": "Fernseher",
       "organizer": "Guinness",
       "prizeValue": "8.550 €",
-      "directUrl": "https://spielevz.de/adventskalender/",
+      "detailSchema": 8,
+      "detailChecked": "2026-12-25",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-25T10:09:38.745479+01:00"
     },
@@ -5598,14 +5674,14 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-12-25",
-      "detailSchema": 8,
+      "directUrl": "https://www.filati.cc/gewinnspiel-24dez",
       "prize": "Bargeld",
       "organizer": "Bild",
       "prizeValue": "32.500 €",
-      "directUrl": "https://www.filati.cc/gewinnspiel-24dez",
+      "detailSchema": 8,
+      "detailChecked": "2026-12-25",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-25T10:09:38.745479+01:00"
     },
@@ -5619,12 +5695,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-12-25",
-      "detailSchema": 8,
+      "directUrl": "https://www.rewe-reisen.de/adventskalender",
       "prize": "Reisegutschein",
       "organizer": "Bergwelten",
       "prizeValue": "300 €",
-      "directUrl": "https://www.rewe-reisen.de/adventskalender",
+      "detailSchema": 8,
+      "detailChecked": "2026-12-25",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-25T10:09:38.745479+01:00"
     },
@@ -5636,14 +5712,14 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-12-25",
-      "detailSchema": 8,
+      "directUrl": "https://www.fr.de/ratgeber/games/tuerchen-23-atari-2600-pac-man-edition-gewinnen-adventskalender-2026-zr-94616174.html",
       "prize": "Bargeld",
       "organizer": "Bild",
       "prizeValue": "32.500 €",
-      "directUrl": "https://www.fr.de/ratgeber/games/tuerchen-23-atari-2600-pac-man-edition-gewinnen-adventskalender-2026-zr-94616174.html",
+      "detailSchema": 8,
+      "detailChecked": "2026-12-25",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-25T10:09:38.745479+01:00"
     },
@@ -5655,14 +5731,14 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
-      "detailChecked": "2026-12-25",
-      "detailSchema": 8,
+      "directUrl": "https://www.rot-weiss-essen.de/adventskalender/",
       "prize": "Bargeld",
       "organizer": "Bild",
       "prizeValue": "32.500 €",
-      "directUrl": "https://www.rot-weiss-essen.de/adventskalender/",
+      "detailSchema": 8,
+      "detailChecked": "2026-12-25",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-25T10:09:38.745479+01:00"
     },
@@ -5676,12 +5752,12 @@
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "detailChecked": "2026-12-25",
-      "detailSchema": 8,
+      "directUrl": "https://www.stilpalast.ch/calendar/adventskalender-2026/",
       "prize": "Reise",
       "organizer": "GQ",
       "prizeValue": "2.250 €",
-      "directUrl": "https://www.stilpalast.ch/calendar/adventskalender-2026/",
+      "detailSchema": 8,
+      "detailChecked": "2026-12-25",
       "conditionsSchema": 2,
       "dailyAttempt": "2026-12-25T10:09:38.745479+01:00"
     },
@@ -5693,9 +5769,16 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Freikarten",
+      "organizer": "filmspleen",
+      "prizeValue": "130 €",
+      "directUrl": "https://wissen.schloesserland-sachsen.de/geschichten-ausstellungen/adventskalender-2026",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-69300",
@@ -5704,10 +5787,17 @@
       "end": "2026-12-25",
       "daily": false,
       "instagram": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "needsReview": false,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
+      "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Fernseher",
+      "organizer": "Guinness",
+      "prizeValue": "8.550 €",
+      "directUrl": "https://www.tierschutzbund.de/adventskalender/",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-71184",
@@ -5717,9 +5807,16 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Fernseher",
+      "organizer": "Guinness",
+      "prizeValue": "8.550 €",
+      "directUrl": "https://www.edv-buchversand.de/adventskalender",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-68655",
@@ -5729,9 +5826,16 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Smartphone",
+      "organizer": "Handyhase",
+      "prizeValue": "1.500 €",
+      "directUrl": "https://www.fliegermagazin.de/news/adventsaktion2026/",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-70265",
@@ -5741,9 +5845,16 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Smartphone",
+      "organizer": "congstar",
+      "prizeValue": "4.380 €",
+      "directUrl": "https://www.mytopdeals.net/allgemein/der-mytopdeals-adventskalender-tag-4/",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-70013",
@@ -5753,9 +5864,16 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Gutschein",
+      "organizer": "Billabong",
+      "prizeValue": "500 €",
+      "directUrl": "https://www.vebego.de/adventskalender",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-70065",
@@ -5766,8 +5884,15 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Reise",
+      "organizer": "XXXLutz",
+      "prizeValue": "1.400 €",
+      "directUrl": "https://www.tantefanny.com/weihnachten/adventskalender",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-67998",
@@ -5778,8 +5903,15 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Fernseher",
+      "organizer": "Guinness",
+      "prizeValue": "8.550 €",
+      "directUrl": "https://www.wochenblatt-reporter.de/c-lokales/wochenblatt-adventskalender-2026-24-tage-24-gewinnspiele_a949973",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-71680",
@@ -5790,8 +5922,15 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Fernseher",
+      "organizer": "Guinness",
+      "prizeValue": "8.550 €",
+      "directUrl": "https://www.pisa-movies.de/adventskalender-2026/",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-68652",
@@ -5802,8 +5941,15 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Smartphone",
+      "organizer": "Handyhase",
+      "prizeValue": "1.500 €",
+      "directUrl": "https://www.cavallo.de/weihnachtsgewinnspiel/",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-69982",
@@ -5814,8 +5960,15 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Smartphone",
+      "organizer": "Handyhase",
+      "prizeValue": "1.500 €",
+      "directUrl": "https://www.lizzynet.de/wws/9.php",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-69801",
@@ -5826,8 +5979,15 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Smartphone",
+      "organizer": "Handyhase",
+      "prizeValue": "1.500 €",
+      "directUrl": "https://www.sachsen-fernsehen.de/sachsen-fernsehen-adventskalender-2026/",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-69120",
@@ -5837,9 +5997,16 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Fernseher",
+      "organizer": "Guinness",
+      "prizeValue": "8.550 €",
+      "directUrl": "https://adventskalender.vedes.com/",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-68766",
@@ -5849,9 +6016,16 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Reise",
+      "organizer": "GQ",
+      "prizeValue": "2.250 €",
+      "directUrl": "https://www.viventura.de/game?vref=00af9a6f-d7a1-45ba-91e6-df1030190edf",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-69327",
@@ -5862,8 +6036,15 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Smartphone",
+      "organizer": "Handyhase",
+      "prizeValue": "1.500 €",
+      "directUrl": "https://cultimatum.de/culti_adventskalender.php",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-69936",
@@ -5873,9 +6054,16 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Smartphone",
+      "organizer": "Handyhase",
+      "prizeValue": "1.500 €",
+      "directUrl": "https://www.hardwareluxx.de/index.php/news/allgemein/hardwareluxx/71054-jeden-tag-neue-preise-der-xxl-adventskalender-2026-bei-hardwareluxx.html",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-69547",
@@ -5886,8 +6074,15 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Bargeld",
+      "organizer": "Bild",
+      "prizeValue": "32.500 €",
+      "directUrl": "https://www.bahn.de/service/individuelle-reise/kinder/gewinnspiel-adventswichtel",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-70913",
@@ -5897,9 +6092,16 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "organizer": "Handyhase",
+      "prize": "Smartphone",
+      "prizeValue": "1.500 €",
+      "directUrl": "https://www.ptaheute.de/gewinnspiele/teilnahmebedingungen-adventskalender-ptaheute-2026",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-70310",
@@ -5908,10 +6110,17 @@
       "end": "2027-01-04",
       "daily": false,
       "instagram": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "needsReview": false,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Smartphone",
+      "organizer": "Handyhase",
+      "prizeValue": "1.500 €",
+      "directUrl": "https://www.memorypc.de/aktionen/adventskalender-tuerchen-1/",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-70910",
@@ -5921,9 +6130,16 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Smartphone",
+      "organizer": "Handyhase",
+      "prizeValue": "1.500 €",
+      "directUrl": "https://myc-media.de/myc-media-xxl-adventskalender/",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-69477",
@@ -5933,9 +6149,16 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Smartphone",
+      "organizer": "Handyhase",
+      "prizeValue": "1.500 €",
+      "directUrl": "https://www.businesstraveller.com/der-business-traveller-advents-kalender-2026/",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-67517",
@@ -5945,9 +6168,16 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Smartphone",
+      "organizer": "Handyhase",
+      "prizeValue": "1.500 €",
+      "directUrl": "https://cloud.by.beurer.com/adventsletter.newsubscriber.2026",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-72643",
@@ -5957,9 +6187,16 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "dailyAttempt": ""
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Smartphone",
+      "organizer": "Handyhase",
+      "prizeValue": "1.500 €",
+      "directUrl": "https://nahrstedt.de/teilnahmebedingungen",
+      "conditionsSchema": 2,
+      "dailyAttempt": "2026-12-25T17:40:03.738252+01:00"
     },
     {
       "id": "12g-69924",
@@ -5969,8 +6206,15 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Geld",
+      "organizer": "PLAN-B NET ZERO",
+      "prizeValue": "2.171.520 €",
+      "directUrl": "https://app.inhaledesign2026.de/",
+      "conditionsSchema": 2,
       "dailyAttempt": ""
     },
     {
@@ -5981,8 +6225,15 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Smartphone",
+      "organizer": "Handyhase",
+      "prizeValue": "1.500 €",
+      "directUrl": "https://www.diyonline.de/diy/adventskalender.html",
+      "conditionsSchema": 2,
       "dailyAttempt": ""
     },
     {
@@ -5993,8 +6244,15 @@
       "daily": false,
       "instagram": true,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Weinpaket",
+      "organizer": "Rindchen",
+      "prizeValue": "534 €",
+      "directUrl": "https://biowein-lenhart.at/pages/adventkalender",
+      "conditionsSchema": 2,
       "dailyAttempt": ""
     },
     {
@@ -6005,8 +6263,15 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Reise",
+      "organizer": "GQ",
+      "prizeValue": "2.250 €",
+      "directUrl": "https://www.havilavoyages.com/de/adventskalender",
+      "conditionsSchema": 2,
       "dailyAttempt": ""
     },
     {
@@ -6017,8 +6282,15 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailChecked": "2026-12-25",
+      "detailSchema": 8,
+      "prize": "Tickets",
+      "organizer": "KStA Digitale Medien",
+      "prizeValue": "500 €",
+      "directUrl": "https://www.blick.de/weihnachten/adventskalender",
+      "conditionsSchema": 2,
       "dailyAttempt": ""
     },
     {
@@ -6029,7 +6301,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6041,7 +6313,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6065,7 +6337,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6077,7 +6349,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6089,7 +6361,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6101,7 +6373,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6113,7 +6385,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6125,7 +6397,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6137,7 +6409,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6149,7 +6421,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
@@ -6160,7 +6432,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6256,7 +6528,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6268,7 +6540,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6280,7 +6552,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6292,7 +6564,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6304,7 +6576,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6316,7 +6588,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6328,7 +6600,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6340,7 +6612,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6352,7 +6624,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6364,7 +6636,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6376,7 +6648,7 @@
       "daily": false,
       "instagram": true,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6388,7 +6660,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6400,7 +6672,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6412,7 +6684,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6424,7 +6696,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6436,7 +6708,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6448,7 +6720,7 @@
       "daily": false,
       "instagram": true,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6460,7 +6732,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6472,7 +6744,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6484,7 +6756,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6496,7 +6768,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
@@ -6507,18 +6779,18 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
       "id": "12g-72738",
-      "title": "Alle aktuellen Gewinnspiele, Seite 6 | 12Gewinn",
+      "title": "MeinBezirk verlost zwei Luxuszugreisen im Wert von 1.410 Euro",
       "url": "https://www.12gewinn.de/gewinnspiel/72738-meinbezirk-verlost-zwei-luxuszugreisen-im-wert-von-1-410-euro",
       "end": "2027-01-17",
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
@@ -6551,7 +6823,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
@@ -6574,7 +6846,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6717,7 +6989,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6729,7 +7001,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6777,7 +7049,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6789,7 +7061,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6825,7 +7097,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6837,7 +7109,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6849,7 +7121,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6861,7 +7133,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6873,7 +7145,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6885,7 +7157,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6897,7 +7169,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6909,7 +7181,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6955,7 +7227,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6979,7 +7251,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -6991,7 +7263,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -7038,7 +7310,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -7146,7 +7418,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -7158,7 +7430,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -7360,7 +7632,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
@@ -7371,7 +7643,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
@@ -7382,7 +7654,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
@@ -7393,7 +7665,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
@@ -7404,7 +7676,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
@@ -7415,7 +7687,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
@@ -7437,7 +7709,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
@@ -7481,7 +7753,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
@@ -7526,7 +7798,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -7538,7 +7810,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "dailyAttempt": ""
     },
@@ -7550,7 +7822,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
@@ -7584,7 +7856,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
     },
     {
@@ -7592,6 +7864,188 @@
       "title": "Gewinnspiel · Nvidia Social-Pflicht",
       "url": "https://www.12gewinn.de/gewinnspiel/72920-nvidia-verlost-geforce-rtx-5090-founders-edition-im-nba-2k27-design",
       "end": "2027-04-11",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "orig-1b439851f15714f98729",
+      "title": "Jetzt teilnehmen",
+      "url": "https://agil-dasmagazin.de/gewinnspiel-teilnahme/",
+      "directUrl": "https://agil-dasmagazin.de/gewinnspiel-teilnahme/",
+      "organizer": "agil-dasmagazin.de",
+      "end": "2027-01-31",
+      "daily": false,
+      "source": "https://agil-dasmagazin.de/",
+      "needsReview": true,
+      "review": "Originalquelle: Teilnahmebedingungen prüfen",
+      "answer": "Vorname",
+      "answerSource": "https://agil-dasmagazin.de/gewinnspiel-teilnahme/",
+      "answerKind": "published"
+    },
+    {
+      "id": "12g-72929",
+      "title": "Red Band verlost Europa-Park Erlebnisaufenthalte für vier Personen",
+      "url": "https://www.12gewinn.de/gewinnspiel/72929-red-band-verlost-europa-park-erlebnisaufenthalte-fur-vier-personen",
+      "end": "2027-09-30",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-58700",
+      "title": "DVAG Gewinnspiel: E-Bike, iPhones und Wellness-Wochenenden gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/58700-dvag-gewinnspiel-e-bike-iphones-und-wellness-wochenenden-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-72924",
+      "title": "Lecker Gewinnspiel: 100-Euro-Tchibo-Gutschein gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/72924-lecker-gewinnspiel-100-euro-tchibo-gutschein-gewinnen",
+      "end": "2027-01-04",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-72240",
+      "title": "Gewinnspiel · PlayStation nur mit Anmeldung",
+      "url": "https://www.12gewinn.de/gewinnspiel/72240-playstation-plus-gewinnspiel-playstation-portal-und-weitere-preise-gewinnen",
+      "end": "2027-01-31",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-69880",
+      "title": "TUI BLUE Gewinnspiel: 7 Nächte Sardinien All Inclusive für zwei gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/69880-tui-blue-gewinnspiel-7-nachte-sardinien-all-inclusive-fur-zwei-gewinnen",
+      "end": "2026-12-26",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-71422",
+      "title": "Gewinnspiel · Lecker ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/71422-lecker-gewinnspiel-molinari-kaffee-sets-mit-tchibo-zubehor-gewinnen",
+      "end": "2027-01-19",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-72383",
+      "title": "Gewinnspiel · TAG24 ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/72383-tag24-gewinnspiel-veganes-4-gange-menu-fur-zwei-im-heck-art-chemnitz",
+      "end": "2026-12-27",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-72644",
+      "title": "DRK-Blutspendedienst verlost E-Scooter im Weihnachts-Gewinnspiel",
+      "url": "https://www.12gewinn.de/gewinnspiel/72644-drk-blutspendedienst-verlost-e-scooter-im-weihnachts-gewinnspiel",
+      "end": "2026-12-26",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-72710",
+      "title": "Gewinnspiel · MySelf ohne Newsletter/Social",
+      "url": "https://www.12gewinn.de/gewinnspiel/72710-myself-gewinnspiel-nintendo-switch-2-mit-zelda-gewinnen",
+      "end": "2027-01-27",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-69875",
+      "title": "Gewinnspiel bei Genussmänner: Carlos I Single Malt Whisky",
+      "url": "https://www.12gewinn.de/gewinnspiel/69875-gewinnspiel-bei-genussmanner-carlos-i-single-malt-whisky",
+      "end": "2026-12-26",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-68857",
+      "title": "EP: Adventsgewinnspiel: JBL Tour Pro 2 Kopfhörer gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/68857-ep-adventsgewinnspiel-jbl-tour-pro-2-kopfhorer-gewinnen",
+      "end": "2026-12-26",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "dailyAttempt": ""
+    },
+    {
+      "id": "12g-65016",
+      "title": "CITTI Markt verlost Reise nach Irland, Nintendo Switch 2 und mehr",
+      "url": "https://www.12gewinn.de/gewinnspiel/65016-citti-markt-verlost-reise-nach-irland-nintendo-switch-2-und-mehr",
+      "end": "2026-12-31",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-60132",
+      "title": "Harenberg Kalender Gewinnspiel: 1.000 € Wunschgewinn und Kalender gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/60132-harenberg-kalender-gewinnspiel-1-000-wunschgewinn-und-kalender-gewinnen",
+      "end": "2027-03-31",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen"
+    },
+    {
+      "id": "12g-72932",
+      "title": "Reise · Smartphone · Adventskalender",
+      "url": "https://www.12gewinn.de/gewinnspiel/72932-beyond-pixels-adventskalender",
+      "end": "2026-12-31",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "dailyAttempt": ""
+    },
+    {
+      "id": "12g-70684",
+      "title": "Gewinnspiel · Calumet Newsletter-Pflicht",
+      "url": "https://www.12gewinn.de/gewinnspiel/70684-calumet-weihnachtsgewinnspiel-sony-alpha-7c-ii-gewinnen",
+      "end": "2026-12-27",
       "daily": false,
       "instagram": false,
       "needsReview": true,
@@ -7757,62 +8211,16 @@
       "review": "Teilnahmebedingungen beim Veranstalter prüfen"
     },
     {
-      "id": "orig-1b439851f15714f98729",
-      "title": "Jetzt teilnehmen",
-      "url": "https://agil-dasmagazin.de/gewinnspiel-teilnahme/",
-      "directUrl": "https://agil-dasmagazin.de/gewinnspiel-teilnahme/",
-      "organizer": "agil-dasmagazin.de",
-      "end": "2027-01-31",
+      "id": "extra-4252539d1666d93d9cf4",
+      "title": "Samsung Galaxy S25 gewinnenAnzeige",
+      "url": "https://www.gewinnhai.de/gewinnspiel/samsung-galaxy-s25-gewinnen-6614",
+      "end": "2027-12-31",
       "daily": false,
-      "source": "https://agil-dasmagazin.de/",
+      "source": "https://www.gewinnhai.de/gewinnspiele",
       "needsReview": true,
-      "review": "Originalquelle: Teilnahmebedingungen prüfen",
-      "answer": "Vorname",
-      "answerSource": "https://agil-dasmagazin.de/gewinnspiel-teilnahme/",
-      "answerKind": "published"
-    },
-    {
-      "id": "gsc-4208",
-      "title": "myheimat Adventskalender 2026: täglich eine Verlosung (u. a. Event-Freikarten)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/freikarten-und-mehr-im-myheimat-kalender-4208/",
-      "end": "2026-12-25",
-      "daily": true,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-12-23",
-      "linkChecked": "2026-12-23",
-      "dailyAttempt": ""
-    },
-    {
-      "id": "gsc-5801",
-      "title": "GEW-Ferien Adventskalender 2026: Reisegutscheine",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/gew-ferien-adventskalender-5801/",
-      "end": "2026-12-25",
-      "daily": true,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25",
-      "dailyAttempt": ""
-    },
-    {
-      "id": "gsc-5120",
-      "title": "Weihnachtsgewinnspiel: Inhale Design Battle 2026, Design-Quiz mit täglichen Runden, Hauptpreis 50 €",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/design-quiz-mit-hauptpreis-50-inhale-design-5120/",
-      "end": "2026-12-25",
-      "daily": true,
-      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": false,
-      "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "answerChecked": "2026-12-23",
-      "linkChecked": "2026-12-23",
-      "dailyAttempt": ""
+      "review": "Neue Quelle: Teilnahmebedingungen prüfen",
+      "extraChecked": "2026-12-25"
     },
     {
       "id": "gsc-3536",
@@ -7988,9 +8396,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-25",
       "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-841",
@@ -8126,9 +8534,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-25",
       "answerChecked": "2026-12-25",
+      "linkChecked": "2026-12-25",
+      "conditionsSchema": 2,
       "dailyAttempt": ""
     },
     {
@@ -8210,9 +8618,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-25",
       "answerChecked": "2026-12-25",
+      "linkChecked": "2026-12-25",
+      "conditionsSchema": 2,
       "dailyAttempt": ""
     },
     {
@@ -8225,9 +8633,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-25",
       "answerChecked": "2026-12-25",
+      "linkChecked": "2026-12-25",
+      "conditionsSchema": 2,
       "dailyAttempt": ""
     },
     {
@@ -8781,9 +9189,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-25",
       "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-4245",
@@ -8900,9 +9308,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-25",
       "answerChecked": "2026-12-25",
+      "linkChecked": "2026-12-25",
+      "conditionsSchema": 2,
       "dailyAttempt": ""
     },
     {
@@ -8986,9 +9394,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-25",
       "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-6838",
@@ -9042,9 +9450,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-25",
       "answerChecked": "2026-12-25",
+      "linkChecked": "2026-12-25",
+      "conditionsSchema": 2,
       "dailyAttempt": ""
     },
     {
@@ -9149,9 +9557,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-25",
       "answerChecked": "2026-12-25",
+      "linkChecked": "2026-12-25",
+      "conditionsSchema": 2,
       "dailyAttempt": ""
     },
     {
@@ -9483,9 +9891,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-25",
       "answerChecked": "2026-12-25",
+      "linkChecked": "2026-12-25",
+      "conditionsSchema": 2,
       "dailyAttempt": ""
     },
     {
@@ -9511,9 +9919,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-25",
       "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7550",
@@ -9630,9 +10038,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-25",
       "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-5522",
@@ -10458,9 +10866,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-25",
       "answerChecked": "2026-12-25",
+      "linkChecked": "2026-12-25",
+      "conditionsSchema": 2,
       "dailyAttempt": ""
     },
     {
@@ -10661,9 +11069,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-25",
       "answerChecked": "2026-12-25",
+      "linkChecked": "2026-12-25",
+      "conditionsSchema": 2,
       "dailyAttempt": ""
     },
     {
@@ -11162,9 +11570,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-25",
       "answerChecked": "2026-12-25",
+      "linkChecked": "2026-12-25",
+      "conditionsSchema": 2,
       "dailyAttempt": ""
     },
     {
@@ -11411,9 +11819,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-25",
       "answerChecked": "2026-12-25",
+      "linkChecked": "2026-12-25",
+      "conditionsSchema": 2,
       "dailyAttempt": ""
     },
     {
@@ -11778,9 +12186,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-25",
       "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7641",
@@ -11792,9 +12200,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-25",
       "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7642",
@@ -11806,9 +12214,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-25",
       "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-3905",
@@ -12032,9 +12440,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-25",
       "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-6832",
@@ -12086,9 +12494,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
-      "linkChecked": "2026-12-25",
       "answerChecked": "2026-12-25",
+      "linkChecked": "2026-12-25",
+      "conditionsSchema": 2,
       "dailyAttempt": ""
     },
     {
@@ -12442,9 +12850,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-25",
       "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-6671",
@@ -12456,9 +12864,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-25",
       "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7420",
@@ -12470,9 +12878,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-25",
       "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7421",
@@ -12484,9 +12892,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-25",
       "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7500",
@@ -12498,9 +12906,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-25",
       "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7526",
@@ -12512,9 +12920,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-25",
       "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7168",
@@ -12526,9 +12934,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-25",
       "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-6834",
@@ -12540,9 +12948,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-25",
       "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-6139",
@@ -12554,9 +12962,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-25",
       "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-6146",
@@ -12568,9 +12976,9 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
+      "answerChecked": "2026-12-25",
       "linkChecked": "2026-12-25",
-      "answerChecked": "2026-12-25"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-6335",
@@ -12581,7 +12989,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-6448",
@@ -12592,7 +13003,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7157",
@@ -12603,7 +13017,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7158",
@@ -12614,7 +13031,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7164",
@@ -12625,7 +13045,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7444",
@@ -12636,7 +13059,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7446",
@@ -12647,7 +13073,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7448",
@@ -12658,7 +13087,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7449",
@@ -12669,7 +13101,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7450",
@@ -12680,7 +13115,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7452",
@@ -12691,7 +13129,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7454",
@@ -12702,7 +13143,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7456",
@@ -12713,7 +13157,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7457",
@@ -12724,7 +13171,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7458",
@@ -12735,7 +13185,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7460",
@@ -12746,7 +13199,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7462",
@@ -12757,7 +13213,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7463",
@@ -12768,7 +13227,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7464",
@@ -12779,7 +13241,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7466",
@@ -12790,7 +13255,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7469",
@@ -12801,7 +13269,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7470",
@@ -12812,7 +13283,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7471",
@@ -12823,7 +13297,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7472",
@@ -12834,7 +13311,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7473",
@@ -12845,7 +13325,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7475",
@@ -12856,7 +13339,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7535",
@@ -12867,7 +13353,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-7536",
@@ -12878,7 +13367,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-4910",
@@ -12889,7 +13381,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-845",
@@ -12900,7 +13395,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": true,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25",
       "dailyAttempt": ""
     },
     {
@@ -12912,7 +13410,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-3880",
@@ -12923,7 +13424,10 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "linkChecked": "2026-12-25",
+      "answerChecked": "2026-12-25"
     },
     {
       "id": "gsc-3881",
@@ -16663,28 +17167,48 @@
       "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
     },
     {
-      "id": "gsc-4228",
-      "title": "e-fellows.net Adventskalender 2026: tägliche Verlosungen",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/tagesgewinne-im-e-fellows-adventskalender-4228/",
-      "end": "2026-12-25",
-      "daily": true,
+      "id": "gsc-7617",
+      "title": "2 Sodastream Ultimate Multi-Drink Sprudelgeräte mit je 10 drink mixes (Wohnglück Kreuzworträtsel)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/2-sodastream-sprudler-inkl-drink-mixes-7617/",
+      "end": "2027-01-29",
+      "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "dailyAttempt": ""
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
     },
     {
-      "id": "gsc-5172",
-      "title": "Vanilla & Pepper Adventskalender 2026: 24 Merch-Gewinne (Newsletter und Instagram)",
-      "url": "https://gewinnspielchecker.de/gewinnspiel/vanilla-pepper-adventskalender-2026-5172/",
-      "end": "2026-12-25",
-      "daily": true,
+      "id": "gsc-6320",
+      "title": "3x Kinderbuch „Willkommen, kleines Baby“ (Hellas Bote)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3x-buch-willkommen-kleines-baby-6320/",
+      "end": "2027-01-30",
+      "daily": false,
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
-      "instagram": true,
+      "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
-      "dailyAttempt": ""
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-6352",
+      "title": "3x Brettspiel „Carcassonne Labyrinth“ (kultur-macht)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3x-spiel-carcassonne-labyrinth-6352/",
+      "end": "2027-01-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-6458",
+      "title": "3x Bildband „Grünes Neuss“ (Kultur-macht)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/3x-bildband-gruenes-neuss-6458/",
+      "end": "2027-01-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
     },
     {
       "id": "gsc-5655",
@@ -16792,65 +17316,65 @@
   ],
   "sourceStats": {
     "https://www.12gewinn.de/gewinnspiele-ohne-newsletter": {
-      "active": 75,
-      "review": 69,
-      "direct": 66,
+      "active": 86,
+      "review": 80,
+      "direct": 70,
       "answers": 0,
       "verified": 0
     },
     "https://www.12gewinn.de/gewinnspiele?seite=2": {
-      "active": 29,
-      "review": 20,
+      "active": 30,
+      "review": 23,
       "direct": 28,
       "answers": 0,
-      "verified": 0
+      "verified": 1
     },
-    "https://www.12gewinn.de/gewinnspiele?seite=4": {
+    "https://www.12gewinn.de/gewinnspiele?seite=5": {
       "active": 30,
-      "review": 24,
+      "review": 26,
       "direct": 29,
       "answers": 0,
       "verified": 0
     },
     "https://www.12gewinn.de/gewinnspiele?seite=3": {
-      "active": 31,
-      "review": 29,
-      "direct": 29,
-      "answers": 0,
-      "verified": 0
-    },
-    "https://www.12gewinn.de/gewinnspiele?seite=5": {
       "active": 32,
-      "review": 32,
-      "direct": 27,
+      "review": 29,
+      "direct": 28,
       "answers": 0,
       "verified": 0
     },
-    "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3": {
-      "active": 29,
-      "review": 25,
-      "direct": 17,
+    "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4": {
+      "active": 33,
+      "review": 29,
+      "direct": 21,
       "answers": 0,
       "verified": 0
     },
     "https://www.12gewinn.de/gewinnspiele?seite=7": {
-      "active": 46,
-      "review": 40,
-      "direct": 37,
+      "active": 55,
+      "review": 47,
+      "direct": 39,
       "answers": 0,
       "verified": 0
     },
-    "https://www.12gewinn.de/gewinnspiele?seite=6": {
+    "https://www.12gewinn.de/gewinnspiele?seite=4": {
+      "active": 30,
+      "review": 25,
+      "direct": 28,
+      "answers": 0,
+      "verified": 0
+    },
+    "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=3": {
+      "active": 22,
+      "review": 20,
+      "direct": 17,
+      "answers": 0,
+      "verified": 0
+    },
+    "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6": {
       "active": 32,
-      "review": 26,
-      "direct": 26,
-      "answers": 0,
-      "verified": 0
-    },
-    "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5": {
-      "active": 33,
-      "review": 33,
-      "direct": 4,
+      "review": 32,
+      "direct": 3,
       "answers": 0,
       "verified": 0
     },
@@ -16861,23 +17385,23 @@
       "answers": 0,
       "verified": 0
     },
-    "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=4": {
-      "active": 32,
-      "review": 31,
-      "direct": 5,
+    "https://www.12gewinn.de/gewinnspiele?seite=6": {
+      "active": 33,
+      "review": 32,
+      "direct": 24,
       "answers": 0,
       "verified": 0
     },
-    "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=6": {
-      "active": 32,
-      "review": 32,
-      "direct": 1,
+    "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=5": {
+      "active": 31,
+      "review": 30,
+      "direct": 10,
       "answers": 0,
       "verified": 0
     },
     "https://www.gewinnhai.de/gewinnspiele": {
-      "active": 24,
-      "review": 24,
+      "active": 25,
+      "review": 25,
       "direct": 0,
       "answers": 0,
       "verified": 0
@@ -16911,17 +17435,10 @@
       "verified": 0
     },
     "https://www.12gewinn.de/adventskalender-gewinnspiele?seite=7": {
-      "active": 25,
-      "review": 25,
+      "active": 27,
+      "review": 27,
       "direct": 0,
       "answers": 0,
-      "verified": 0
-    },
-    "https://www.gewinnspielverzeichnis.de/aktuelle_gewinnspiele.html": {
-      "active": 13,
-      "review": 13,
-      "direct": 0,
-      "answers": 5,
       "verified": 0
     },
     "https://agil-dasmagazin.de/": {
@@ -16931,9 +17448,16 @@
       "answers": 1,
       "verified": 0
     },
+    "https://www.gewinnspielverzeichnis.de/aktuelle_gewinnspiele.html": {
+      "active": 13,
+      "review": 13,
+      "direct": 0,
+      "answers": 5,
+      "verified": 0
+    },
     "https://gewinnspielchecker.de/kostenlose-gewinnspiele/": {
-      "active": 740,
-      "review": 676,
+      "active": 739,
+      "review": 673,
       "direct": 0,
       "answers": 0,
       "verified": 0
@@ -17006,28 +17530,29 @@
       "checked": 0,
       "accepted": 0
     },
-    "https://adventskalender.mmtz.de/": {
-      "status": "HTTPError",
-      "links": 0,
-      "checked": 0,
-      "accepted": 0
-    },
-    "https://agil-dasmagazin.de/": {
+    "https://buchszene.de/": {
       "status": "completed",
       "links": 1,
       "checked": 1,
-      "accepted": 1
+      "accepted": 0,
+      "noDeadline": 1
+    },
+    "https://cannazen.de/": {
+      "status": "completed",
+      "links": 0,
+      "checked": 0,
+      "accepted": 0
     }
   },
   "health": {
     "https://gewinnspielchecker.de/kostenlose-gewinnspiele/": "ok",
     "https://gewinnspielchecker.de/gewinnspiele/": "ok",
-    "Tavily": "0 Kandidaten; 9 Originalseiten geprüft; 9 ohne eindeutige Frist/Teilnahme; 111 Suchversuche im Monat",
-    "candidateSources": "243 mögliche Veranstalterdomains"
+    "Tavily": "1 Kandidaten; 9 Originalseiten geprüft; 8 ohne eindeutige Frist/Teilnahme; 114 Suchversuche im Monat",
+    "candidateSources": "271 mögliche Veranstalterdomains"
   },
-  "lastVerification": "2026-12-25T10:09:38.745479+01:00",
-  "durationSeconds": 407.7,
-  "newCount": 437,
+  "lastVerification": "2026-12-25T17:40:03.738252+01:00",
+  "durationSeconds": 314.0,
+  "newCount": 20,
   "candidateSources": {
     "https://www.funke.fun": 8,
     "https://www.auto-motor-und-sport.de": 3,
@@ -17132,70 +17657,70 @@
   },
   "sourcePerformance": {
     "https://www.fantasy.de/aktionen-events/aktuelle-programm-aktionen": {
-      "last": "2026-12-25T10:09:38.745479+01:00",
+      "last": "2026-12-25T17:40:03.738252+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "HTTPError"
     },
     "https://www.br.de/radio/bayern1/": {
-      "last": "2026-12-25T10:09:38.745479+01:00",
+      "last": "2026-12-25T17:40:03.738252+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.radioarabella.de/": {
-      "last": "2026-12-25T10:09:38.745479+01:00",
+      "last": "2026-12-25T17:40:03.738252+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.rockantenne.de/aktionen/": {
-      "last": "2026-12-25T10:09:38.745479+01:00",
+      "last": "2026-12-25T17:40:03.738252+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.fuersie.de/gewinnspiele": {
-      "last": "2026-12-25T10:09:38.745479+01:00",
+      "last": "2026-12-25T17:40:03.738252+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.essen-und-trinken.de/gewinnspiele": {
-      "last": "2026-12-25T10:09:38.745479+01:00",
+      "last": "2026-12-25T17:40:03.738252+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.freundin.de/lifestyle/gewinnspiele": {
-      "last": "2026-12-25T10:09:38.745479+01:00",
+      "last": "2026-12-25T17:40:03.738252+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 2,
       "status": "completed"
     },
     "https://buechermenschen.de/gewinnspiel/": {
-      "last": "2026-12-25T10:09:38.745479+01:00",
+      "last": "2026-12-25T17:40:03.738252+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.antenne.de/programm/aktionen/": {
-      "last": "2026-12-25T10:09:38.745479+01:00",
+      "last": "2026-12-25T17:40:03.738252+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.starradio.bayern/winzone/": {
-      "last": "2026-12-25T10:09:38.745479+01:00",
+      "last": "2026-12-25T17:40:03.738252+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
@@ -17914,15 +18439,23 @@
       "emptyStreak": 0,
       "totalNew": 1,
       "status": "completed"
+    },
+    "https://buchszene.de/": {
+      "last": "2026-12-25T17:40:03.738252+01:00",
+      "new": 0,
+      "emptyStreak": 1,
+      "totalNew": 0,
+      "status": "completed"
+    },
+    "https://cannazen.de/": {
+      "last": "2026-12-25T17:40:03.738252+01:00",
+      "new": 0,
+      "emptyStreak": 1,
+      "totalNew": 0,
+      "status": "completed"
     }
   },
   "researchHistory": [
-    {
-      "updated": "2026-12-18T16:50:03.329817+01:00",
-      "total": 1305,
-      "newCount": 22,
-      "durationSeconds": 323.7
-    },
     {
       "updated": "2026-12-18T21:36:09.387622+01:00",
       "total": 1315,
@@ -18084,11 +18617,17 @@
       "total": 1231,
       "newCount": 437,
       "durationSeconds": 407.7
+    },
+    {
+      "updated": "2026-12-25T17:40:03.738252+01:00",
+      "total": 1246,
+      "newCount": 20,
+      "durationSeconds": 314.0
     }
   ],
   "nicheBudget": {
     "month": "2026-12",
-    "used": 111,
-    "slot": "2026-12-25-1"
+    "used": 114,
+    "slot": "2026-12-25-2"
   }
 }
