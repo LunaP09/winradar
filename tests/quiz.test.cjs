@@ -48,6 +48,21 @@ test('shortcut payload decodes without Web APIs, including UTF-16 and JSON wrapp
  assert.throws(()=>vm.runInNewContext(helpers+'\nparseResponse(decodeResponse(input))',{input:'not base64!'}),/Q2:/);
  assert.throws(()=>vm.runInNewContext(helpers+'\nparseResponse(decodeResponse(input))',{input:Buffer.from('{"token":').toString('base64')}),/Q4:/);
 });
+test('compact model answer survives plain text, HTML/RTF wrappers, and UTF-16',()=>{
+ const vm=require('node:vm');
+ const helpers=overlay.slice(overlay.indexOf('  function decodeResponse('),overlay.indexOf('  try {\n    try{state='));
+ const nonce='my4dahhhq50mm5k',packet='WRQ1:'+nonce+':q1=3U,q2=2H,q3=0U:END';
+ const expected={token:nonce,answers:[{id:'q1',choice:3,confidence:'unsicher'},{id:'q2',choice:2,confidence:'hoch'},{id:'q3',choice:null,confidence:'unsicher'}]};
+ const run=(text,encoding='utf8')=>vm.runInNewContext(helpers+'\nparseResponse(decodeResponse(input),nonce)',{input:Buffer.from(text,encoding).toString('base64'),nonce});
+ for(const value of [packet,'\x60\x60\x60\n'+packet+'\n\x60\x60\x60','<html><p>'+packet+'</p></html>','{\\rtf1\\ansi\\f0 '+packet+'\\par}',packet.replace(/,/g,',\n'),'\ufeff'+packet]){
+   assert.equal(JSON.stringify(run(value)),JSON.stringify(expected));
+ }
+ assert.equal(JSON.stringify(run(packet,'utf16le')),JSON.stringify(expected));
+ assert.throws(()=>run(packet.replace(nonce,'othernonce')),/Q5:/);
+ assert.throws(()=>run(packet.replace(':END','')),/Q4:/);
+ assert.throws(()=>run(packet+'\n'+packet.replace('q1=3U','q1=2U')),/Q4:/);
+ assert.ok(extract.includes('WRQ1:'));
+});
 test('Homeplaza redirect evidence uses the explicit destination, not promotional links or tracking parameters',()=>{
  const vm=require('node:vm');
  const helpers=extract.slice(extract.indexOf('  function clueDestination('),extract.indexOf('  async function clue(q)'));
@@ -77,7 +92,7 @@ test('six sequential quiz groups attach to their own page, without collecting fo
   assert.ok(!/PRIVATE_|SECRET_OTHER|private@example.org|Newsletter erhalten/.test(prompt));
   assert.ok(prompt.includes('Option B 6'));
   assert.ok(prompt.includes('https://example.org/hint'));
-  const model=JSON.stringify({token:state.nonce,answers:state.questions.map(q=>({id:q.id,choice:2,confidence:'hoch',reason:'Testbegründung'}))});
+  const model='WRQ1:'+state.nonce+':'+state.questions.map(q=>q.id+'=2H').join(',')+':END';
   await p.addScriptTag({content:overlay.replace('HIER_BASE64_VARIABLE_EINFUEGEN',Buffer.from(model).toString('base64'))});
   assert.equal(await p.locator('[data-winradar-quiz-card]').count(),6);
   assert.equal(await p.locator('[data-winradar-quiz-card]:visible').count(),1);
