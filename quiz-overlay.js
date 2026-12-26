@@ -1,9 +1,9 @@
 /* WinRadar Quiz-Hilfe – Schritt 2: Antwortkarten in der Originalseite anzeigen.
-   Ersetze den Platzhalter in der nächsten Zeile durch die Variable "Base64-codiert".
-   Die Anführungszeichen unbedingt stehen lassen. */
+   Ersetze den Platzhalter in der BASE64-Zeile durch die magische Variable "Base64-codiert".
+   Die beiden Backticks (`) in der BASE64-Zeile stehen lassen. */
 (function () {
   'use strict';
-  const BASE64 = "HIER_BASE64_VARIABLE_EINFUEGEN";
+  const BASE64 = `HIER_BASE64_VARIABLE_EINFUEGEN`;
   const STATE = 'winradar-quiz-state-v1', ATTR = 'data-winradar-quiz-key';
   const stateNode = document.getElementById(STATE);
   let state, output;
@@ -20,11 +20,14 @@
   try {
     state = JSON.parse(stateNode?.textContent||'null');
     if (!state?.questions?.length) throw Error('Keine eindeutig erkannten Fragen. Starte die Quiz-Hilfe auf der geöffneten Frage erneut.');
-    const decoded = new TextDecoder().decode(Uint8Array.from(atob(BASE64.replace(/\s/g,'')), c=>c.charCodeAt(0))).trim();
+    const encoded = BASE64.replace(/\s/g,'');
+    if (!encoded || /^HIER_BASE64_/.test(encoded) || /^Base64[-‑]?codiert$/i.test(encoded)) throw Error('Die magische Variable „Base64-codiert“ fehlt in Skript 2. Bitte im Kurzbefehl einsetzen.');
+    if (!/^[A-Za-z0-9+/]+={0,2}$/.test(encoded)) throw Error('Die Antwort ist nicht Base64-codiert. Prüfe, dass die Base64-Aktion vor Skript 2 steht.');
+    const decoded = new TextDecoder().decode(Uint8Array.from(atob(encoded), c=>c.charCodeAt(0))).trim();
     output = JSON.parse(decoded.replace(/^\x60\x60\x60(?:json)?\s*/i,'').replace(/\s*\x60\x60\x60$/,''));
     if (output.token !== state.nonce || !Array.isArray(output.answers)) throw Error('Die KI-Antwort gehört nicht eindeutig zu diesem Quiz. Bitte erneut versuchen.');
   } catch (e) {
-    notice(e.message && /Keine eindeutig|gehört nicht eindeutig/.test(e.message) ? e.message : 'Die KI-Antwort konnte nicht gelesen werden. Prüfe im Kurzbefehl die Base64-Variable und versuche es erneut.');
+    notice(e.message && /Keine eindeutig|gehört nicht eindeutig|magische Variable|nicht Base64-codiert/.test(e.message) ? e.message : 'Die KI-Antwort konnte nicht gelesen werden. Prüfe im Kurzbefehl die Base64-Variable und versuche es erneut.');
     completion('WinRadar: Keine Antwortkarte angezeigt.');
     return;
   }
