@@ -78,6 +78,39 @@ test('Homeplaza redirect evidence uses the explicit destination, not promotional
  const refresh={getAttribute:n=>n==='http-equiv'?'refresh':'0; URL=https://www.example.org/garagen/reihengaragen?utm=abc'};
  assert.equal(run([promo],[refresh]),'https://www.example.org/garagen/reihengaragen');
 });
+test('standalone form accepts its immediately preceding question, but not unrelated or personal forms',()=>{
+ const vm=require('node:vm');
+ const helpers=extract.slice(extract.indexOf('  function onlyQuizGroup('),extract.indexOf('  const old = document.getElementById(STATE);'));
+ const question='Wie kann man Audioinhalte über die wobie box abspielen?';
+ const peers=[{}, {}, {}];
+ const make=(tag,radios,personal=false)=>({
+   matches:s=>s.split(',').includes(tag),
+   contains:p=>radios.includes(p),
+   querySelectorAll:()=>radios,
+   querySelector:()=>personal?{}:null,
+   previousElementSibling:null,parentElement:null
+ });
+ const p={matches:s=>s.split(',').includes('p'),querySelector:()=>null,textContent:question};
+ const row=make('div',[peers[0]]),group=make('div',peers),form=make('form',peers),parent=make('div',peers);
+ peers[0].parentElement=row;row.parentElement=group;group.parentElement=form;form.parentElement=parent;form.previousElementSibling=p;
+ const run=()=>vm.runInNewContext(helpers+'\nfindBox(peers[0],peers)',{peers,questionText:()=>'',questionLike:s=>s.endsWith('?'),normalize:s=>String(s||'').trim()});
+ assert.equal(run().box,parent);
+ assert.equal(run().question,question);
+ parent.querySelector=()=>({});assert.equal(run(),null);
+ parent.querySelector=()=>null;parent.querySelectorAll=()=>[...peers,{}];assert.equal(run(),null);
+ parent.querySelectorAll=()=>peers;form.previousElementSibling=null;assert.equal(run(),null);
+});
+test('Babyclub article context excludes the participation form, later content and unrelated hosts',()=>{
+ const vm=require('node:vm');
+ const helpers=extract.slice(extract.indexOf('  function publicArticleContext('),extract.indexOf('  const old = document.getElementById(STATE);'));
+ const block=(text,hasForm=false,containsQuiz=false)=>({textContent:text,matches:()=>true,querySelector:()=>hasForm?{}:null,contains:()=>containsQuiz});
+ const page={children:[block('Die App verbindet sich mit Spotify.'),block('PRIVATE_FORM',true),block('QUIZ',true,true),block('AFTER_QUIZ')]};
+ const location={hostname:'www.babyclub.de',pathname:'/gewinnspiel/example.html'};
+ const box={ownerDocument:{defaultView:{location}},closest:()=>page};
+ const run=()=>vm.runInNewContext(helpers+'\npublicArticleContext(box)',{box,normalize:s=>String(s||'').trim()});
+ assert.equal(run(),'Die App verbindet sich mit Spotify.');
+ location.hostname='example.org';assert.equal(run(),'');
+});
 const fixture=()=>`<!doctype html><main><form>${Array.from({length:6},(_,i)=>`<div id="form-demo-page-${i+1}" ${i?'hidden':''}><div class="form-group"><label>${i+1}. Welche Option ist richtig?</label><ul><li><label><input type="radio" name="question_${i+1}_answer" value="PRIVATE_VALUE_${i}"> Option A ${i+1}</label></li><li><label><input type="radio" name="question_${i+1}_answer" value="SECRET_OTHER"> Option B ${i+1}</label></li></ul></div><p>Die Lösung finden Sie <a href="https://example.org/hint?session=PRIVATE_TOKEN">hier</a></p><button type="button">weiter</button></div>`).join('')}<label>Vorname<input value="PRIVATE_NAME"></label><label>E-Mail<input type="email" value="private@example.org"></label><fieldset><legend>Möchten Sie Newsletter erhalten?</legend><label><input type="radio" name="newsletter">Ja</label><label><input type="radio" name="newsletter">Nein</label></fieldset></form></main>`;
 async function withPage(fn){
  const browser=await chromium.launch({executablePath:browserPath, args:['--no-sandbox']});
@@ -118,5 +151,19 @@ test('rejects mismatched results and does not invent an answer',{skip:!canRunBro
   assert.match(await p.locator('#form-demo-page-1 [data-winradar-quiz-card]').locator('strong').innerText(),/Bitte Lösungshinweis prüfen/);
   assert.match(await p.locator('#form-demo-page-2 [data-winradar-quiz-card]').locator('span').innerText(),/Unsicher/);
   assert.match(await p.locator('#form-demo-page-3 [data-winradar-quiz-card]').locator('strong').innerText(),/Bitte Lösungshinweis prüfen/);
+ });
+});
+
+test('question as paragraph before separate form receives its own answer card',{skip:!canRunBrowser},async()=>{
+ await withPage(async p=>{
+  await p.setContent('<main><div class="content-element-lottery"><p>Welche Farbe ist richtig?</p><form><input type="hidden" name="secret" value="PRIVATE"><div class="form form-general"><div><input id="a" type="radio" name="choice"><label for="a">Rot</label></div><div><input id="b" type="radio" name="choice"><label for="b">Grün</label></div><input type="submit" value="Abschicken"></div></form></div></main>');
+  await p.addScriptTag({content:extract});await p.waitForFunction(()=>window.wrCompletion);
+  const state=JSON.parse(await p.locator('#winradar-quiz-state-v1').textContent());
+  assert.equal(state.questions.length,1);assert.equal(state.questions[0].question,'Welche Farbe ist richtig?');
+  assert.ok(!(await p.evaluate(()=>window.wrCompletion)).includes('PRIVATE'));
+  const model='WRQ1:'+state.nonce+':q1=2H:END';
+  await p.addScriptTag({content:overlay.replace('HIER_BASE64_VARIABLE_EINFUEGEN',Buffer.from(model).toString('base64'))});
+  assert.equal(await p.locator('.content-element-lottery [data-winradar-quiz-card] strong').innerText(),'Grün');
+  assert.equal(await p.locator('input:checked').count(),0);
  });
 });
