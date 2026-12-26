@@ -894,6 +894,19 @@ def merge_candidates(existing, incoming):
   merged[key]=x
  return list(merged.values())
 
+def source_statistics(items):
+ # Derive the counter keys from the same mapping used to count them.
+ # A new metric must never break publication of the collected contests.
+ counters=(("review","needsReview"),("direct","directUrl"),("redirect","redirectUrl"),("answers","answer"),("verified","originalVerified"))
+ stats={}
+ for x in items:
+  key=x.get("source") or "unknown"
+  row=stats.setdefault(key,dict.fromkeys(("active",*(field for field,_ in counters)),0))
+  row["active"]+=1
+  for field,flag in counters:
+   row[field]+=int(bool(x.get(flag)))
+ return stats
+
 if __name__=="__main__":
  import time
  started=time.monotonic()
@@ -1057,13 +1070,7 @@ if __name__=="__main__":
  history=[v for v in old.get("researchHistory",[]) if v.get("updated","") >= (now-datetime.timedelta(days=7)).isoformat()]
  history.append({"updated":now.isoformat(),"total":len(combined),"newCount":new_count,"durationSeconds":round(time.monotonic()-started,1)})
  print("Published active candidates:",len(combined))
- stats={}
- for x in combined:
-  key=x.get("source") or "unknown"
-  row=stats.setdefault(key,dict(active=0,review=0,direct=0,answers=0,verified=0))
-  row["active"]+=1
-  for field,flag in (("review","needsReview"),("direct","directUrl"),("redirect","redirectUrl"),("answers","answer"),("verified","originalVerified")):
-   row[field]+=int(bool(x.get(flag)))
+ stats=source_statistics(combined)
  print("Source statistics:",json.dumps({"inventory":stats,"originalScan":SOURCE_RUN},ensure_ascii=False))
  if not combined: raise RuntimeError("Empty feed; previous file retained")
  tmp=path.with_suffix(".tmp")
