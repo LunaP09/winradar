@@ -460,6 +460,94 @@ class Twelve(HTMLParser):
    self.headings.append((len("".join(self.parts)),self.heading.strip())); self.heading=None
   if t=="a" and self.link is not None:
    self.links.append((len("".join(self.parts)),*self.link)); self.link=None
+TWELVE_METADATA_SCHEMA=1
+TWELVE_DETAIL_SCHEMA=9
+
+def twelve_id(url):
+ q=urllib.parse.urlsplit(url)
+ m=re.match(r"^/gewinnspiel/(\d+)(?:-|/|$)",q.path)
+ return m[1] if m and q.hostname in ("www.12gewinn.de","12gewinn.de") else None
+
+class ContestArticles(HTMLParser):
+ """Collect only explicitly identified contest articles, never adjacent recommendations."""
+ def __init__(self):
+  super().__init__(convert_charrefs=False); self.articles=[]; self.depth=0; self.attrs={}; self.parts=[]
+ def handle_starttag(self,tag,attrs):
+  if tag=="article":
+   if not self.depth: self.attrs=dict(attrs); self.parts=[]
+   self.depth+=1
+  if self.depth==1: self.parts.append(self.get_starttag_text())
+ def handle_startendtag(self,tag,attrs):
+  if self.depth==1: self.parts.append(self.get_starttag_text())
+ def handle_endtag(self,tag):
+  if not self.depth: return
+  if self.depth==1: self.parts.append("</"+tag+">")
+  if tag=="article":
+   self.depth-=1
+   if not self.depth:
+    self.articles.append((self.attrs,"".join(self.parts)))
+ def handle_data(self,t):
+  if self.depth==1: self.parts.append(t)
+ def handle_entityref(self,t): self.handle_data("&"+t+";")
+ def handle_charref(self,t): self.handle_data("&#"+t+";")
+
+class ContestFacts(HTMLParser):
+ def __init__(self):
+  super().__init__(); self.capture=None; self.parts=[]; self.title=""; self.href=""; self.label=""; self.facts={}; self.main_prize=False; self.prize=""
+ def handle_starttag(self,tag,attrs):
+  a=dict(attrs)
+  if tag=="p": self.main_prize="main-prize" in a.get("class","").split()
+  if tag in ("h1","h2","dt","dd") or (tag=="strong" and self.main_prize):
+   if self.capture is None: self.capture=tag; self.parts=[]
+  if tag=="a" and self.capture=="h2": self.href=a.get("href","")
+ def handle_data(self,t):
+  if self.capture: self.parts.append(t)
+ def handle_endtag(self,tag):
+  if tag=="p": self.main_prize=False
+  if self.capture!=tag: return
+  v=" ".join("".join(self.parts).split())
+  self.capture=None
+  if tag in ("h1","h2") and not self.title: self.title=v
+  elif tag=="dt": self.label=v
+  elif tag=="dd" and self.label:
+   # Conflicting labels are not evidence; do not choose the last occurrence.
+   self.facts[self.label]=v if self.label not in self.facts or self.facts[self.label]==v else ""
+   self.label=""
+  elif tag=="strong" and not self.prize: self.prize=v
+ def metadata(self):
+  return {k:v[:250] for k,v in (("organizer",self.facts.get("Veranstalter","")),("prize",self.facts.get("Hauptgewinn","") or self.prize),("prizeValue",self.facts.get("Gewinnwert",""))) if v}
+
+def scoped_twelve_detail(html,url,ident):
+ p=ContestArticles(); p.feed(html)
+ if twelve_id(url)!=ident: return None
+ matches=[body for attrs,body in p.articles if attrs.get("data-contest-id")==ident and "data-contest-detail" in attrs]
+ return matches[0] if len(matches)==1 else None
+
+def parse_twelve_cards(html,source,now):
+ p=ContestArticles(); p.feed(html); out=[]
+ for attrs,body in p.articles:
+  ident=attrs.get("data-contest-id","")
+  if not ident.isdigit() or "data-contest-card" not in attrs or attrs.get("data-contest-recommended")=="true": continue
+  facts=ContestFacts(); facts.feed(body)
+  u=urllib.parse.urljoin(source,facts.href)
+  if not facts.title or twelve_id(u)!=ident: continue
+  page=AnswerPage(); page.feed(body); text=" ".join(" ".join(page.parts).split())
+  if re.search(r"nur mit Kauf|(?<!keine )(?<!ohne )Kaufpflicht",text,re.I) or (re.search(r"Pflicht-Follow",text,re.I) and not re.search(r"instagram",text,re.I)): continue
+  try: end=datetime.datetime.strptime(facts.facts.get("Einsendeschluss",""),"%d.%m.%Y").date()
+  except ValueError: continue
+  if end<now.date(): continue
+  out.append(dict(id="12g-"+ident,title=facts.title,url=u,end=end.isoformat(),daily=False,instagram=bool(re.search(r"instagram",text,re.I)),needsReview=True,source=source,review="Wohnsitz und Teilnahmebedingungen noch prüfen",metadataSchema=TWELVE_METADATA_SCHEMA,**facts.metadata()))
+ return out
+
+def sanitize_twelve(x):
+ if not str(x.get("id","")).startswith("12g-") or x.get("metadataSchema")==TWELVE_METADATA_SCHEMA: return x
+ # The former page-wide extraction could pick facts from another contest.
+ for k in ("organizer","prize","prizeValue","conditionsSchema"): x.pop(k,None)
+ if x.get("answerSource")==x.get("url"):
+  for k in ("answer","answerSource","answerKind"): x.pop(k,None)
+ x.update(needsReview=True,review="Gewinnspieldaten werden erneut geprüft")
+ return x
+
 def twelve(now):
  base="https://www.12gewinn.de"; robots=urllib.robotparser.RobotFileParser(); robots.set_url(base+"/robots.txt"); robots.parse(get(robots.url).splitlines())
  out={}
@@ -480,69 +568,48 @@ def twelve(now):
    if not (re.fullmatch(r"\s*(?:\d+|weiter|nächste(?: seite)?|»|›)\s*",label,re.I) or re.search(r"(?:^|&)(?:page|seite|p)=\d+(?:&|$)",q.query)): continue
    target=q.path+("?" + q.query if q.query else "")
    if target not in pages and len(pages)<16: pages.append(target)
-  p=Twelve(); p.feed(html); body="".join(p.parts); last=0
-  for pos,href,label in p.links:
-   u=urllib.parse.urljoin(base,href); path=urllib.parse.urlsplit(u).path
-   if not re.match(r"^/gewinnspiel/\d+",path) or urllib.parse.urlsplit(u).netloc!="www.12gewinn.de": continue
-   if not re.search(r"details|teilnahme",label,re.I): continue
-   block=body[last:pos]; headings=[h for offset,h in p.headings if last<offset<=pos]; last=pos
-   dates=re.findall(r"Einsendeschluss\s*(\d{2}\.\d{2}\.\d{4})",block)
-   if not dates or re.search(r"nur mit Kauf|Kaufpflicht",block,re.I) or (re.search(r"Pflicht-Follow",block,re.I) and not re.search(r"instagram",block,re.I)): continue
-   end=datetime.datetime.strptime(dates[-1],"%d.%m.%Y").date()
-   if end<now.date(): continue
-   lines=[" ".join(x.split()) for x in block.splitlines() if x.strip()]
-   titles=[x for x in lines if re.search(r"gewinnen|verlost|gewinnspiel|adventskalender",x,re.I) and len(x)>20 and not x.startswith(("1x","2x","3x","24x"))]
-   
-   if not titles: continue
-   ident="12g-"+re.match(r"^/gewinnspiel/(\d+)",path)[1]
-   out[ident]=dict(id=ident,title=titles[0],url=u,end=end.isoformat(),daily=False,instagram=bool(re.search(r"instagram",block,re.I)),needsReview=True,source=source,review="Wohnsitz und Teilnahmebedingungen noch prüfen")
+  for x in parse_twelve_cards(html,source,now): out[x["id"]]=x
  print("12Gewinn candidates:",len(out))
  return list(out.values())
 
 def enrich_twelve(items,now,old):
  import time
  prior={x.get("id"):x for x in old}
+ for x in items: sanitize_twelve(x)
  robots=urllib.robotparser.RobotFileParser(); robots.set_url("https://www.12gewinn.de/robots.txt"); robots.parse(get(robots.url).splitlines())
  checked=0
- for x in sorted(items,key=lambda x: link_priority(x,prior,"detailChecked")):
+ for x in sorted(items,key=lambda x: (prior.get(x.get("id"),{}).get("detailSchema")==TWELVE_DETAIL_SCHEMA,link_priority(x,prior,"detailChecked"))):
   if not x.get("id","").startswith("12g-"): continue
   prev=prior.get(x["id"],{})
   if prev.get("url")!=x.get("url"): prev={}
-  if prev.get("directLinkSchema")==LINK_SCHEMA and prev.get("directUrl"):
+  if prev.get("directUrl") and (prev.get("directLinkSchema")==LINK_SCHEMA or prev.get("detailSchema") in (8,TWELVE_DETAIL_SCHEMA)):
    x.setdefault("directUrl",prev["directUrl"])
    x["directLinkSchema"]=LINK_SCHEMA
-  if prev.get("linkExtractionSchema")==LINK_SCHEMA: x["linkExtractionSchema"]=LINK_SCHEMA
-  for k in ("directUrl","prize","organizer","prizeValue","answer","answerSource"):
-   if prev.get("detailSchema")==8 and prev.get(k): x.setdefault(k,prev[k])
-  if prev.get("detailSchema")==8 and prev.get("url")==x.get("url"):
-   for k in ("detailSchema","detailChecked","needsReview","conditionsSchema","review","daily","excluded","answerKind"):
+  if prev.get("metadataSchema")==TWELVE_METADATA_SCHEMA and x.get("metadataSchema")!=TWELVE_METADATA_SCHEMA:
+   for k in ("title","organizer","prize","prizeValue","metadataSchema"):
     if k in prev: x[k]=prev[k]
-  if prev.get("detailChecked")==now.date().isoformat() and prev.get("detailSchema")==8 and prev.get("linkExtractionSchema")==LINK_SCHEMA:
-   for k in ("detailSchema","detailChecked","needsReview","conditionsSchema","directUrl","answer","answerSource","review","daily","prize","organizer","prizeValue","excluded"):
+  if prev.get("detailSchema")==TWELVE_DETAIL_SCHEMA:
+   for k in ("detailSchema","detailChecked","needsReview","conditionsSchema","review","daily","excluded","answerKind","answer","answerSource","linkExtractionSchema"):
     if k in prev: x[k]=prev[k]
-   continue
+   if prev.get("detailChecked")==now.date().isoformat() and prev.get("linkExtractionSchema")==LINK_SCHEMA: continue
   if checked>=60 or not robots.can_fetch(AGENT,x["url"]): continue
   checked+=1
   try:
-   html=get(x["url"]); p=AnswerPage(); p.feed(html)
-   body=" ".join(" ".join(p.parts).split())
-   x["detailChecked"]=now.date().isoformat(); x["detailSchema"]=8
-   lines=[" ".join(v.split()) for v in "".join(p.parts).splitlines() if v.strip()]
-   for j,line in enumerate(lines):
-    if line in ("Veranstalter","Gewinnwert","Hauptgewinn") and j+1<len(lines):
-     x[{"Veranstalter":"organizer","Gewinnwert":"prizeValue","Hauptgewinn":"prize"}[line]]=lines[j+1][:250]
-    m=re.fullmatch(r"(?:Gewinn|Gewinne|Hauptgewinn|Preis|Veranstalter|Anbieter)\s*:\s*(.{3,250})",line,re.I)
-    if m:
-     key="organizer" if re.match(r"Veranstalter|Anbieter",line,re.I) else "prize"
-     x.setdefault(key,m[1])
-   if "Teilnahme ohne Newsletter-Abo, Pflicht-Follow, Kauf und Anmeldung" in body: x["review"]="Quelle meldet keine Kauf-, Newsletter-, Follow- oder Anmeldepflicht; Wohnsitz noch prüfen"
+   html=get(x["url"])
+   if twelve_id(FETCH_FINAL_URL.get(x["url"],x["url"]))!=x["id"][4:]: continue
+   html=scoped_twelve_detail(html,x["url"],x["id"][4:])
+   if not html: continue
+   facts=ContestFacts(); facts.feed(html)
+   if not facts.title: continue
+   x.update(title=facts.title,metadataSchema=TWELVE_METADATA_SCHEMA,detailSchema=TWELVE_DETAIL_SCHEMA,detailChecked=now.date().isoformat())
+   x.update(facts.metadata())
    update_participation_link(x,html,x["url"],extra=True)
    assess_conditions(html,x)
    a=extract_answer(html)
    if a: x.update(answer=a,answerSource=x["url"],answerKind="published")
    if re.search(r"täglich(?:e|en)? (?:gewinnspiele|gewinnchancen|preise)|jeden tag ein türchen",x["title"],re.I): x["daily"]=True
   except Exception as e: print("12Gewinn detail:",type(e).__name__)
-  time.sleep(1)
+  finally: time.sleep(1)
  print("12Gewinn details checked:",checked,"direct links:",sum(bool(x.get("directUrl")) for x in items))
 
 def advent_table(now):
@@ -832,7 +899,7 @@ if __name__=="__main__":
  started=time.monotonic()
  now=datetime.datetime.now(ZoneInfo("Europe/Berlin"))
  path=Path("giveaways.json"); old=json.loads(path.read_text(encoding="utf-8"))
- manual=[x for x in old["items"] if not x.get("id","").startswith("gsc-")]
+ manual=[sanitize_twelve(dict(x)) for x in old["items"] if not x.get("id","").startswith("gsc-")]
  previous=[x for x in old["items"] if x.get("id","").startswith("gsc-")]
  items=[]; health={}
  try:
