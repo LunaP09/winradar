@@ -15,6 +15,14 @@ test('both Safari scripts parse; overlay uses a Base64 insertion point and exact
  assert.ok(overlay.includes('output.token !== state.nonce'));
  assert.ok(extract.includes("credentials:'omit'"));
 });
+test('Base64 magic variable can contain wrapped lines without causing a script syntax error',()=>{
+ const raw=Buffer.from(JSON.stringify({token:'test',answers:[{id:'q1',choice:1,reason:'Grün – '.repeat(40)}]})).toString('base64');
+ const wrapped=raw.match(/.{1,76}/g).join('\r\n');
+ const expanded=overlay.replace('HIER_BASE64_VARIABLE_EINFUEGEN',wrapped);
+ assert.doesNotThrow(()=>new (require('node:vm').Script)(expanded));
+ const value=expanded.match(/const BASE64 = `([\s\S]*?)`;/)[1];
+ assert.equal(value.replace(/\s/g,''),raw);
+});
 const fixture=()=>`<!doctype html><main><form>${Array.from({length:6},(_,i)=>`<div id="form-demo-page-${i+1}" ${i?'hidden':''}><div class="form-group"><label>${i+1}. Welche Option ist richtig?</label><ul><li><label><input type="radio" name="question_${i+1}_answer" value="PRIVATE_VALUE_${i}"> Option A ${i+1}</label></li><li><label><input type="radio" name="question_${i+1}_answer" value="SECRET_OTHER"> Option B ${i+1}</label></li></ul></div><p>Die Lösung finden Sie <a href="https://example.org/hint?session=PRIVATE_TOKEN">hier</a></p><button type="button">weiter</button></div>`).join('')}<label>Vorname<input value="PRIVATE_NAME"></label><label>E-Mail<input type="email" value="private@example.org"></label><fieldset><legend>Möchten Sie Newsletter erhalten?</legend><label><input type="radio" name="newsletter">Ja</label><label><input type="radio" name="newsletter">Nein</label></fieldset></form></main>`;
 async function withPage(fn){
  const browser=await chromium.launch({executablePath:browserPath, args:['--no-sandbox']});
