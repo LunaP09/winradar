@@ -11,13 +11,14 @@
 </style>
 </head>
 <body><main>
-<header><a href="./">← WinRadar</a><h1>Quiz-Hilfe testen</h1><p>Drei Übungsfragen, keine echte Teilnahme. Teste hier deinen Safari-Kurzbefehl oder schau dir die Lösungskarten ohne KI-Aufruf an.</p>
+<header><a href="./">← WinRadar</a><h1>Quiz-Hilfe testen</h1><p>Vier Übungsfragen, keine echte Teilnahme. Teste hier deinen Safari-Kurzbefehl oder schau dir die Lösungskarten ohne KI-Aufruf an.</p>
 <button type="button" class="primary" id="preview">Beispielantworten anzeigen</button><p class="status" id="status" role="status"></p></header>
-<form id="testQuiz">
+<div id="testQuiz">
 <section id="demo-page-1"><div class="form-group"><h2>1. Was ergibt 2 + 3?</h2><ul style="padding:0;list-style:none"><li><label><input type="radio" name="q1">4</label></li><li><label><input type="radio" name="q1">5</label></li><li><label><input type="radio" name="q1">6</label></li></ul></div><footer><span></span><button type="button" data-step="2">Weiter zu Frage 2 →</button></footer></section>
 <section id="demo-page-2" hidden><div class="form-group"><h2>2. Welche Farbe entsteht aus Blau und Gelb bei Farbmischung?</h2><ul style="padding:0;list-style:none"><li><label><input type="radio" name="q2">Rot</label></li><li><label><input type="radio" name="q2">Grün</label></li><li><label><input type="radio" name="q2">Orange</label></li></ul></div><footer><button type="button" data-step="1">← Zurück</button><button type="button" data-step="3">Weiter zu Frage 3 →</button></footer></section>
-<section id="demo-page-3" hidden><div class="form-group"><h2>3. Wie viele Tage hat eine Woche?</h2><ul style="padding:0;list-style:none"><li><label><input type="radio" name="q3">5</label></li><li><label><input type="radio" name="q3">7</label></li><li><label><input type="radio" name="q3">10</label></li></ul></div><footer><button type="button" data-step="2">← Zurück</button><button type="button" data-step="1">Erneut testen</button></footer></section>
-</form>
+<section id="demo-page-3" hidden><div class="form-group"><h2>3. Wie viele Tage hat eine Woche?</h2><ul style="padding:0;list-style:none"><li><label><input type="radio" name="q3">5</label></li><li><label><input type="radio" name="q3">7</label></li><li><label><input type="radio" name="q3">10</label></li></ul></div><footer><button type="button" data-step="2">← Zurück</button><button type="button" data-step="4">Weiter zu Frage 4 →</button></footer></section>
+<section id="demo-page-4" hidden><div class="standalone-quiz"><p>4. Wie viele Monate hat ein Jahr?</p><form><div><div><label><input type="radio" name="single">10</label></div><div><label><input type="radio" name="single">12</label></div><div><label><input type="radio" name="single">14</label></div><input type="submit" class="submit" value="Test"></div></form></div><footer><button type="button" data-step="3">← Zurück</button><button type="button" data-step="1">Erneut testen</button></footer></section>
+</div>
 <small>Die Testseite sendet keine Antworten oder Daten ab. Für den echten Test nutze in Safari Teilen → WinRadar Quiz.</small>
 </main><script>
 document.getElementById('testQuiz').addEventListener('submit',e=>e.preventDefault());
@@ -27,14 +28,14 @@ function addScript(text){const e=document.createElement('script');e.textContent=
 button.onclick=async()=>{
  button.disabled=true;status.textContent='Beispiel wird geladen …';
  try{
-  const [extract,overlay]=await Promise.all(['quiz-extract.js','quiz-overlay.js'].map(u=>fetch(u+'?v=6.24',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Skript fehlt');return r.text()})));
+  const [extract,overlay]=await Promise.all(['quiz-extract.js','quiz-overlay.js'].map(u=>fetch(u+'?v='+(u==='quiz-extract.js'?'6.25':'6.24'),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Skript fehlt');return r.text()})));
   window.completion=()=>{};
   await new Promise((resolve,reject)=>{
     const timer=setTimeout(()=>reject(Error('Zeitüberschreitung')),6000);
     window.completion=()=>{clearTimeout(timer);resolve()};addScript(extract);
   });
   const state=JSON.parse(document.getElementById('winradar-quiz-state-v1').textContent);
-  const known={'1. Was ergibt 2 + 3?':'5','2. Welche Farbe entsteht aus Blau und Gelb bei Farbmischung?':'Grün','3. Wie viele Tage hat eine Woche?':'7'};
+  const known={'1. Was ergibt 2 + 3?':'5','2. Welche Farbe entsteht aus Blau und Gelb bei Farbmischung?':'Grün','3. Wie viele Tage hat eine Woche?':'7','4. Wie viele Monate hat ein Jahr?':'12'};
   const model='WRQ1:'+state.nonce+':'+state.questions.map(q=>q.id+'='+(q.options.indexOf(known[q.question])+1)+'H').join(',')+':END';
   const base64=btoa(model);
   window.completion=message=>{status.textContent=message+' Klicke jetzt auf Weiter.'};
