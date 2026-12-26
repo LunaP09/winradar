@@ -199,6 +199,84 @@ class ParticipationPage(HTMLParser):
 def participation_form(page):
  return any(re.search(r"gewinnspiel|verlosung|teilnahme|contest|sweepstake|lösungswort|quiz|vorname|nachname|first.?name|last.?name|geburtsdatum",f,re.I) and not re.search(r"suchformular|searchform|cookie|login",f,re.I) and (not re.search(r"newsletter",f,re.I) or re.search(r"gewinnspiel|verlosung|contest|sweepstake|lösungswort|quiz",f,re.I)) for f in page.forms)
 
+
+# E-mail participation is extracted only from a contest-specific instruction.
+# Do not mistake an imprint, newsletter address or generic contact mail for an entry.
+EMAIL_ADDRESS=re.compile(r"(?<![\w.+-])[A-Za-z0-9.!#$%&'*+/=?^_~-]+@(?:[A-Za-z0-9-]+\.)+[A-Za-z]{2,63}\b")
+EMAIL_INTENT=re.compile(r"(?:schreib\w*|schick\w*|send\w*|mail\w*|sende\w*).{0,110}(?:e[-‑– ]?mail|nachricht|antwort|lösungswort)|(?:teilnahm\w*|einsend\w*|mitmach\w*|antwort|lösungswort).{0,120}(?:per e[-‑– ]?mail|via e[-‑– ]?mail|an\s+\S+@)|(?:per|via)\s+e[-‑– ]?mail.{0,50}(?:teilnehmen|mitmachen|einsenden)",re.I)
+EMAIL_CONTEST=re.compile(r"gewinnspiel|verlos\w*|teilnahm\w*|einsend\w*|lösungswort|gewinnspielfrage|preisfrage|zu gewinnen",re.I)
+def email_clean(s):
+ return " ".join(str(s or "").replace("\u00ad","").replace("\u200b","").split())
+def valid_email(s):
+ return bool(isinstance(s,str) and len(s)<=254 and EMAIL_ADDRESS.fullmatch(s) and not re.search(r"[\r\n,;]",s))
+def valid_subject(s):
+ return isinstance(s,str) and len(s)<=180 and not re.search(r"[\x00-\x1f\x7f]",s)
+class EmailInstructionBlocks(HTMLParser):
+ BLOCKS={"p","div","li","section","article","header","footer","h1","h2","h3","h4","td","br"}
+ def __init__(self):
+  super().__init__(); self.blocks=[]; self.text=[]; self.mail=[]; self.skip=0
+ def flush(self):
+  t=email_clean("".join(self.text))
+  if t or self.mail: self.blocks.append((t,self.mail))
+  self.text=[]; self.mail=[]
+ def handle_starttag(self,tag,attrs):
+  if tag in ("script","style","noscript"): self.skip+=1
+  if self.skip:return
+  if tag in self.BLOCKS:self.flush()
+  if tag=="a":
+   href=dict(attrs).get("href","") or ""
+   if href.lower().startswith("mailto:"):
+    try:
+     u=urllib.parse.urlsplit(href)
+     address=urllib.parse.unquote(u.path)
+     subjects=urllib.parse.parse_qs(u.query,keep_blank_values=True).get("subject",[])
+     if valid_email(address) and len(subjects)<=1 and (not subjects or valid_subject(subjects[0])):
+      self.mail.append((address,email_clean(subjects[0]) if subjects else ""))
+    except ValueError:pass
+ def handle_endtag(self,tag):
+  if tag in ("script","style","noscript"):self.skip=max(0,self.skip-1)
+  if not self.skip and tag in self.BLOCKS:self.flush()
+ def handle_data(self,t):
+  if not self.skip:self.text.append(t)
+def quoted_mail_subject(text):
+ # A quoted subject is literal; do not generate one from a prize/title.
+ for m in re.finditer(r"\b(?:betreff(?:zeile)?|stichwort)\s*(?:lautet|ist|[:=])?\s*[„“\"»«‚']([^„“”\"»«‘’'\r\n]{1,180})[“”\"»«‘’']",text,re.I):
+  value=email_clean(m[1])
+  if value and valid_subject(value):return value
+ m=re.fullmatch(r"(?:betreff(?:zeile)?|stichwort)\s*:\s*(.{1,180})",text,re.I)
+ if m:
+  value=email_clean(m[1]).strip("„“”\"»«")
+  if value and valid_subject(value):return value
+ return ""
+def extract_email_participation(html,source):
+ if not source or portal_url(source) or terms_link(source):return None
+ p=EmailInstructionBlocks();p.feed(html);p.flush()
+ candidates=[]
+ for i,(text,links) in enumerate(p.blocks):
+  if not EMAIL_INTENT.search(text):continue
+  # The nearest short heading can establish that this is the contest section.
+  prev=p.blocks[i-1][0] if i else ""
+  if not (EMAIL_CONTEST.search(text) or len(prev)<=100 and EMAIL_CONTEST.search(prev)):continue
+  if re.search(r"(?:bei|für|mit) fragen|datenschutzanfragen|widerruf|newsletter (?:abmelden|bestellen)",text,re.I) and not re.search(r"teilnehmen|mitmachen|einsenden|betreff|stichwort|verlos",text,re.I):continue
+  addresses={a.lower():a for a in EMAIL_ADDRESS.findall(text) if valid_email(a)}
+  for address,_ in links:addresses[address.lower()]=address
+  if len(addresses)!=1:continue
+  to=next(iter(addresses.values()))
+  subject=quoted_mail_subject(text)
+  if not subject and i+1<len(p.blocks) and re.match(r"^(?:betreff(?:zeile)?|stichwort)\s*:",p.blocks[i+1][0],re.I):
+   subject=quoted_mail_subject(p.blocks[i+1][0])
+  link_subjects={s for a,s in links if a.lower()==to.lower() and s}
+  if len(link_subjects)>1 or subject and link_subjects and subject not in link_subjects:continue
+  if not subject and link_subjects:subject=next(iter(link_subjects))
+  candidates.append({"to":to,"subject":subject,"source":source})
+ unique={(x["to"].lower(),x["subject"]):x for x in candidates}
+ return next(iter(unique.values())) if len(unique)==1 else None
+def update_email_participation(x,html,source):
+ x.pop("emailParticipation",None)
+ x["emailSchema"]=1
+ info=extract_email_participation(html,source)
+ if info:x["emailParticipation"]=info
+
 def page_participation(html,u,require_evidence=False):
  final=FETCH_FINAL_URL.get(u,u)
  if terms_link(final) or terms_link(u): return "Originalseite führt zu Teilnahmebedingungen oder Rechtstext"
@@ -223,7 +301,7 @@ def page_participation(html,u,require_evidence=False):
    if terms_link(target): legal_cta=True; continue
    if href!="#" and target!=final and urllib.parse.urlsplit(target).scheme in ("https","http"): cta=True
   except ValueError: continue
- email=bool(re.search(r"(?:einsend|teilnahm|mitmach|antwort|lösungswort).{0,130}(?:per e-mail|an [\w.+-]+@[\w.-]+\.[a-z]{2,})",body,re.I))
+ email=bool(extract_email_participation(html,final) or re.search(r"(?:einsend|teilnahm|mitmach|antwort|lösungswort).{0,130}(?:per e-mail|an [\w.+-]+@[\w.-]+\.[a-z]{2,})",body,re.I))
  if legal_cta and not (form or cta or email): return "Teilnahme-Schaltfläche führt nur zu Rechtstext"
  if require_evidence and not (form or cta or email): return "Keine konkrete Online-Teilnahme erkennbar"
  return ""
@@ -273,6 +351,11 @@ def verified_link_repairs(items):
    x["directUrl"]="https://www.scm-shop.de/aktuelles/gewinnspiele/bestseller-verlosung"
    x["directLinkSchema"]=LINK_SCHEMA
 
+  if x.get("id")=="gsc-6413" and x.get("url")=="https://gewinnspielchecker.de/gewinnspiel/koro-festive-season-box-6413/" and x.get("end")=="2027-01-10" and not x.get("participationIssue") and not x.get("directUrl"):
+   # Explicit participation instructions verified on the original page and user screenshot.
+   x["directUrl"]="https://www.geniesserinnen.de/winterueberraschung-von-koro/"
+   x["directLinkSchema"]=LINK_SCHEMA
+   x["emailParticipation"]={"to":"geniesserinnen@genussmaenner.de","subject":"Verlosung Koro Festive-Season-Geschenkbox","source":x["directUrl"]}
 def link_priority(x,prior,checked_field):
  prev=prior.get(x.get("id"),{})
  if prev.get("url")!=x.get("url"): prev={}
@@ -336,8 +419,11 @@ def verify_originals(items,old,now):
   if q.scheme!="https" or not q.hostname or q.username or q.password: continue
   if q.hostname in ("gewinnspielchecker.de","www.12gewinn.de","12gewinn.de"): continue
   prev=prior.get(x.get("id"),{})
-  if (prev.get("directUrl") or prev.get("url"))==u and prev.get("originalChecked")==today and prev.get("participationSchema")==1:
-   for k in ("originalChecked","originalReview","originalVerified","participationSchema","participationIssue","answer","answerSource","answerKind","question"):
+  if (prev.get("directUrl") or prev.get("url"))==u and isinstance(prev.get("emailParticipation"),dict) and prev["emailParticipation"].get("source")==u:
+   x["emailParticipation"]=prev["emailParticipation"]
+   if prev.get("emailSchema")==1:x["emailSchema"]=1
+  if (prev.get("directUrl") or prev.get("url"))==u and prev.get("originalChecked")==today and prev.get("participationSchema")==1 and prev.get("emailSchema")==1:
+   for k in ("originalChecked","originalReview","originalVerified","participationSchema","participationIssue","answer","answerSource","answerKind","question","emailParticipation","emailSchema"):
     if k in prev: x[k]=prev[k]
    if prev.get("originalVerified"): x["needsReview"]=False
    continue
@@ -353,6 +439,7 @@ def verify_originals(items,old,now):
    page_attempted=True
    html=get(u); p=AnswerPage(); p.feed(html)
    x["participationSchema"]=1
+   update_email_participation(x,html,u)
    issue=page_participation(html,u,require_evidence=str(x.get("id","")).startswith(("orig-","niche-")))
    if issue:
     x["participationIssue"]=issue
@@ -675,7 +762,7 @@ def directory(now):
 SOURCE_RUN={}
 def explicit_deadline(body,now):
  months={"januar":1,"februar":2,"märz":3,"april":4,"mai":5,"juni":6,"juli":7,"august":8,"september":9,"oktober":10,"november":11,"dezember":12}
- prefix=r"(?:teilnahmeschluss|einsendeschluss|aktionsende|enddatum|teilnahmefrist|teilnahme\s+(?:ist\s+)?(?:möglich\s+)?bis|mitmachen\s+bis)\s*(?:ist|am|:|bis|zum|\s)*"
+ prefix=r"(?:teilnahmeschluss|einsendeschluss|aktionsende|enddatum|teilnahmefrist|(?:gewinnspiel|verlosung)\s+endet|teilnahme\s+(?:ist\s+)?(?:möglich\s+)?bis|mitmachen\s+bis)\s*(?:ist|am|:|bis|zum|\s)*"
  dates=set()
  for m in re.finditer(prefix+r"(\d{1,2})\.\s*(\d{1,2}|"+ "|".join(months)+r")\.?\s*(20\d{2})",body,re.I):
   try: dates.add(datetime.date(int(m[3]),int(m[2]) if m[2].isdigit() else months[m[2].lower()],int(m[1])))
@@ -725,10 +812,12 @@ def original_sources(now, discovered=()):
       metric["noDeadline"]=metric.get("noDeadline",0)+1; continue
      if end<now.date():
       metric["expired"]=metric.get("expired",0)+1; continue
-     if not re.search(r"formular|online teilnehmen|online mitmachen|jetzt mitmachen|jetzt teilnehmen|hier teilnehmen|hier mitmachen",body,re.I) and not re.search(r"<form\b",html,re.I):
+     email_info=extract_email_participation(html,u)
+     if not email_info and not re.search(r"formular|online teilnehmen|online mitmachen|jetzt mitmachen|jetzt teilnehmen|hier teilnehmen|hier mitmachen",body,re.I) and not re.search(r"<form\b",html,re.I):
       metric["noParticipation"]=metric.get("noParticipation",0)+1; continue
      if re.search(r"teilnahme (?:erfolgt )?ausschließlich (?:über|per) (?:whatsapp|instagram)|live im radio mitspielen",body,re.I): continue
      x=dict(id="orig-"+hashlib.sha256(u.encode()).hexdigest()[:20],title=title,url=u,directUrl=u,organizer=organizer,end=end.isoformat(),daily=False,source=source,needsReview=True,review="Originalquelle: Teilnahmebedingungen prüfen")
+     update_email_participation(x,html,u)
      a=extract_answer(html)
      if a: x.update(answer=a,answerSource=u,answerKind="published")
      out.append(x); metric["accepted"]+=1
@@ -875,11 +964,14 @@ def niche_search(now, old, health):
     except Exception as e:
      print("Niche page unavailable:",type(e).__name__); continue
     end=explicit_deadline(body,now)
-    if not end or end<now.date() or not re.search(r"teilnehmen|mitmachen|einsenden|teilnahmeformular|einsendung",body,re.I):
+    email_info=extract_email_participation(html,u)
+    if not end or end<now.date() or not (email_info or re.search(r"teilnehmen|mitmachen|einsenden|teilnahmeformular|einsendung",body,re.I)):
      rejected+=1; continue
     if re.search(r"kaufbeleg hochladen|(?<!keine )(?<!ohne )kaufpflicht|kostenpflichtige teilnahme|nur für (?:österreich|die schweiz)",body,re.I): continue
     ident="niche-"+hashlib.sha256(u.encode()).hexdigest()[:20]
-    out.append(dict(id=ident,title=title,url=u,directUrl=u,end=end.isoformat(),daily=False,source="Tavily Nischenrecherche",needsReview=True,review="Originalseite geprüft; Teilnahmebedingungen noch nicht vollständig bestätigt"))
+    x=dict(id=ident,title=title,url=u,directUrl=u,end=end.isoformat(),daily=False,source="Tavily Nischenrecherche",needsReview=True,review="Originalseite geprüft; Teilnahmebedingungen noch nicht vollständig bestätigt")
+    update_email_participation(x,html,u)
+    out.append(x)
   except Exception as e:
    health["Tavily"]="Suchfehler: "+type(e).__name__
    break
@@ -987,7 +1079,7 @@ if __name__=="__main__":
  except Exception as e: health["Tavily"]=type(e).__name__
  manual=[x for x in manual if not x.get("id","").startswith("niche-") or niche_url(x.get("url",""))]
  manual=[x for x in manual if not x.get("excluded") and (not x.get("id","").startswith("orig-") or x.get("end","")>=now.date().isoformat())]
- verified_link_repairs(manual)
+ verified_link_repairs(manual+items)
  combined=[x for x in manual+items if (not x.get("end") or x["end"]>=now.date().isoformat()) and not warning_title(x.get("title")) and (advent_active(now) or not seasonal(x))]
  participation_blocks=current_participation_blocks(old,now)
  before_participation=len(combined)
@@ -1010,7 +1102,7 @@ if __name__=="__main__":
    for x in combined:
     prev=prior.get(x.get("id"),{})
     if (x.get("directUrl") or x.get("url"))==(prev.get("directUrl") or prev.get("url")):
-     for k in ("originalChecked","originalReview","originalVerified","participationSchema","participationIssue"):
+     for k in ("originalChecked","originalReview","originalVerified","participationSchema","participationIssue","emailParticipation","emailSchema"):
       if k in prev: x[k]=prev[k]
      if prev.get("originalVerified"): x["needsReview"]=False
  except Exception as e: health["originalVerification"]=type(e).__name__
@@ -1076,3 +1168,4 @@ if __name__=="__main__":
  tmp=path.with_suffix(".tmp")
  tmp.write_text(json.dumps({"updated":now.isoformat(),"items":combined,"sourceStats":stats,"originalScan":SOURCE_RUN,"health":health,"lastVerification":last_verify,"durationSeconds":round(time.monotonic()-started,1),"newCount":new_count,"candidateSources":dict(sorted(discovered.items(),key=lambda kv:-kv[1])[:100]),"sourcePerformance":performance,"researchHistory":history[-200:],"nicheBudget":old.get("nicheBudget",{}),"participationBlocks":participation_blocks},ensure_ascii=False,indent=2),encoding="utf-8")
  tmp.replace(path)
+
