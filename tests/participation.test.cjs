@@ -6,9 +6,9 @@ const source=fs.readFileSync(require('node:path').join(__dirname,'..','index.htm
 const core=source.slice(source.indexOf('let readCache=null;'),source.indexOf('function celebrate()'));
 const quality=source.slice(source.indexOf('const advent='),source.indexOf('function deadlineText'));
 const titles=source.slice(source.indexOf('/* URL slugs are only'),source.indexOf('function chanceScore'));
-function instance(seed={}){
+function instance(seed={},fixedDate){
  const storage=new Map(Object.entries(seed).map(([k,v])=>[k,JSON.stringify(v)]));
- const sandbox={localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v)},URL,Intl,performance,setTimeout,queueMicrotask,document:{querySelector:()=>null}};
+ const sandbox={...(fixedDate?{Date:class extends Date {constructor(...a){super(...(a.length?a:[fixedDate]))}static now(){return new Date(fixedDate).getTime()}}}:{}),localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v)},URL,Intl,performance,setTimeout,queueMicrotask,document:{querySelector:()=>null}};
  vm.createContext(sandbox);vm.runInContext(core+'\n'+quality+'\n'+titles,sandbox);return code=>vm.runInContext(code,sandbox);
 }
 test('legacy Lingener Sterntaler portal entry stays excluded even without direct link',()=>{
@@ -37,7 +37,7 @@ test('merging duplicate records does not borrow a legal link',()=>{
  assert.equal(run('all().length'),1);assert.equal(run('status(all()[0])'),'hidden');assert.equal(run('participationUrl(all()[0])'),valid.url);
 });
 test('session dock selects the participation link, not an answer source',()=>{
- assert.ok(source.includes("a.querySelector('a.participation-link')"));
+ assert.ok(source.includes("a.querySelector('.participation-link')"));
  assert.ok(source.includes('class="participation-link"'));
 });
 test('trusted direct link wins without inventing trusted prize metadata',()=>{
@@ -56,7 +56,7 @@ test('observed matching redirect only, no guessed gateway or known bad destinati
  assert.equal(run("participationUrl({..."+entry+",directUrl:'https://organizer.example/form'})"),'https://organizer.example/form');
 });
 test('direct-only filter and one-tap session preference are present',()=>{
- assert.ok(source.includes("discoveryFilter==='direct'&&!!directDestination(x)"));
+ assert.ok(source.includes("discoveryFilter==='direct'&&!!(directDestination(x)||mailInfo(x))"));
  assert.ok(source.includes('participationRank(b.x)-participationRank(a.x)'));
 });
 test('legacy contaminated metadata is hidden without changing marks or direct links',()=>{
@@ -78,4 +78,41 @@ test('temporary URL-derived titles have German casing and preserve brand spellin
  assert.equal(run("readableSlugTitle('myself-gewinnspiel-dm-gutscheine-und-perlweiss-pakete-gewinnen','Gewinnspiel · MySelf ohne Newsletter/Social')"),'MySelf Gewinnspiel: DM-Gutscheine und Perlweiss Pakete gewinnen');
  assert.equal(run("displayTitle({id:'12g-1',title:'sôltē Studios – Hochzeitslocation gewinnen',metadataSchema:1})"),'sôltē Studios – Hochzeitslocation gewinnen');
  assert.equal(run("displayTitle({id:'12g-1',title:'Gewinnspiel',url:'https://12gewinn.de/gewinnspiel/1-%E0%A4%A'})"),'Gewinnspiel');
+});
+
+test('email draft uses verified original instructions and escapes mail headers and body',()=>{
+ const run=instance({},'2026-12-26T12:00:00Z');
+ const x={id:'gsc-6413',url:'https://gewinnspielchecker.de/gewinnspiel/koro-festive-season-box-6413/',end:'2027-01-10'};
+ // Fix the clock so this regression remains testable after the real contest expires.
+ const v=JSON.stringify(x);
+ assert.equal(run('mailInfo('+v+').subject'),'Verlosung Koro Festive-Season-Geschenkbox');
+ assert.equal(run('mailInfo('+v+').to'),'geniesserinnen@genussmaenner.de');
+ assert.ok(run('participationActionHtml('+v+',0,"open")').includes('✉ Per E-Mail teilnehmen'));
+ assert.equal(run('participationRank('+v+')'),2);
+ assert.equal(run('mailInfo({...'+v+',directUrl:"https://other.example/contest"})'),null);
+ assert.equal(run('mailInfo({...'+v+',end:"2027-01-11"})'),null);
+ const href=run('mailtoFor("prize@example.org","Gewinn & Grüße","Hallo\\nViele Grüße")');
+ const u=new URL(href);
+ assert.equal(u.pathname,'prize@example.org');
+ assert.equal(u.searchParams.get('subject'),'Gewinn & Grüße');
+ assert.equal(u.searchParams.get('body'),'Hallo\r\nViele Grüße');
+ assert.equal(run('mailtoFor("prize@example.org","Test\\r\\nBcc: other@example.org","Hallo")'),'');
+ assert.equal(instance({},'2027-01-11T12:00:00Z')('mailInfo('+v+')'),null);
+});
+test('mail metadata is accepted only from the same verified destination',()=>{
+ const run=instance();
+ const x={id:'other',url:'https://organizer.example/contest',end:'2099-12-31',emailParticipation:{to:'prize@example.org',subject:'Exakter Betreff',source:'https://organizer.example/contest'}};
+ assert.equal(run('mailInfo('+JSON.stringify(x)+').subject'),'Exakter Betreff');
+ x.emailParticipation.source='https://different.example/contest';
+ assert.equal(run('mailInfo('+JSON.stringify(x)+')'),null);
+ assert.ok(run('participationActionHtml('+JSON.stringify(x)+',0,"open")').includes('E-Mail vorbereiten'));
+ assert.ok(!run('participationActionHtml('+JSON.stringify(x)+',0,"done")').includes('E-Mail vorbereiten'));
+});
+test('paste explicit instructions, never guess a subject or choose between addresses',()=>{
+ const run=instance();
+ const hint='Schreib uns eine E-Mail an geniesserinnen@genussmaenner.de mit den Betreff “Verlosung Koro Festive-Season-Geschenkbox”.';
+ const got=run('parseMailHint('+JSON.stringify(hint)+')');
+ assert.equal(got.to,'geniesserinnen@genussmaenner.de');assert.equal(got.subject,'Verlosung Koro Festive-Season-Geschenkbox');
+ const uncertain=run('parseMailHint("Gewinnspiel: a@example.org oder b@example.org")');
+ assert.equal(uncertain.to,'');assert.equal(uncertain.subject,'');assert.equal(uncertain.ambiguous,true);
 });
