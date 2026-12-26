@@ -27,7 +27,7 @@ function addScript(text){const e=document.createElement('script');e.textContent=
 button.onclick=async()=>{
  button.disabled=true;status.textContent='Beispiel wird geladen …';
  try{
-  const [extract,overlay]=await Promise.all(['quiz-extract.js','quiz-overlay.js'].map(u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Skript fehlt');return r.text()})));
+  const [extract,overlay]=await Promise.all(['quiz-extract.js','quiz-overlay.js'].map(u=>fetch(u+'?v=6.24',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Skript fehlt');return r.text()})));
   window.completion=()=>{};
   await new Promise((resolve,reject)=>{
     const timer=setTimeout(()=>reject(Error('Zeitüberschreitung')),6000);
@@ -35,8 +35,8 @@ button.onclick=async()=>{
   });
   const state=JSON.parse(document.getElementById('winradar-quiz-state-v1').textContent);
   const known={'1. Was ergibt 2 + 3?':'5','2. Welche Farbe entsteht aus Blau und Gelb bei Farbmischung?':'Grün','3. Wie viele Tage hat eine Woche?':'7'};
-  const model={token:state.nonce,answers:state.questions.map(q=>({id:q.id,choice:q.options.indexOf(known[q.question])+1,confidence:'hoch',reason:'Feste Beispielantwort – kein KI-Aufruf.'}))};
-  const base64=btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(model))));
+  const model='WRQ1:'+state.nonce+':'+state.questions.map(q=>q.id+'='+(q.options.indexOf(known[q.question])+1)+'H').join(',')+':END';
+  const base64=btoa(model);
   window.completion=message=>{status.textContent=message+' Klicke jetzt auf Weiter.'};
   addScript(overlay.replace('HIER_BASE64_VARIABLE_EINFUEGEN',base64));
  }catch(e){status.textContent='Test nicht möglich: '+e.message}finally{button.disabled=false}
