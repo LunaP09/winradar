@@ -1,4 +1,4 @@
-/* WinRadar Quiz-Hilfe – Schritt 2: Antwortkarten in der Originalseite anzeigen.
+/* WinRadar Quiz-Hilfe 6.24 – Schritt 2: Antwortkarten in der Originalseite anzeigen.
    Ersetze den Platzhalter in der BASE64-Zeile durch die magische Variable "Base64-codiert".
    Die beiden Backticks (`) in der BASE64-Zeile stehen lassen. */
 (function () {
@@ -6,15 +6,23 @@
   const BASE64 = `HIER_BASE64_VARIABLE_EINFUEGEN`;
   const STATE = 'winradar-quiz-state-v1', ATTR = 'data-winradar-quiz-key';
   const stateNode = document.getElementById(STATE);
-  let state, output;
+  let state, output, decodedText='';
   const norm = s => String(s||'').replace(/\s+/g,' ').trim();
-  function notice(text) {
+  function notice(text, details) {
     const old = document.querySelector('[data-winradar-quiz-notice]');
     old?.remove();
     const el = document.createElement('div'); el.setAttribute('data-winradar-quiz-notice','');
     el.style.cssText = 'position:fixed;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:2147483647;max-width:440px;margin:auto;background:#24332b;color:#fff;padding:14px;border:1px solid #a6c8b5;border-radius:14px;box-shadow:0 6px 24px #0005;font:15px system-ui;line-height:1.5;';
     const t = document.createElement('span'); t.textContent = text; el.appendChild(t);
     const btn = document.createElement('button'); btn.type = 'button'; btn.textContent = 'Schließen'; btn.style.cssText = 'margin-left:8px;color:#18392c;background:#a6c8b5;border:0;border-radius:8px;padding:8px'; btn.addEventListener('click',()=>el.remove()); el.appendChild(btn);
+    if(details){
+      const toggle=btn.cloneNode(false);toggle.textContent='Details anzeigen';
+      const pre=document.createElement('pre');pre.hidden=true;
+      pre.style.cssText='white-space:pre-wrap;overflow-wrap:anywhere;max-height:160px;overflow:auto;font:12px/1.35 monospace;background:#19261e;padding:8px;border-radius:6px;user-select:text';
+      pre.textContent='Empfangen: '+details.length+' Zeichen\nAnfang: '+details.slice(0,200)+(details.length>200?'\nEnde: '+details.slice(-200):'');
+      toggle.addEventListener('click',()=>{pre.hidden=!pre.hidden;toggle.textContent=pre.hidden?'Details anzeigen':'Details ausblenden'});
+      el.appendChild(toggle);el.appendChild(pre);
+    }
     document.body.appendChild(el);
   }
   // Apple's shortcut JavaScript environment does not necessarily expose Web APIs
@@ -50,7 +58,26 @@
     } catch (_) { throw Error('Q3: Base64 ist angekommen, der Text konnte aber nicht decodiert werden.'); }
     return decoded.replace(/^\uFEFF/,'').trim();
   }
-  function parseResponse(value){
+  // A short ASCII packet survives rich-text wrappers, Markdown and most
+  // model formatting changes without depending on complete JSON or quotation marks.
+  function parsePacket(value, nonce){
+    const re=/WRQ1\s*:\s*([a-z0-9]{5,64})\s*:\s*((?:q\d{1,2}\s*=\s*\d{1,2}\s*[HU]\s*,\s*)*q\d{1,2}\s*=\s*\d{1,2}\s*[HU])\s*:\s*END\b/gi;
+    const matches=Array.from(value.matchAll(re));
+    if(!matches.length)return null;
+    const current=matches.filter(m=>!nonce||m[1]===nonce);
+    if(!current.length)throw Error('Q5: Die KI-Antwort gehört nicht eindeutig zu diesem Quiz. Bitte erneut versuchen.');
+    const unique=new Set(current.map(m=>m[1]+':'+m[2].replace(/\s/g,'').toUpperCase()));
+    if(unique.size!==1)throw Error('Q4: Die KI-Antwort enthält widersprüchliche Antwortlisten.');
+    const m=current[0];
+    const answers=m[2].split(',').map(part=>{
+      const a=part.trim().match(/^q(\d{1,2})\s*=\s*(\d{1,2})\s*([HU])$/i);
+      return {id:'q'+Number(a[1]),choice:Number(a[2])||null,confidence:a[3].toUpperCase()==='H'&&Number(a[2])>0?'hoch':'unsicher'};
+    });
+    return {token:m[1],answers};
+  }
+  function parseResponse(value, nonce){
+    const packet=parsePacket(value,nonce);
+    if(packet)return packet;
     let source=value;
     // The model/Shortcuts may wrap the JSON in a Markdown fence or JSON string.
     for(let i=0;i<3;i++){
@@ -67,17 +94,18 @@
       if(typeof parsed==='string'){source=parsed;continue;}
       return parsed;
     }
-    throw Error('Q4: Die KI-Antwort enthält kein lesbares JSON-Objekt.');
+    throw Error('Q4: Die KI-Antwort enthält keinen lesbaren Antwortcode.');
   }
   try {
     try{state=JSON.parse(stateNode?.textContent||'null');}
     catch(_){throw Error('Q0: Die gespeicherten Quizfragen konnten nicht gelesen werden. Bitte Quizy erneut starten.');}
     if (!state?.questions?.length) throw Error('Q0: Keine eindeutig erkannten Fragen. Starte die Quiz-Hilfe auf der geöffneten Frage erneut.');
-    output = parseResponse(decodeResponse(BASE64));
+    decodedText=decodeResponse(BASE64);
+    output = parseResponse(decodedText,state.nonce);
     if (!output || typeof output!=='object' || !Array.isArray(output.answers)) throw Error('Q4: Die KI-Antwort enthält keine Antwortliste.');
     if (output.token !== state.nonce) throw Error('Q5: Die KI-Antwort gehört nicht eindeutig zu diesem Quiz. Bitte erneut versuchen.');
   } catch (e) {
-    notice(/^Q[0-5]:/.test(e.message||'') ? e.message : 'Q6: Unerwarteter Fehler beim Lesen der KI-Antwort.');
+    notice(/^Q[0-5]:/.test(e.message||'') ? e.message.replace('kein vollständiges JSON','kein lesbarer Antwortcode') : 'Q6: Unerwarteter Fehler beim Lesen der KI-Antwort.', /^Q4:/.test(e.message||'')?decodedText:'');
     completion('WinRadar: Keine Antwortkarte angezeigt.');
     return;
   }
