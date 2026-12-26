@@ -58,3 +58,13 @@ test('direct-only filter and one-tap session preference are present',()=>{
  assert.ok(source.includes("discoveryFilter==='direct'&&!!directDestination(x)"));
  assert.ok(source.includes('participationRank(b.x)-participationRank(a.x)'));
 });
+test('legacy contaminated metadata is hidden without changing marks or direct links',()=>{
+ const old={id:'12g-72721',title:'Gewinnspiel · sôltē Studios',url:'https://12gewinn.de/gewinnspiel/72721-solte-studios',directUrl:'https://soltestudios.de/pages/gewinnspiel',end:'2099-12-31',organizer:'Krombacher',prize:'Schlitten',prizeValue:'7.500 €',detailSchema:8};
+ const run=instance({'wr.archive':[old],'wr.states':{[old.id]:'hidden'}});
+ assert.equal(run('all()[0].organizer'),undefined);
+ assert.equal(run('all()[0].prize'),undefined);
+ assert.equal(run('all()[0].prizeValue'),undefined);
+ assert.equal(run('status(all()[0])'),'hidden');
+ assert.equal(run('participationUrl(all()[0])'),old.directUrl);
+ assert.equal(run("cleanContestMetadata({...all()[0],metadataSchema:1,prize:'Hochzeitslocation'}).prize"),'Hochzeitslocation');
+});
