@@ -79,6 +79,44 @@ def advent_active(now):
  return (11,15)<= (now.month,now.day) <= (12,24)
 PORTAL_HOSTS=("gewinnspielchecker.de","12gewinn.de","gewinnspielverzeichnis.de","gute-adventskalender.de","gewinnhai.de","gewinnguide.de","gewinnspiele-markt.de")
 CTA=re.compile(r"(?:jetzt\s+)?(?:kostenlos\s+)?(?:teilnehmen|mitmachen|zum gewinnspiel|zur teilnahme|zum veranstalter|direkt zum gewinnspiel|direkt zum veranstalter|zum teilnahmeformular|gewinnspiel öffnen)(?:\s*[→»↗])?",re.I)
+LINK_SCHEMA=2
+def cta_label(label):
+ return " ".join(label.replace("\ufe0f","").replace("\ufe0e","").replace("↗"," ↗").split())
+def is_participation_cta(label,base,extra=False):
+ label=cta_label(label)
+ return bool(CTA.fullmatch(label) or (extra and re.fullmatch(r"(?:jetzt kostenlos teilnehmen|direkt zum veranstalter|direkt zum gewinnspiel)(?:\s*[→»↗])?",label,re.I)) or (urllib.parse.urlsplit(base).hostname=="gewinnspielchecker.de" and re.fullmatch(r"zur teilnahme bei .{2,180}",label,re.I)))
+
+def gsc_gateway(html,base,ident):
+ # Only copy an actual participation anchor belonging to this exact listing.
+ if not re.fullmatch(r"gsc-\d+",ident or "") or urllib.parse.urlsplit(base).hostname!="gewinnspielchecker.de": return None
+ p=AnswerPage(); p.feed(html)
+ for href,label in p.links:
+  if not is_participation_cta(label,base): continue
+  try:
+   u=urllib.parse.urljoin(base,href); q=urllib.parse.urlsplit(u)
+   if q.scheme=="https" and q.netloc=="gewinnspielchecker.de" and q.path=="/go/"+ident[4:]+"/" and not q.query and not q.fragment: return u
+  except ValueError: continue
+ return None
+
+class NoFollow(urllib.request.HTTPRedirectHandler):
+ def redirect_request(self,req,fp,code,msg,headers,newurl): return None
+
+def gateway_target(u):
+ # Inspect the public redirect without loading or submitting the destination.
+ try:
+  request=urllib.request.Request(u,headers={"User-Agent":AGENT})
+  with urllib.request.build_opener(NoFollow()).open(request,timeout=15): return None
+ except urllib.error.HTTPError as e:
+  if e.code not in (301,302,303,307,308): return None
+  location=e.headers.get("Location")
+  if not location: return None
+  try:
+   target=urllib.parse.urljoin(u,location); q=urllib.parse.urlsplit(target)
+   if q.scheme in ("https","http") and q.hostname and not q.username and not q.password and not portal_url(target): return target
+  except ValueError: pass
+ except (OSError,ValueError): pass
+ return None
+
 def portal_url(u):
  try:
   h=urllib.parse.urlsplit(u or "").hostname or ""
@@ -97,8 +135,7 @@ def participation_links(html,base,extra=False):
  p=AnswerPage(); p.feed(html)
  invalid=None
  for href,label in p.links:
-  label=" ".join(label.split())
-  if not (CTA.fullmatch(label) or (extra and re.search(r"jetzt kostenlos teilnehmen|direkt zum veranstalter",label,re.I))): continue
+  if not is_participation_cta(label,base,extra): continue
   try:
    u=urllib.parse.urljoin(base,href); q=urllib.parse.urlsplit(u); h=q.hostname or ""
   except ValueError: continue
@@ -112,17 +149,32 @@ def participation_links(html,base,extra=False):
 def direct_link(html,base):
  return participation_links(html,base)[0]
 
-def update_participation_link(x,html,base,extra=False):
+def update_participation_link(x,html,base,extra=False,robots=None):
  if terms_link(FETCH_FINAL_URL.get(base,base)):
   x["participationIssue"]="Quellseite leitet zu Teilnahmebedingungen weiter"
   return
  direct,invalid=participation_links(html,base,extra)
+ gateway=gsc_gateway(html,base,x.get("id",""))
  if direct:
   x["directUrl"]=direct
+  x.pop("redirectUrl",None)
+ elif gateway and not invalid:
+  x["redirectUrl"]=gateway
+  if robots is not None and robots.can_fetch(AGENT,gateway):
+   target=gateway_target(gateway)
+   if target:
+    x["directUrl"]=target
+    if terms_link(target): x["participationIssue"]="Weiterleitung führt zu Teilnahmebedingungen"
+    else: x.pop("redirectUrl",None)
  elif invalid:
   # Do not silently fall back to the directory that led to the terms.
   x["participationIssue"]="Teilnahme-Schaltfläche führt nur zu Rechtstext"
   x["directUrl"]=invalid
+  x.pop("redirectUrl",None)
+ if x.get("directUrl") and not terms_link(x["directUrl"]):
+  x["directLinkSchema"]=LINK_SCHEMA
+ x["linkExtractionSchema"]=LINK_SCHEMA
+
 
 class ParticipationPage(HTMLParser):
  def __init__(self):
@@ -214,27 +266,39 @@ def assess_conditions(html,x):
  else:
   x.update(needsReview=True,review="Teilnahmebedingungen nicht vollständig bestätigt",conditionsSchema=2)
   if risk: x["review"]="Mögliche Teilnahmebeschränkung gefunden; Bedingungen prüfen"
+def verified_link_repairs(items):
+ for x in items:
+  if x.get("id")=="12g-70850" and x.get("url")=="https://www.12gewinn.de/gewinnspiel/70850-scm-verlagsgruppe-bestseller-verlosung-monatlich-ein-buch-gewinnen" and not x.get("directUrl") and not x.get("participationIssue"):
+   # Source anchor publicly verified on 2026-12-26; never overwrite a later extracted target.
+   x["directUrl"]="https://www.scm-shop.de/aktuelles/gewinnspiele/bestseller-verlosung"
+   x["directLinkSchema"]=LINK_SCHEMA
+
+def link_priority(x,prior,checked_field):
+ prev=prior.get(x.get("id"),{})
+ if prev.get("url")!=x.get("url"): prev={}
+ return (bool(prev.get("directUrl") or prev.get("redirectUrl")),prev.get("linkExtractionSchema")==LINK_SCHEMA,prev.get(checked_field,""),x.get("end") or "9999")
 def enrich(items,robots,now):
  import time
  old=json.loads(Path("giveaways.json").read_text())
  prior={x.get("id"):x for x in old.get("items",[]) if x.get("id")}
  checked=0
- for x in sorted(items,key=lambda x: prior.get(x["id"],{}).get("linkChecked","")):
+ for x in sorted(items,key=lambda x: link_priority(x,prior,"linkChecked")):
   prev=prior.get(x["id"],{})
-  for k in ("directUrl","answer","answerSource","answerChecked","linkChecked"):
+  if prev.get("url")!=x.get("url"): prev={}
+  for k in ("directUrl","redirectUrl","directLinkSchema","linkExtractionSchema","answer","answerSource","answerChecked","linkChecked"):
    if prev.get(k): x[k]=prev[k]
-  if prev.get("linkChecked")==now.date().isoformat() and prev.get("conditionsSchema")==2  :
+  if prev.get("linkChecked")==now.date().isoformat() and prev.get("conditionsSchema")==2 and prev.get("linkExtractionSchema")==LINK_SCHEMA:
    for k in ("needsReview","review","conditionsSchema"):
     if k in prev: x[k]=prev[k]
    for k in ("answer","answerSource","answerChecked"):
     if k in prev: x[k]=prev[k]
    continue
-  if checked>=32 or not robots.can_fetch(AGENT,x["url"]): continue
+  if checked>=72 or not robots.can_fetch(AGENT,x["url"]): continue
   try:
    checked+=1
    html=get(x["url"]); answer=extract_answer(html)
    assess_conditions(html,x)
-   update_participation_link(x,html,x["url"])
+   update_participation_link(x,html,x["url"],robots=robots)
    x["linkChecked"]=now.date().isoformat()
    x["answerChecked"]=now.date().isoformat()
    if answer: x.update(answer=answer,answerSource=x["url"],answerKind="published")
@@ -440,19 +504,24 @@ def enrich_twelve(items,now,old):
  prior={x.get("id"):x for x in old}
  robots=urllib.robotparser.RobotFileParser(); robots.set_url("https://www.12gewinn.de/robots.txt"); robots.parse(get(robots.url).splitlines())
  checked=0
- for x in sorted(items,key=lambda x: prior.get(x.get("id"),{}).get("detailChecked","")):
+ for x in sorted(items,key=lambda x: link_priority(x,prior,"detailChecked")):
   if not x.get("id","").startswith("12g-"): continue
   prev=prior.get(x["id"],{})
+  if prev.get("url")!=x.get("url"): prev={}
+  if prev.get("directLinkSchema")==LINK_SCHEMA and prev.get("directUrl"):
+   x.setdefault("directUrl",prev["directUrl"])
+   x["directLinkSchema"]=LINK_SCHEMA
+  if prev.get("linkExtractionSchema")==LINK_SCHEMA: x["linkExtractionSchema"]=LINK_SCHEMA
   for k in ("directUrl","prize","organizer","prizeValue","answer","answerSource"):
    if prev.get("detailSchema")==8 and prev.get(k): x.setdefault(k,prev[k])
   if prev.get("detailSchema")==8 and prev.get("url")==x.get("url"):
    for k in ("detailSchema","detailChecked","needsReview","conditionsSchema","review","daily","excluded","answerKind"):
     if k in prev: x[k]=prev[k]
-  if prev.get("detailChecked")==now.date().isoformat() and prev.get("detailSchema")==8:
+  if prev.get("detailChecked")==now.date().isoformat() and prev.get("detailSchema")==8 and prev.get("linkExtractionSchema")==LINK_SCHEMA:
    for k in ("detailSchema","detailChecked","needsReview","conditionsSchema","directUrl","answer","answerSource","review","daily","prize","organizer","prizeValue","excluded"):
     if k in prev: x[k]=prev[k]
    continue
-  if checked>=28 or not robots.can_fetch(AGENT,x["url"]): continue
+  if checked>=60 or not robots.can_fetch(AGENT,x["url"]): continue
   checked+=1
   try:
    html=get(x["url"]); p=AnswerPage(); p.feed(html)
@@ -649,9 +718,9 @@ def enrich_extra(items, old, now):
  for x in sorted((v for v in items if v.get("id","").startswith("extra-")),key=lambda v:prior.get(v["id"],{}).get("extraChecked","")):
   prev=prior.get(x["id"],{})
   if prev.get("url")==x.get("url"):
-   for k in ("directUrl","extraChecked","answer","answerSource","review","needsReview"):
+   for k in ("directUrl","directLinkSchema","linkExtractionSchema","extraChecked","answer","answerSource","review","needsReview"):
     if k in prev: x[k]=prev[k]
-  if checked>=12 or x.get("extraChecked")==now.date().isoformat(): continue
+  if checked>=20 or (x.get("extraChecked")==now.date().isoformat() and x.get("linkExtractionSchema")==LINK_SCHEMA): continue
   u=x.get("url","")
   try:
    q=urllib.parse.urlsplit(u)
@@ -668,7 +737,7 @@ def enrich_extra(items, old, now):
     robots_cache[origin]=robot
    if not robots_cache[origin].can_fetch(AGENT,u): continue
    html=get(u)
-   update_participation_link(x,html,u)
+   update_participation_link(x,html,u,extra=True,robots=robots_cache[origin])
    x["extraChecked"]=now.date().isoformat()
   except Exception as e:
    print("Extra detail unavailable",type(e).__name__)
@@ -838,6 +907,7 @@ if __name__=="__main__":
  except Exception as e: health["Tavily"]=type(e).__name__
  manual=[x for x in manual if not x.get("id","").startswith("niche-") or niche_url(x.get("url",""))]
  manual=[x for x in manual if not x.get("excluded") and (not x.get("id","").startswith("orig-") or x.get("end","")>=now.date().isoformat())]
+ verified_link_repairs(manual)
  combined=[x for x in manual+items if (not x.get("end") or x["end"]>=now.date().isoformat()) and not warning_title(x.get("title")) and (advent_active(now) or not seasonal(x))]
  participation_blocks=current_participation_blocks(old,now)
  before_participation=len(combined)
@@ -925,7 +995,7 @@ if __name__=="__main__":
   key=x.get("source") or "unknown"
   row=stats.setdefault(key,dict(active=0,review=0,direct=0,answers=0,verified=0))
   row["active"]+=1
-  for field,flag in (("review","needsReview"),("direct","directUrl"),("answers","answer"),("verified","originalVerified")):
+  for field,flag in (("review","needsReview"),("direct","directUrl"),("redirect","redirectUrl"),("answers","answer"),("verified","originalVerified")):
    row[field]+=int(bool(x.get(flag)))
  print("Source statistics:",json.dumps({"inventory":stats,"originalScan":SOURCE_RUN},ensure_ascii=False))
  if not combined: raise RuntimeError("Empty feed; previous file retained")
