@@ -5,10 +5,11 @@ const vm=require('node:vm');
 const source=fs.readFileSync(require('node:path').join(__dirname,'..','index.html'),'utf8');
 const core=source.slice(source.indexOf('let readCache=null;'),source.indexOf('function celebrate()'));
 const quality=source.slice(source.indexOf('const advent='),source.indexOf('function deadlineText'));
+const titles=source.slice(source.indexOf('/* URL slugs are only'),source.indexOf('function chanceScore'));
 function instance(seed={}){
  const storage=new Map(Object.entries(seed).map(([k,v])=>[k,JSON.stringify(v)]));
  const sandbox={localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v)},URL,Intl,performance,setTimeout,queueMicrotask,document:{querySelector:()=>null}};
- vm.createContext(sandbox);vm.runInContext(core+'\n'+quality,sandbox);return code=>vm.runInContext(code,sandbox);
+ vm.createContext(sandbox);vm.runInContext(core+'\n'+quality+'\n'+titles,sandbox);return code=>vm.runInContext(code,sandbox);
 }
 test('legacy Lingener Sterntaler portal entry stays excluded even without direct link',()=>{
  const run=instance();
@@ -67,4 +68,14 @@ test('legacy contaminated metadata is hidden without changing marks or direct li
  assert.equal(run('status(all()[0])'),'hidden');
  assert.equal(run('participationUrl(all()[0])'),old.directUrl);
  assert.equal(run("cleanContestMetadata({...all()[0],metadataSchema:1,prize:'Hochzeitslocation'}).prize"),'Hochzeitslocation');
+});
+
+test('temporary URL-derived titles have German casing and preserve brand spelling',()=>{
+ const run=instance();
+ const entry={id:'12g-72657',title:'Gewinnspiel · SplashGames ohne Newsletter/Social',url:'https://12gewinn.de/gewinnspiel/72657-splashgames-weihnachtsgewinnspiel-lego-strandhaus-und-disney-preise-gewinnen',detailSchema:8};
+ assert.equal(run('displayTitle('+JSON.stringify(entry)+')'),'SplashGames Weihnachtsgewinnspiel: LEGO-Strandhaus und Disney-Preise gewinnen');
+ assert.equal(run("readableSlugTitle('rossmann-gewinnspiel-ps5-slim-mit-gta-6-gewinnen','Gewinnspiel · Rossmann nur mit Anmeldung')"),'Rossmann Gewinnspiel: PS5 Slim mit GTA 6 gewinnen');
+ assert.equal(run("readableSlugTitle('myself-gewinnspiel-dm-gutscheine-und-perlweiss-pakete-gewinnen','Gewinnspiel · MySelf ohne Newsletter/Social')"),'MySelf Gewinnspiel: DM-Gutscheine und Perlweiss Pakete gewinnen');
+ assert.equal(run("displayTitle({id:'12g-1',title:'sôltē Studios – Hochzeitslocation gewinnen',metadataSchema:1})"),'sôltē Studios – Hochzeitslocation gewinnen');
+ assert.equal(run("displayTitle({id:'12g-1',title:'Gewinnspiel',url:'https://12gewinn.de/gewinnspiel/1-%E0%A4%A'})"),'Gewinnspiel');
 });
