@@ -39,3 +39,22 @@ test('session dock selects the participation link, not an answer source',()=>{
  assert.ok(source.includes("a.querySelector('a.participation-link')"));
  assert.ok(source.includes('class="participation-link"'));
 });
+test('trusted direct link wins without inventing trusted prize metadata',()=>{
+ const run=instance();
+ assert.equal(run("participationUrl({id:'12g-70850',url:'https://12gewinn.de/gewinnspiel/70850',directUrl:'https://scm-shop.de/contest',directLinkSchema:2})"),'https://scm-shop.de/contest');
+ assert.equal(run("participationLabel({id:'12g-70850',url:'https://12gewinn.de/gewinnspiel/70850',directUrl:'https://scm-shop.de/contest',directLinkSchema:2})"),'Direkt zum Gewinnspiel ↗');
+ assert.equal(run("participationUrl({id:'12g-70850',url:'https://12gewinn.de/gewinnspiel/70850',directUrl:'https://scm-shop.de/contest'})"),'https://12gewinn.de/gewinnspiel/70850');
+});
+test('observed matching redirect only, no guessed gateway or known bad destinations',()=>{
+ const run=instance();
+ const entry="{id:'gsc-7130',url:'https://gewinnspielchecker.de/gewinnspiel/salomon-7130/',redirectUrl:'https://gewinnspielchecker.de/go/7130/'}";
+ assert.equal(run('participationUrl('+entry+')'),'https://gewinnspielchecker.de/go/7130/');
+ assert.equal(run('participationRank('+entry+')'),1);
+ assert.equal(run("participationUrl({..."+entry+",redirectUrl:'https://gewinnspielchecker.de/go/42/'})"),'https://gewinnspielchecker.de/gewinnspiel/salomon-7130/');
+ assert.equal(run("participationUrl({..."+entry+",participationIssue:'Teilnahmebedingungen'})"),'');
+ assert.equal(run("participationUrl({..."+entry+",directUrl:'https://organizer.example/form'})"),'https://organizer.example/form');
+});
+test('direct-only filter and one-tap session preference are present',()=>{
+ assert.ok(source.includes("discoveryFilter==='direct'&&!!directDestination(x)"));
+ assert.ok(source.includes('participationRank(b.x)-participationRank(a.x)'));
+});
