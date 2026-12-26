@@ -17,17 +17,67 @@
     const btn = document.createElement('button'); btn.type = 'button'; btn.textContent = 'Schließen'; btn.style.cssText = 'margin-left:8px;color:#18392c;background:#a6c8b5;border:0;border-radius:8px;padding:8px'; btn.addEventListener('click',()=>el.remove()); el.appendChild(btn);
     document.body.appendChild(el);
   }
+  // Apple's shortcut JavaScript environment does not necessarily expose Web APIs
+  // such as atob or TextDecoder. Decode using only standard JavaScript.
+  function decodeResponse(value) {
+    const input=String(value||'').replace(/\s/g,'');
+    if (!input || /^HIER_BASE64_/.test(input) || /^Base64[-‑]?codiert$/i.test(input))
+      throw Error('Q1: Die magische Variable „Base64-codiert“ fehlt in Skript 2.');
+    const encoded=input.replace(/-/g,'+').replace(/_/g,'/');
+    const raw=encoded.replace(/=+$/,'');
+    if (encoded.length>500000 || !/^[A-Za-z0-9+/]+={0,2}$/.test(encoded) ||
+        raw.length%4===1 || (encoded.includes('=') && encoded.length%4!==0))
+      throw Error('Q2: Die übergebene Antwort ist kein gültiges Base64.');
+    const alphabet='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';
+    const bytes=[];
+    let buffer=0,bits=0;
+    for (const c of raw) {
+      buffer=(buffer<<6)|alphabet.indexOf(c);bits+=6;
+      if(bits>=8){bits-=8;bytes.push((buffer>>bits)&255);buffer&=(1<<bits)-1;}
+    }
+    if(buffer!==0) throw Error('Q2: Die Base64-Antwort ist unvollständig.');
+    // Accept UTF-8 and UTF-16 text, including a BOM if Shortcuts adds one.
+    const le=bytes[0]===255&&bytes[1]===254 || bytes[1]===0&&bytes[3]===0&&bytes[5]===0;
+    const be=bytes[0]===254&&bytes[1]===255 || bytes[0]===0&&bytes[2]===0&&bytes[4]===0;
+    let decoded='';
+    try {
+      if(le||be){
+        if(bytes.length%2)throw Error('odd UTF-16 length');
+        for(let i=0;i<bytes.length;i+=2)decoded+=String.fromCharCode(le?bytes[i]|bytes[i+1]<<8:bytes[i]<<8|bytes[i+1]);
+      }else{
+        decoded=decodeURIComponent(bytes.map(b=>'%'+b.toString(16).padStart(2,'0')).join(''));
+      }
+    } catch (_) { throw Error('Q3: Base64 ist angekommen, der Text konnte aber nicht decodiert werden.'); }
+    return decoded.replace(/^\uFEFF/,'').trim();
+  }
+  function parseResponse(value){
+    let source=value;
+    // The model/Shortcuts may wrap the JSON in a Markdown fence or JSON string.
+    for(let i=0;i<3;i++){
+      source=source.trim().replace(/^\uFEFF/,'').replace(/^\x60\x60\x60(?:json)?\s*/i,'').replace(/\s*\x60\x60\x60$/,'').trim();
+      let parsed;
+      try{ parsed=JSON.parse(source); }
+      catch(_){
+        const start=source.indexOf('{'),end=source.lastIndexOf('}');
+        if(start<0||end<=start||start===0&&end===source.length-1)
+          throw Error('Q4: Die KI-Antwort ist angekommen, aber kein vollständiges JSON.');
+        try{parsed=JSON.parse(source.slice(start,end+1));}
+        catch(_){throw Error('Q4: Die KI-Antwort ist angekommen, aber kein vollständiges JSON.');}
+      }
+      if(typeof parsed==='string'){source=parsed;continue;}
+      return parsed;
+    }
+    throw Error('Q4: Die KI-Antwort enthält kein lesbares JSON-Objekt.');
+  }
   try {
-    state = JSON.parse(stateNode?.textContent||'null');
-    if (!state?.questions?.length) throw Error('Keine eindeutig erkannten Fragen. Starte die Quiz-Hilfe auf der geöffneten Frage erneut.');
-    const encoded = BASE64.replace(/\s/g,'');
-    if (!encoded || /^HIER_BASE64_/.test(encoded) || /^Base64[-‑]?codiert$/i.test(encoded)) throw Error('Die magische Variable „Base64-codiert“ fehlt in Skript 2. Bitte im Kurzbefehl einsetzen.');
-    if (!/^[A-Za-z0-9+/]+={0,2}$/.test(encoded)) throw Error('Die Antwort ist nicht Base64-codiert. Prüfe, dass die Base64-Aktion vor Skript 2 steht.');
-    const decoded = new TextDecoder().decode(Uint8Array.from(atob(encoded), c=>c.charCodeAt(0))).trim();
-    output = JSON.parse(decoded.replace(/^\x60\x60\x60(?:json)?\s*/i,'').replace(/\s*\x60\x60\x60$/,''));
-    if (output.token !== state.nonce || !Array.isArray(output.answers)) throw Error('Die KI-Antwort gehört nicht eindeutig zu diesem Quiz. Bitte erneut versuchen.');
+    try{state=JSON.parse(stateNode?.textContent||'null');}
+    catch(_){throw Error('Q0: Die gespeicherten Quizfragen konnten nicht gelesen werden. Bitte Quizy erneut starten.');}
+    if (!state?.questions?.length) throw Error('Q0: Keine eindeutig erkannten Fragen. Starte die Quiz-Hilfe auf der geöffneten Frage erneut.');
+    output = parseResponse(decodeResponse(BASE64));
+    if (!output || typeof output!=='object' || !Array.isArray(output.answers)) throw Error('Q4: Die KI-Antwort enthält keine Antwortliste.');
+    if (output.token !== state.nonce) throw Error('Q5: Die KI-Antwort gehört nicht eindeutig zu diesem Quiz. Bitte erneut versuchen.');
   } catch (e) {
-    notice(e.message && /Keine eindeutig|gehört nicht eindeutig|magische Variable|nicht Base64-codiert/.test(e.message) ? e.message : 'Die KI-Antwort konnte nicht gelesen werden. Prüfe im Kurzbefehl die Base64-Variable und versuche es erneut.');
+    notice(/^Q[0-5]:/.test(e.message||'') ? e.message : 'Q6: Unerwarteter Fehler beim Lesen der KI-Antwort.');
     completion('WinRadar: Keine Antwortkarte angezeigt.');
     return;
   }
