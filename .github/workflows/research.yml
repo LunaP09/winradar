@@ -17,6 +17,7 @@ jobs:
       - name: Validate research code
         run: |
           python3 -m py_compile research.py
+          python3 -m unittest discover -s tests -p 'test_*.py'
           python3 - <<'PY'
           import datetime
           from research import merge_candidates, explicit_deadline
