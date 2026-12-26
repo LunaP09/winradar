@@ -68,5 +68,34 @@ class ParticipationTests(unittest.TestCase):
         later=self.now+datetime.timedelta(days=8)
         self.assertEqual(research.filter_participation([fresh],research.current_participation_blocks({"participationBlocks":blocks},later),later),[fresh])
 
+
+    def test_extract_exact_public_email_participation(self):
+        u="https://organizer.example/koro"
+        html='<h2>Verlosung</h2><p>Koro verlost eine Geschenkbox. Schreib uns eine E-Mail an <a href="mailto:geniesserinnen@genussmaenner.de">geniesserinnen@genussmaenner.de</a> mit den Betreff “Verlosung Koro Festive-Season-Geschenkbox”. Die Verlosung endet am 10.01.2027.</p>'
+        expected=dict(to="geniesserinnen@genussmaenner.de",subject="Verlosung Koro Festive-Season-Geschenkbox",source=u)
+        self.assertEqual(research.extract_email_participation(html,u),expected)
+        self.assertFalse(research.page_participation(html,u,require_evidence=True))
+        self.assertEqual(research.explicit_deadline("Die Verlosung endet am 10.01.2027.",self.now),datetime.date(2027,1,10))
+
+    def test_email_instructions_reject_contact_and_conflicts(self):
+        u="https://organizer.example/contest"
+        contact='<h1>Gewinnspiel</h1><p>Schreib uns bei Fragen eine E-Mail an kontakt@example.org.</p>'
+        self.assertIsNone(research.extract_email_participation(contact,u))
+        conflict='<p>Gewinnspiel: Sende eine E-Mail an a@example.org oder b@example.org.</p>'
+        self.assertIsNone(research.extract_email_participation(conflict,u))
+        mismatch='<p>Gewinnspiel: Sende eine E-Mail an <a href="mailto:a@example.org?subject=Falsch">a@example.org</a> mit Betreff „Richtig“.</p>'
+        self.assertIsNone(research.extract_email_participation(mismatch,u))
+        self.assertIsNone(research.extract_email_participation(mismatch,"https://organizer.example/teilnahmebedingungen"))
+        self.assertIsNone(research.extract_email_participation(mismatch,"https://gewinnspielchecker.de/gewinnspiel/abc-42/"))
+
+    def test_email_subject_from_mailto_or_separate_line(self):
+        u="https://organizer.example/contest"
+        html='<p>Gewinnspiel: Sende eine E-Mail an <a href="mailto:preis@example.org?subject=Gr%C3%BC%C3%9Fe%20%26%20Gewinn">uns</a>.</p>'
+        self.assertEqual(research.extract_email_participation(html,u)["subject"],"Grüße & Gewinn")
+        html='<h2>Verlosung</h2><p>Schicke eine E-Mail an preis@example.org.</p><p>Betreff: „Exakter Betreff“</p>'
+        self.assertEqual(research.extract_email_participation(html,u)["subject"],"Exakter Betreff")
+        html='<p>Gewinnspiel: Schicke eine E-Mail an preis@example.org.</p>'
+        self.assertEqual(research.extract_email_participation(html,u)["subject"],"")
+
 if __name__=="__main__":
     unittest.main()
