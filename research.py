@@ -72,22 +72,134 @@ def extract_answer(html):
 def warning_title(title):
  return bool(re.search(r"fake[\s-]*gewinnspiel|gewinnspiel[\s-]*(?:betrug|masche)|(?:warnung|warnung vor|vorsicht|betrug|faktencheck|abzocke).{0,80}(?:gewinnspiel|verlosung)|(?:gewinnspiel|verlosung).{0,80}(?:gefälscht|betrügerisch|fake|abzocke)|gewinnspiele im (?:januar|februar|märz|april|mai|juni|juli|august|september|oktober|november|dezember)|gewinnspielübersicht",title or "",re.I))
 def terms_link(u):
- return bool(re.search(r"teilnahmebedingungen|gewinnspielbedingungen|terms[-_/]?and[-_/]?conditions|(?:^|[/#?&=_-])(?:agb|impressum|datenschutz)(?:$|[/#?&=_.-])",urllib.parse.unquote(u or ""),re.I))
+ return bool(re.search(r"teilnahme[-_ ]?bedingungen|gewinnspiel[-_ ]?bedingungen|terms[-_/]?and[-_/]?conditions|terms[-_/]of[-_/]entry|conditions[-_/]of[-_/]participation|(?:^|[/#?&=_-])(?:agb|impressum|datenschutz)(?:$|[/#?&=_.-])",urllib.parse.unquote(u or ""),re.I))
 def seasonal(x):
  return bool(re.search(r"adventskalender|adventsgewinnspiel|weihnachtskalender|advent\s*[-–·]",x.get("title",""),re.I) or "gute-adventskalender.de" in x.get("source",""))
 def advent_active(now):
  return (11,15)<= (now.month,now.day) <= (12,24)
-def direct_link(html,base):
+PORTAL_HOSTS=("gewinnspielchecker.de","12gewinn.de","gewinnspielverzeichnis.de","gute-adventskalender.de","gewinnhai.de","gewinnguide.de","gewinnspiele-markt.de")
+CTA=re.compile(r"(?:jetzt\s+)?(?:kostenlos\s+)?(?:teilnehmen|mitmachen|zum gewinnspiel|zur teilnahme|zum veranstalter|direkt zum gewinnspiel|direkt zum veranstalter|zum teilnahmeformular|gewinnspiel öffnen)(?:\s*[→»↗])?",re.I)
+def portal_url(u):
+ try:
+  h=urllib.parse.urlsplit(u or "").hostname or ""
+  return any(h==b or h.endswith("."+b) for b in PORTAL_HOSTS)
+ except ValueError: return False
+
+def known_participation_issue(x):
+ # Reported 2026 campaign: a physical scratch card is required. Do not ban the organizer.
+ if x.get("id")=="12g-68832" or (str(x.get("end") or "2026").startswith("2026") and re.search(r"lingener[\s_-]+sterntaler"," ".join(str(x.get(k,"")) for k in ("title","url","directUrl")),re.I)):
+  return "Lingener Sterntaler 2026: Glückscode vom Rubbellos erforderlich"
+ if any(terms_link(x.get(k)) for k in ("url","directUrl")):
+  return "Teilnahmelink führt zu Teilnahmebedingungen oder Rechtstext"
+ return ""
+
+def participation_links(html,base,extra=False):
  p=AnswerPage(); p.feed(html)
- blocked=("gewinnspielchecker.de","12gewinn.de","gewinnspielverzeichnis.de","gute-adventskalender.de","gewinnhai.de","gewinnguide.de","gewinnspiele-markt.de","google.com","doubleclick.net")
+ invalid=None
  for href,label in p.links:
   label=" ".join(label.split())
-  if not re.fullmatch(r"(?:jetzt\s+)?(?:kostenlos\s+)?(?:teilnehmen|mitmachen|zum gewinnspiel|zur teilnahme|zum veranstalter|direkt zum gewinnspiel|direkt zum veranstalter|zum teilnahmeformular|gewinnspiel öffnen)(?:\s*[→»↗])?",label,re.I): continue
-  u=urllib.parse.urljoin(base,href); q=urllib.parse.urlsplit(u); h=q.hostname or ""
-  if q.scheme!="https" or not h or q.username or q.password or any(h==b or h.endswith("."+b) for b in blocked): continue
-  if terms_link(u) or h==urllib.parse.urlsplit(base).hostname: continue
-  return u
- return None
+  if not (CTA.fullmatch(label) or (extra and re.search(r"jetzt kostenlos teilnehmen|direkt zum veranstalter",label,re.I))): continue
+  try:
+   u=urllib.parse.urljoin(base,href); q=urllib.parse.urlsplit(u); h=q.hostname or ""
+  except ValueError: continue
+  if q.scheme!="https" or not h or q.username or q.password: continue
+  if terms_link(u):
+   invalid=u; continue
+  if portal_url(u) or any(h==b or h.endswith("."+b) for b in ("google.com","doubleclick.net")) or h==urllib.parse.urlsplit(base).hostname: continue
+  return u,None
+ return None,invalid
+
+def direct_link(html,base):
+ return participation_links(html,base)[0]
+
+def update_participation_link(x,html,base,extra=False):
+ if terms_link(FETCH_FINAL_URL.get(base,base)):
+  x["participationIssue"]="Quellseite leitet zu Teilnahmebedingungen weiter"
+  return
+ direct,invalid=participation_links(html,base,extra)
+ if direct:
+  x["directUrl"]=direct
+ elif invalid:
+  # Do not silently fall back to the directory that led to the terms.
+  x["participationIssue"]="Teilnahme-Schaltfläche führt nur zu Rechtstext"
+  x["directUrl"]=invalid
+
+class ParticipationPage(HTMLParser):
+ def __init__(self):
+  super().__init__(); self.headings=[]; self.heading=None; self.form=None; self.forms=[]
+ def handle_starttag(self,tag,attrs):
+  a=dict(attrs)
+  if tag in ("title","h1"): self.heading=""
+  if tag=="form": self.form=[str(a.get("id") or ""),str(a.get("class") or ""),str(a.get("action") or "")]; self.fields=0
+  if self.form is not None and tag in ("input","textarea","select") and a.get("type","").lower() not in ("hidden","submit","button","reset","search"):
+   self.fields+=1
+   self.form.extend(str(a.get(k) or "") for k in ("type","name","id","placeholder","aria-label","autocomplete"))
+ def handle_data(self,t):
+  if self.heading is not None: self.heading+=t
+  if self.form is not None: self.form.append(t)
+ def handle_endtag(self,tag):
+  if tag in ("title","h1") and self.heading is not None:
+   self.headings.append(" ".join(self.heading.split())); self.heading=None
+  if tag=="form" and self.form is not None:
+   if self.fields: self.forms.append(" ".join(self.form))
+   self.form=None
+
+def participation_form(page):
+ return any(re.search(r"gewinnspiel|verlosung|teilnahme|contest|sweepstake|lösungswort|quiz|vorname|nachname|first.?name|last.?name|geburtsdatum",f,re.I) and not re.search(r"suchformular|searchform|cookie|login",f,re.I) and (not re.search(r"newsletter",f,re.I) or re.search(r"gewinnspiel|verlosung|contest|sweepstake|lösungswort|quiz",f,re.I)) for f in page.forms)
+
+def page_participation(html,u,require_evidence=False):
+ final=FETCH_FINAL_URL.get(u,u)
+ if terms_link(final) or terms_link(u): return "Originalseite führt zu Teilnahmebedingungen oder Rechtstext"
+ page=ParticipationPage(); page.feed(html)
+ p=AnswerPage(); p.feed(html); body=" ".join(" ".join(p.parts).split())
+ form=participation_form(page)
+ heading_terms=any(re.match(r"^(?:(?:allgemeine|offizielle|besondere)\s+)?(?:teilnahmebedingungen|gewinnspielbedingungen|terms\s+(?:and|&)\s+conditions|datenschutz(?:erklärung)?|impressum|agb)\b",h,re.I) for h in page.headings)
+ # A normal participation page may contain a separate terms section or a legal footer.
+ if heading_terms and not form: return "Originalseite enthält nur Teilnahmebedingungen oder Rechtstext"
+ # Require explicit evidence of a mandatory offline/product proof, not a mere mention.
+ code=r"(?:glückscode|gewinncode|aktionscode|produktcode|teilnahmecode|kaufbeleg|kassenbon|rubbellos|losnummer)"
+ required=bool(re.search(r"(?:"+code+r").{0,55}(?:erforderlich|notwendig|eingeben|hochladen|benötigt|vorweisen)|(?:benötig(?:st|t|en)|brauch(?:st|t|en)|erforderlich|nur mit|unter angabe|durch eingabe|mit einem gültigen).{0,55}"+code,body,re.I))
+ alternative=bool(re.search(r"(?:ohne|kein(?:e|en)?)\s+(?:einen?\s+)?"+code+r"|"+code+r"\s+(?:ist\s+)?(?:optional|nicht erforderlich|nicht notwendig)|(?:alternativ|wahlweise).{0,80}(?:kostenlos|ohne kauf|per e-mail|onlineformular)",body,re.I))
+ offline=bool(re.search(r"kaufbeleg|kassenbon|rubbellos|losnummer|produktcode|auf (?:der|dem) (?:verpackung|produkt)|(?:beim|nach dem) kauf|im (?:geschäft|markt|laden)|(?:teilnehmenden|beteiligten) (?:geschäften|händlern|stellen)",body,re.I))
+ # A code freely supplied on a website is not itself an offline barrier.
+ if required and offline and not alternative: return "Teilnahme nur mit Code, Los oder Kaufbeleg"
+ cta=False; legal_cta=False
+ for href,label in p.links:
+  if not href or not CTA.fullmatch(" ".join(label.split())): continue
+  try:
+   target=urllib.parse.urljoin(final,href)
+   if terms_link(target): legal_cta=True; continue
+   if href!="#" and target!=final and urllib.parse.urlsplit(target).scheme in ("https","http"): cta=True
+  except ValueError: continue
+ email=bool(re.search(r"(?:einsend|teilnahm|mitmach|antwort|lösungswort).{0,130}(?:per e-mail|an [\w.+-]+@[\w.-]+\.[a-z]{2,})",body,re.I))
+ if legal_cta and not (form or cta or email): return "Teilnahme-Schaltfläche führt nur zu Rechtstext"
+ if require_evidence and not (form or cta or email): return "Keine konkrete Online-Teilnahme erkennbar"
+ return ""
+
+def block_key(x):
+ return x.get("url") or x.get("id") or ""
+
+def current_participation_blocks(old,now):
+ # Keep a time-bounded record so rediscovery cannot resurrect a confirmed bad link.
+ result={}
+ for key,record in (old.get("participationBlocks") or {}).items():
+  try:
+   if datetime.date.fromisoformat(record["until"])>=now.date(): result[key]=record
+  except (TypeError,KeyError,ValueError): pass
+ return result
+
+def filter_participation(items,blocks,now):
+ kept=[]
+ for x in items:
+  key=block_key(x)
+  issue=known_participation_issue(x) or x.get("participationIssue")
+  if issue:
+   # Fresh evidence extends the block; a cached block by itself never does.
+   blocks[key]={"reason":issue,"until":(now.date()+datetime.timedelta(days=7)).isoformat()}
+  if issue or key in blocks: continue
+  kept.append(x)
+ return kept
+
 def assess_conditions(html,x):
  p=AnswerPage(); p.feed(html)
  body=" ".join(" ".join(p.parts).split())
@@ -122,8 +234,7 @@ def enrich(items,robots,now):
    checked+=1
    html=get(x["url"]); answer=extract_answer(html)
    assess_conditions(html,x)
-   direct=direct_link(html,x["url"])
-   if direct: x["directUrl"]=direct
+   update_participation_link(x,html,x["url"])
    x["linkChecked"]=now.date().isoformat()
    x["answerChecked"]=now.date().isoformat()
    if answer: x.update(answer=answer,answerSource=x["url"],answerKind="published")
@@ -154,15 +265,15 @@ def verify_originals(items,old,now):
  robots_cache={}
  checked=0
  today=now.date().isoformat()
- for x in sorted(items,key=lambda x: prior.get(x.get("id"),{}).get("originalChecked","")):
-  u=x.get("directUrl")
-  if not u or x.get("instagram"): continue
+ for x in sorted(items,key=lambda x: (prior.get(x.get("id"),{}).get("participationSchema")==1,prior.get(x.get("id"),{}).get("originalChecked",""))):
+  u=x.get("directUrl") or x.get("url")
+  if not u or portal_url(u) or x.get("instagram"): continue
   q=urllib.parse.urlsplit(u)
   if q.scheme!="https" or not q.hostname or q.username or q.password: continue
   if q.hostname in ("gewinnspielchecker.de","www.12gewinn.de","12gewinn.de"): continue
   prev=prior.get(x.get("id"),{})
-  if prev.get("directUrl")==u and prev.get("originalChecked")==today:
-   for k in ("originalChecked","originalReview","originalVerified","answer","answerSource","answerKind","question"):
+  if (prev.get("directUrl") or prev.get("url"))==u and prev.get("originalChecked")==today and prev.get("participationSchema")==1:
+   for k in ("originalChecked","originalReview","originalVerified","participationSchema","participationIssue","answer","answerSource","answerKind","question"):
     if k in prev: x[k]=prev[k]
    if prev.get("originalVerified"): x["needsReview"]=False
    continue
@@ -177,6 +288,12 @@ def verify_originals(items,old,now):
    checked+=1
    page_attempted=True
    html=get(u); p=AnswerPage(); p.feed(html)
+   x["participationSchema"]=1
+   issue=page_participation(html,u,require_evidence=str(x.get("id","")).startswith(("orig-","niche-")))
+   if issue:
+    x["participationIssue"]=issue
+    time.sleep(1)
+    continue
    body=" ".join(" ".join(p.parts).split())
    deadline=explicit_deadline(body,now)
    if deadline and deadline<now.date():
@@ -184,7 +301,7 @@ def verify_originals(items,old,now):
    elif deadline and x.get("end") and deadline.isoformat()!=x["end"]:
     x["end"]=deadline.isoformat(); x["needsReview"]=True
    probe={**x}; assess_conditions(html,probe)
-   form=bool(re.search(r"<form\b",html,re.I))
+   form_page=ParticipationPage(); form_page.feed(html); form=participation_form(form_page)
    risk=bool(re.search(r"teilnahme (?:erfolgt )?ausschließlich (?:über|per) (?:whatsapp|instagram|facebook)|kostenpflichtige (?:sms|hotline)|kaufbeleg hochladen",body,re.I))
    x["originalChecked"]=today
    x["originalVerified"]=bool(form and not risk and not probe["needsReview"])
@@ -237,7 +354,10 @@ def daily_details(items,old,now):
    rp=urllib.robotparser.RobotFileParser(); rp.set_url(q.scheme+"://"+q.netloc+"/robots.txt")
    rp.parse(get(rp.url).splitlines())
    if not rp.can_fetch(AGENT,u): continue
-   p=AnswerPage(); p.feed(get(u))
+   html=get(u); issue=page_participation(html,u)
+   if issue:
+    x["participationIssue"]=issue; continue
+   p=AnswerPage(); p.feed(html)
    lines=[" ".join(v.split()) for v in "".join(p.parts).splitlines() if v.strip()]
    # Require the date and explicit prize/answer label on the same line.
    date=rf"(?:{now.day}\.\s*Dezember|0?{now.day}\.12\.{now.year}|{today})"
@@ -251,10 +371,13 @@ def daily_details(items,old,now):
  print("Daily pages checked:",checked,"dated prizes:",sum(bool(x.get("dailyPrize")) for x in candidates))
 
 FETCH_CACHE={}
+FETCH_FINAL_URL={}
 def get(u):
  if u in FETCH_CACHE: return FETCH_CACHE[u]
  req=urllib.request.Request(u,headers={"User-Agent":AGENT})
- with urllib.request.urlopen(req,timeout=25) as f: body=f.read(4000000).decode("utf-8","replace")
+ with urllib.request.urlopen(req,timeout=25) as f:
+  FETCH_FINAL_URL[u]=f.geturl()
+  body=f.read(4000000).decode("utf-8","replace")
  FETCH_CACHE[u]=body
  return body
 class Twelve(HTMLParser):
@@ -344,12 +467,7 @@ def enrich_twelve(items,now,old):
      key="organizer" if re.match(r"Veranstalter|Anbieter",line,re.I) else "prize"
      x.setdefault(key,m[1])
    if "Teilnahme ohne Newsletter-Abo, Pflicht-Follow, Kauf und Anmeldung" in body: x["review"]="Quelle meldet keine Kauf-, Newsletter-, Follow- oder Anmeldepflicht; Wohnsitz noch prüfen"
-   for href,label in p.links:
-    if not re.search(r"jetzt kostenlos teilnehmen|direkt zum veranstalter",label,re.I): continue
-    u=urllib.parse.urljoin(x["url"],href); q=urllib.parse.urlsplit(u)
-    if q.scheme=="https" and q.hostname and not q.username and not q.password and q.hostname not in ("www.12gewinn.de","12gewinn.de"): x["directUrl"]=u; break
-   direct=direct_link(html,x["url"])
-   if direct: x["directUrl"]=direct
+   update_participation_link(x,html,x["url"],extra=True)
    assess_conditions(html,x)
    a=extract_answer(html)
    if a: x.update(answer=a,answerSource=x["url"],answerKind="published")
@@ -463,6 +581,8 @@ def original_sources(now, discovered=()):
     try:
      metric["checked"]+=1
      time.sleep(1); html=get(u); p=AnswerPage(); p.feed(html); body=" ".join(" ".join(p.parts).split())
+     if page_participation(html,u,require_evidence=True):
+      metric["noParticipation"]=metric.get("noParticipation",0)+1; continue
      if re.search(r"leider zu spät|gewinnspiel ist abgelaufen|kaufbeleg hochladen|kostenpflichtige hotline|freunde markieren|beitrag teilen",body,re.I): continue
      end=explicit_deadline(body,now)
      if not end:
@@ -548,8 +668,7 @@ def enrich_extra(items, old, now):
     robots_cache[origin]=robot
    if not robots_cache[origin].can_fetch(AGENT,u): continue
    html=get(u)
-   link=direct_link(html,u)
-   if link: x["directUrl"]=link
+   update_participation_link(x,html,u)
    x["extraChecked"]=now.date().isoformat()
   except Exception as e:
    print("Extra detail unavailable",type(e).__name__)
@@ -614,7 +733,9 @@ def niche_search(now, old, health):
       if e.code!=404: raise
       robot.allow_all=True
      if not robot.can_fetch(AGENT,u): continue
-     p=AnswerPage(); p.feed(get(u)); body=" ".join(" ".join(p.parts).split())
+     html=get(u); p=AnswerPage(); p.feed(html); body=" ".join(" ".join(p.parts).split())
+     if page_participation(html,u,require_evidence=True):
+      rejected+=1; continue
     except Exception as e:
      print("Niche page unavailable:",type(e).__name__); continue
     end=explicit_deadline(body,now)
@@ -717,9 +838,11 @@ if __name__=="__main__":
  except Exception as e: health["Tavily"]=type(e).__name__
  manual=[x for x in manual if not x.get("id","").startswith("niche-") or niche_url(x.get("url",""))]
  manual=[x for x in manual if not x.get("excluded") and (not x.get("id","").startswith("orig-") or x.get("end","")>=now.date().isoformat())]
- combined=[x for x in manual+items if (not x.get("end") or x["end"]>=now.date().isoformat()) and not warning_title(x.get("title")) and not terms_link(x.get("url")) and (advent_active(now) or not seasonal(x))]
- for x in combined:
-  if terms_link(x.get("directUrl")): x.pop("directUrl",None)
+ combined=[x for x in manual+items if (not x.get("end") or x["end"]>=now.date().isoformat()) and not warning_title(x.get("title")) and (advent_active(now) or not seasonal(x))]
+ participation_blocks=current_participation_blocks(old,now)
+ before_participation=len(combined)
+ combined=filter_participation(combined,participation_blocks,now)
+ rejected_participation=before_participation-len(combined)
  for x in combined:
   if x.get("instagram") or re.search(r"instagram", " ".join(str(x.get(k,"")) for k in ("title","url","directUrl")),re.I):
    x.update(instagram=True,needsReview=True)
@@ -736,8 +859,8 @@ if __name__=="__main__":
    prior={x.get("id"):x for x in old["items"]}
    for x in combined:
     prev=prior.get(x.get("id"),{})
-    if x.get("directUrl") and prev.get("directUrl")==x.get("directUrl"):
-     for k in ("originalChecked","originalReview","originalVerified"):
+    if (x.get("directUrl") or x.get("url"))==(prev.get("directUrl") or prev.get("url")):
+     for k in ("originalChecked","originalReview","originalVerified","participationSchema","participationIssue"):
       if k in prev: x[k]=prev[k]
      if prev.get("originalVerified"): x["needsReview"]=False
  except Exception as e: health["originalVerification"]=type(e).__name__
@@ -747,8 +870,9 @@ if __name__=="__main__":
   for x in combined:
    if is_calendar(x) and x.get("dailyDate")!=now.date().isoformat():
     for k in ("answer","answerSource","answerKind","question","dailyPrize","dailyDate"): x.pop(k,None)
- for x in combined:
-  if terms_link(x.get("directUrl")): x.pop("directUrl",None)
+ before_participation=len(combined)
+ combined=filter_participation(combined,participation_blocks,now)
+ rejected_participation+=before_participation-len(combined)
  rejected_quality=sum(bool(x.get("qualityRejected")) for x in combined)
  combined=[x for x in combined if not x.get("qualityRejected") and (not x.get("end") or x["end"]>=now.date().isoformat())]
  for x in combined:
@@ -756,7 +880,7 @@ if __name__=="__main__":
    if x.get("url")==x["brokenDirectUrl"]: x["qualityRejected"]="Originalseite nicht mehr vorhanden"
    else: x.pop("directUrl",None)
  combined=[x for x in combined if not x.get("qualityRejected")]
- health["qualityControl"]=str(rejected_quality)+" bestätigte abgelaufene Treffer entfernt; Original-Links auf 404/410 geprüft"
+ health["qualityControl"]=str(rejected_quality)+" bestätigte abgelaufene Treffer entfernt; "+str(rejected_participation)+" ungeeignete Teilnahmeziele entfernt; Original-Links auf 404/410 geprüft"
  # Discover candidate organizer domains from already extracted original links.
  discovered={}
  for x in combined:
@@ -806,5 +930,5 @@ if __name__=="__main__":
  print("Source statistics:",json.dumps({"inventory":stats,"originalScan":SOURCE_RUN},ensure_ascii=False))
  if not combined: raise RuntimeError("Empty feed; previous file retained")
  tmp=path.with_suffix(".tmp")
- tmp.write_text(json.dumps({"updated":now.isoformat(),"items":combined,"sourceStats":stats,"originalScan":SOURCE_RUN,"health":health,"lastVerification":last_verify,"durationSeconds":round(time.monotonic()-started,1),"newCount":new_count,"candidateSources":dict(sorted(discovered.items(),key=lambda kv:-kv[1])[:100]),"sourcePerformance":performance,"researchHistory":history[-200:],"nicheBudget":old.get("nicheBudget",{})},ensure_ascii=False,indent=2),encoding="utf-8")
+ tmp.write_text(json.dumps({"updated":now.isoformat(),"items":combined,"sourceStats":stats,"originalScan":SOURCE_RUN,"health":health,"lastVerification":last_verify,"durationSeconds":round(time.monotonic()-started,1),"newCount":new_count,"candidateSources":dict(sorted(discovered.items(),key=lambda kv:-kv[1])[:100]),"sourcePerformance":performance,"researchHistory":history[-200:],"nicheBudget":old.get("nicheBudget",{}),"participationBlocks":participation_blocks},ensure_ascii=False,indent=2),encoding="utf-8")
  tmp.replace(path)
