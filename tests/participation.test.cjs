@@ -1,0 +1,41 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const vm=require('node:vm');
+const source=fs.readFileSync(require('node:path').join(__dirname,'..','index.html'),'utf8');
+const core=source.slice(source.indexOf('let readCache=null;'),source.indexOf('function celebrate()'));
+const quality=source.slice(source.indexOf('const advent='),source.indexOf('function deadlineText'));
+function instance(seed={}){
+ const storage=new Map(Object.entries(seed).map(([k,v])=>[k,JSON.stringify(v)]));
+ const sandbox={localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v)},URL,Intl,performance,setTimeout,queueMicrotask,document:{querySelector:()=>null}};
+ vm.createContext(sandbox);vm.runInContext(core+'\n'+quality,sandbox);return code=>vm.runInContext(code,sandbox);
+}
+test('legacy Lingener Sterntaler portal entry stays excluded even without direct link',()=>{
+ const run=instance();
+ assert.equal(run("participationUrl({id:'12g-68832',url:'https://12gewinn.de/gewinnspiel/68832'})"),'');
+ assert.equal(run("participationUrl({title:'Lingener Sterntaler 2026',end:'2026-12-30',url:'https://example.com/contest'})"),'');
+ assert.equal(run("participationUrl({title:'Lingener Sterntaler 2027',end:'2027-12-30',url:'https://example.com/contest'})"),'https://example.com/contest');
+});
+test('terms URL cannot silently fall back to a portal',()=>{
+ const run=instance();
+ assert.equal(run("participationUrl({id:'12g-42',url:'https://12gewinn.de/gewinnspiel/42',directUrl:'https://organizer.de/teilnahme%62edingungen'})"),'');
+ assert.equal(run("participationUrl({url:'https://organizer.de/teilnahme-bedingungen'})"),'');
+ assert.equal(run("participationUrl({url:'https://organizer.de/gewinnspiel',directUrl:'https://organizer.de/formular'})"),'https://organizer.de/formular');
+});
+test('server blocks stop archived links without changing user marks',()=>{
+ const archived={id:'a',title:'Gewinnspiel',url:'https://organizer.de/contest',end:'2099-12-31'};
+ const run=instance({'wr.archive':[archived],'wr.states':{a:'saved'},'wr.participationBlocks':{[archived.url]:{reason:'Redirect'}}});
+ assert.equal(run('status(all()[0])'),'saved');
+ assert.equal(run('participationUrl(all()[0])'),'');
+ assert.equal(run('available(all()[0])'),false);
+});
+test('merging duplicate records does not borrow a legal link',()=>{
+ const valid={id:'a',title:'Gewinnspiel',url:'https://organizer.de/contest',end:'2099-12-31'};
+ const invalid={...valid,id:'b',url:'https://12gewinn.de/gewinnspiel/42',directUrl:valid.url,participationIssue:'Redirect'};
+ const run=instance({'wr.archive':[valid,invalid],'wr.states':{b:'hidden'}});
+ assert.equal(run('all().length'),1);assert.equal(run('status(all()[0])'),'hidden');assert.equal(run('participationUrl(all()[0])'),valid.url);
+});
+test('session dock selects the participation link, not an answer source',()=>{
+ assert.ok(source.includes("a.querySelector('a.participation-link')"));
+ assert.ok(source.includes('class="participation-link"'));
+});
