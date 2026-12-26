@@ -167,3 +167,37 @@ test('question as paragraph before separate form receives its own answer card',{
   assert.equal(await p.locator('input:checked').count(),0);
  });
 });
+
+
+test('checkbox eligibility distinguishes knowledge questions from consent, preferences and multi-answer tasks',()=>{
+ const vm=require('node:vm');
+ const helpers=extract.slice(extract.indexOf('  function checkboxFactQuestion('),extract.indexOf('  function findBox('));
+ const run=question=>vm.runInNewContext(helpers+'\ncheckboxFactQuestion(question)',{question,questionLike:s=>s.includes('?')});
+ assert.equal(run('Aus welchem südamerikanischen Land kommt der Rapunzel Pekanus-Lieferant? *'),true);
+ assert.equal(run('5. In welchem Land liegt Lima?'),true);
+ assert.equal(run('Welche Angebote möchtest du erhalten?'),false);
+ assert.equal(run('Welche Cookies akzeptierst du?'),false);
+ assert.equal(run('Welche Antwort stimmt? Mehrere Antworten sind möglich.'),false);
+ assert.equal(run('Welche Produkte interessieren dich?'),false);
+ assert.equal(run('Welche Angaben treffen auf dich zu?'),false);
+});
+test('BioMarkt-style checkbox question is extracted and its answer displayed without touching consent or personal data',{skip:!canRunBrowser},async()=>{
+ await withPage(async p=>{
+  // Structure derived from BioMarkt's public form: a question paragraph and
+  // same-named checkboxes inside a dedicated group, plus private-data fields.
+  await p.setContent('<main><form><h2>Gewinnspielfrage</h2><div class="fieldWrapper"><div id="bio-quiz" class="checkboxGroup"><p>Aus welchem südamerikanischen Land kommt der Rapunzel Pekanus-Lieferant? *</p>'+['Bolivien','Paraguay','Peru'].map((a,i)=>'<label><input type="checkbox" name="quizgroup" value="PRIVATE_VALUE_'+i+'"><div tabindex="1"></div><span>'+a+'</span></label>').join('')+'</div></div><h2>Persönliche Angaben</h2><label>Vorname<input value="PRIVATE_NAME"></label><label>E-Mail<input type="email" value="private@example.org"></label><div><p>Welche Angebote möchtest du erhalten?</p><label><input type="checkbox" name="choice">Angebote</label><label><input type="checkbox" name="choice">Veranstaltungen</label></div><label><input type="checkbox" id="privacy" name="privacy">Teilnahmebedingungen akzeptieren</label></form></main>');
+  await p.addScriptTag({content:extract});await p.waitForFunction(()=>window.wrCompletion);
+  const state=JSON.parse(await p.locator('#winradar-quiz-state-v1').textContent());
+  assert.equal(state.questions.length,1);
+  assert.deepEqual(state.questions[0].options,['Bolivien','Paraguay','Peru']);
+  assert.match(state.questions[0].question,/Pekanus-Lieferant/);
+  const prompt=await p.evaluate(()=>window.wrCompletion);
+  assert.ok(!/PRIVATE_|private@example.org|Veranstaltungen|akzeptieren/.test(prompt));
+  const packet='WRQ1:'+state.nonce+':q1=3H:END';
+  await p.addScriptTag({content:overlay.replace('HIER_BASE64_VARIABLE_EINFUEGEN',Buffer.from(packet).toString('base64'))});
+  assert.equal(await p.locator('#bio-quiz [data-winradar-quiz-card] strong').innerText(),'Peru');
+  assert.equal(await p.locator('[data-winradar-quiz-card]').count(),1);
+  assert.equal(await p.locator('input:checked').count(),0);
+  assert.equal(await p.locator('input[type=email]').inputValue(),'private@example.org');
+ });
+});
