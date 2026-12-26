@@ -1,4 +1,4 @@
-/* WinRadar Quiz-Hilfe 6.25 – Schritt 1: öffentliche Quizfragen lesen.
+/* WinRadar Quiz-Hilfe 6.27 – Schritt 1: öffentliche Quizfragen lesen.
    Safari-Kurzbefehl: JavaScript auf Webseite ausführen (Safari-Webseite).
    Keine Formulare absenden, keine Eingabewerte lesen. */
 (async function () {
@@ -21,7 +21,7 @@
     const elements = Array.from(box.querySelectorAll('legend,label,h1,h2,h3,h4,h5,p,[data-question],.question-text,.question-title'));
     for (const el of elements) {
       // Choice labels and containers are not question text.
-      if (el.querySelector('input,select,textarea,button,[role="radio"]') || el.matches('label[for]') && el.htmlFor && box.ownerDocument.getElementById(el.htmlFor)?.matches('input[type="radio"]')) continue;
+      if (el.querySelector('input,select,textarea,button,[role="radio"]') || el.matches('label[for]') && el.htmlFor && box.ownerDocument.getElementById(el.htmlFor)?.matches('input[type="radio"],input[type="checkbox"]')) continue;
       const s = normalize(el.textContent);
       if (questionLike(s)) return s;
     }
@@ -50,9 +50,17 @@
   }
   function onlyQuizGroup(candidate,peers){
     if(!candidate||!peers.every(p=>candidate.contains(p)))return false;
-    const radios=Array.from(candidate.querySelectorAll('input[type="radio"],[role="radio"]'));
-    if(radios.length!==peers.length||radios.some(r=>!peers.includes(r)))return false;
-    return !candidate.querySelector('input:not([type="radio"]):not([type="hidden"]):not([type="button"]):not([type="submit"]),textarea,select');
+    const choices=Array.from(candidate.querySelectorAll('input[type="radio"],input[type="checkbox"],[role="radio"]'));
+    if(choices.length!==peers.length||choices.some(r=>!peers.includes(r)))return false;
+    return !candidate.querySelector('input:not([type="radio"]):not([type="checkbox"]):not([type="hidden"]):not([type="button"]):not([type="submit"]),textarea,select,[contenteditable="true"]');
+  }
+  // A checkbox group may be a knowledge question, but a consent/preferences
+  // group must never become part of a quiz prompt. The answer protocol
+  // supports one suggested option, not multiple simultaneous selections.
+  function checkboxFactQuestion(question) {
+    return questionLike(question) && /\?/.test(question) &&
+      /^(?:(?:\d{1,2}[.):]|(?:gewinnspiel|quiz|preis)?frage\s*\d{0,2}\s*[:.]?)\s*)?(?:aus welchem|in welchem|von welchem|an welchem|auf welchem|unter welchem|welch\w*|wie\b|was\b|wer\b|wo\b|woher\b|wohin\b|wann\b|womit\b|woraus\b|wieviel\w*|warum\b|wodurch\b)/i.test(question) &&
+      !/\b(?:möcht\w*|wünsch\w*|interessier\w*|bevorzug\w*|lieblings\w*|lieber|einverstanden|einwillig\w*|zustimm\w*|akzeptier\w*|erlaub\w*|abonnier\w*|kontaktier\w*|benachrichtig\w*|werbung|marketing|newsletter|cookies?|datenschutz|teilnahmebedingungen|captcha|passwort|persönliche angaben|mehrfachauswahl|mehrere antworten|alle (?:zutreffenden|richtigen|korrekten)|welche.*(?:trifft|treffen) auf (?:dich|sie|euch) zu)\b/i.test(question);
   }
   function findBox(el, peers) {
     let candidate = el.parentElement;
@@ -106,23 +114,28 @@
   }
   const questions = [], used = new Set(), articleContexts=new Map();
   for (const doc of documents) {
-    const inputs = Array.from(doc.querySelectorAll('input[type="radio"],[role="radio"]')).filter(e => !e.disabled && !e.closest('[data-winradar-quiz-card]'));
+    const inputs = Array.from(doc.querySelectorAll('input[type="radio"],input[type="checkbox"],[role="radio"]')).filter(e => !e.disabled && !e.closest('[data-winradar-quiz-card]'));
     const groups = new Map();
     for (const e of inputs) {
       const scope = e.matches('input') ? (e.closest('[role="radiogroup"],fieldset,.form-group,.quiz-question,.question') || e.form || doc) : e.closest('[role="radiogroup"],fieldset,.quiz-question,.question');
       const name = e.matches('input') ? e.getAttribute('name') : 'role-radio';
       if (!scope || !name) continue;
+      // Do not mix radios and checkboxes even if a site reuses a field name.
+      const key=(e.matches('input[type="checkbox"]')?'checkbox:':'radio:')+name;
       if (!groups.has(scope)) groups.set(scope, new Map());
       const map = groups.get(scope);
-      if (!map.has(name)) map.set(name, []);
-      map.get(name).push(e);
+      if (!map.has(key)) map.set(key, []);
+      map.get(key).push(e);
     }
     for (const map of groups.values()) for (const peers of map.values()) {
       if (questions.length >= 20 || peers.length < 2 || peers.length > 12) continue;
       const found = findBox(peers[0], peers);
       if (!found || used.has(found.box)) continue;
+      const isCheckbox=peers[0].matches('input[type="checkbox"]');
+      if(isCheckbox&&!checkboxFactQuestion(found.question))continue;
       const options = peers.map(e => labelText(e) || (e.matches('[role="radio"]') ? normalize(e.textContent) : ''));
       if (options.some(t => !t || t.length > 220) || new Set(options).size !== options.length) continue;
+      if(isCheckbox&&options.some(t=>/\b(?:ich stimme|ich akzeptiere|ich bin einverstanden|newsletter|datenschutz|teilnahmebedingungen|werbeeinwilligung|captcha)\b/i.test(t)))continue;
       if (options.some(t => /^\s*(?:ja|nein)\s*$/i.test(t)) && /möchten|einverstanden|erlauben|zustimmen|erhalten/i.test(found.question)) continue;
       const id = 'q'+(questions.length+1), marker = nonce+'-'+id;
       found.box.setAttribute(ATTR, marker);
@@ -203,3 +216,4 @@
   ].join('\n\n');
   completion(prompt);
 })().catch(function () { completion('WINRADAR_KEINE_FRAGEN: Die Webseite konnte nicht sicher gelesen werden.'); });
+
