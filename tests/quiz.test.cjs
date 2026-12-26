@@ -23,6 +23,46 @@ test('Base64 magic variable can contain wrapped lines without causing a script s
  const value=expanded.match(/const BASE64 = `([\s\S]*?)`;/)[1];
  assert.equal(value.replace(/\s/g,''),raw);
 });
+test('shortcut payload decodes without Web APIs, including UTF-16 and JSON wrappers',()=>{
+ const vm=require('node:vm');
+ const helpers=overlay.slice(overlay.indexOf('  function decodeResponse('),overlay.indexOf('  try {\n    try{state='));
+ const answer={token:'test-token',answers:[{id:'q1',choice:3,confidence:'unsicher',reason:'Grün – weiß, Größe 🏡'}]};
+ const json=JSON.stringify(answer);
+ const variants=[
+   Buffer.from(json,'utf8').toString('base64'),
+   Buffer.from('\ufeff'+json,'utf8').toString('base64'),
+   Buffer.from('\ufeff'+json,'utf16le').toString('base64'),
+   Buffer.from('\ufeff'+json,'utf16le').swap16().toString('base64'),
+   Buffer.from(json,'utf16le').toString('base64'),
+   Buffer.from('\x60\x60\x60json\n'+json+'\n\x60\x60\x60').toString('base64'),
+   Buffer.from(JSON.stringify(json)).toString('base64'),
+   Buffer.from('Antwort:\n'+json+'\nFertig.').toString('base64'),
+   Buffer.from(json).toString('base64url'),
+   Buffer.from(json).toString('base64').match(/.{1,76}/g).join('\r\n')
+ ];
+ for(const input of variants){
+   const actual=vm.runInNewContext(helpers+'\nparseResponse(decodeResponse(input))',{input});
+   assert.equal(JSON.stringify(actual),json);
+ }
+ assert.throws(()=>vm.runInNewContext(helpers+'\nparseResponse(decodeResponse(input))',{input:'HIER_BASE64_VARIABLE_EINFUEGEN'}),/Q1:/);
+ assert.throws(()=>vm.runInNewContext(helpers+'\nparseResponse(decodeResponse(input))',{input:'not base64!'}),/Q2:/);
+ assert.throws(()=>vm.runInNewContext(helpers+'\nparseResponse(decodeResponse(input))',{input:Buffer.from('{"token":').toString('base64')}),/Q4:/);
+});
+test('Homeplaza redirect evidence uses the explicit destination, not promotional links or tracking parameters',()=>{
+ const vm=require('node:vm');
+ const helpers=extract.slice(extract.indexOf('  function clueDestination('),extract.indexOf('  async function clue(q)'));
+ const anchor=(href,label,parentText)=>({getAttribute:()=>href,textContent:label,parentElement:{textContent:parentText,parentElement:null}});
+ const promo=anchor('https://www.example.org/angebot','Angebot entdecken','Angebot entdecken');
+ const destination='https://www.schanz.de/de-DE/produkte/schraegrollladen/studio-star/?utm_source=tracking';
+ const redirect=anchor(destination,destination,'Einen Augenblick bitte, Sie werden weitergeleitet. '+destination);
+ const base='https://www.homeplaza.de/publish/viewfull.cfm?objectid=example';
+ const run=(anchors,metas=[])=>vm.runInNewContext(helpers+'\nclueDestination(d,base)',{URL,base,normalize:s=>String(s||'').replace(/\s+/g,' ').trim(),d:{querySelectorAll:s=>s==='a[href]'?anchors:metas}});
+ assert.equal(run([promo,redirect]),'https://www.schanz.de/de-DE/produkte/schraegrollladen/studio-star/');
+ assert.equal(run([promo]),'');
+ assert.equal(run([anchor('https://www.example.org/login','https://www.example.org/login','Weiterleitung')]),'');
+ const refresh={getAttribute:n=>n==='http-equiv'?'refresh':'0; URL=https://www.example.org/garagen/reihengaragen?utm=abc'};
+ assert.equal(run([promo],[refresh]),'https://www.example.org/garagen/reihengaragen');
+});
 const fixture=()=>`<!doctype html><main><form>${Array.from({length:6},(_,i)=>`<div id="form-demo-page-${i+1}" ${i?'hidden':''}><div class="form-group"><label>${i+1}. Welche Option ist richtig?</label><ul><li><label><input type="radio" name="question_${i+1}_answer" value="PRIVATE_VALUE_${i}"> Option A ${i+1}</label></li><li><label><input type="radio" name="question_${i+1}_answer" value="SECRET_OTHER"> Option B ${i+1}</label></li></ul></div><p>Die Lösung finden Sie <a href="https://example.org/hint?session=PRIVATE_TOKEN">hier</a></p><button type="button">weiter</button></div>`).join('')}<label>Vorname<input value="PRIVATE_NAME"></label><label>E-Mail<input type="email" value="private@example.org"></label><fieldset><legend>Möchten Sie Newsletter erhalten?</legend><label><input type="radio" name="newsletter">Ja</label><label><input type="radio" name="newsletter">Nein</label></fieldset></form></main>`;
 async function withPage(fn){
  const browser=await chromium.launch({executablePath:browserPath, args:['--no-sandbox']});
