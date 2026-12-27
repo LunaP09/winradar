@@ -246,3 +246,44 @@ test('favorite providers and sorting survive IndexedDB fallback',async()=>{
  assert.equal(y.run("followHost({url:'https://gewinnspielchecker.de/a'})"),'');
  assert.equal(y.run("sortByMode({end:'2027-01-01'},{end:'2027-02-01'})")<0,true);
 });
+
+test('campaign groups preserve individual participation and hide new matching variants until undo',async()=>{
+ const prize='Tchibo Gutschein 100 Euro (Loungewear Stay Cosy)';
+ const make=(id,publisher,end='2027-01-18',title=prize)=>({id,title:title+' ('+publisher+')',url:'https://example.com/'+id,end});
+ const a=make('a','HÖRZU'),b=make('b','LandIDEE'),c=make('c','eatclub'),future=make('d','TVdirekt'),different=make('e','4P','2027-01-11'),other=make('f','4P','2027-01-18','Tchibo Gutschein 100 Euro (Wellness-Highlights)');
+ const x=instance({'wr.entries':[a,b,c,different,other]});
+ assert.equal(x.run('campaignVariants(all()[0]).length'),3);
+ assert.equal(x.run('collapseCampaignRows(all().map((x,i)=>({x,i})),campaignIndex(all())).length'),3);
+ await x.run("applyMark(0,'done')");
+ await x.run("applyMark(1,'groupHidden')");
+ assert.deepEqual(normalize(x.run('all().map(status)')),['done','hidden','hidden','open','open']);
+ x.run('entries.push('+JSON.stringify(future)+')');
+ assert.equal(x.run("status(all().find(x=>x.id==='d'))"),'hidden');
+ assert.ok(x.run("hiddenTime(all().find(x=>x.id==='d'))"));
+ const hide=x.run('actionMeta().history[0].id');
+ await x.run('undoAction('+JSON.stringify(hide)+')');
+ assert.deepEqual(normalize(x.run('all().map(status)')),['done','open','open','open','open','open']);
+ assert.equal(x.run("Object.values(read('wr.stats',{})).find(v=>v.title.includes('HÖRZU')).title"),a.title);
+});
+test('whole group restore is undoable, and existing independent hides are preserved by group hide',async()=>{
+ const title='Tchibo Gutschein 100 Euro (Loungewear Stay Cosy)';
+ const a={id:'a',title:title+' (HÖRZU)',url:'https://example.com/a',end:'2027-01-18'},b={...a,id:'b',title:title+' (LandIDEE)',url:'https://example.com/b'};
+ const x=instance({'wr.entries':[a,b]});
+ await x.run("applyMark(0,'hidden')");
+ await x.run("applyMark(1,'groupHidden')");
+ await x.run("undoAction(actionMeta().history[0].id)");
+ assert.deepEqual(normalize(x.run('all().map(status)')),['hidden','open']);
+ await x.run("applyMark(1,'groupHidden')");
+ await x.run("applyMark(0,'groupShown')");
+ assert.deepEqual(normalize(x.run('all().map(status)')),['open','open']);
+ await x.run("undoAction(actionMeta().history[0].id)");
+ assert.deepEqual(normalize(x.run('all().map(status)')),['hidden','hidden']);
+});
+test('campaign grouping is conservative and participation queue keeps variants adjacent',()=>{
+ const make=(id,title,end='2027-01-18')=>({id,title,url:'https://example.com/'+id,end});
+ const a=make('a','Tchibo Gutschein 100 Euro (Loungewear Stay Cosy) (4P)'),b=make('b','Tchibo Gutschein 100 Euro (Loungewear Stay Cosy) (eatclub)'),c=make('c','Tchibo Gutschein 100 Euro (Wellness-Highlights) (LandIDEE)'),d=make('d','Tchibo Gutschein 100 Euro (Loungewear Stay Cosy) (HÖRZU)','2027-01-19'),e=make('e','Tchibo Gutschein 100 Euro (Loungewear Stay Cosy) (40 €)');
+ const x=instance({'wr.entries':[a,c,d,e,b]});
+ assert.deepEqual(normalize(x.run("campaignQueueRows(all().map((x,i)=>({x,i}))).map(r=>r.x.id)")),['a','b','c','d','e']);
+ assert.equal(x.run("campaignInfo(all().find(x=>x.id==='e'))"),null);
+ assert.notEqual(x.run("campaignInfo(all().find(x=>x.id==='a')).key"),x.run("campaignInfo(all().find(x=>x.id==='d')).key"));
+});
