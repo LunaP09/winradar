@@ -1,4 +1,4 @@
-/* WinRadar Quiz-Hilfe 6.27 – Schritt 1: öffentliche Quizfragen lesen.
+/* WinRadar Quiz-Hilfe 6.31 – Schritt 1: öffentliche Quizfragen lesen.
    Safari-Kurzbefehl: JavaScript auf Webseite ausführen (Safari-Webseite).
    Keine Formulare absenden, keine Eingabewerte lesen. */
 (async function () {
@@ -86,11 +86,76 @@
     }
     return null;
   }
+  // Native single-choice dropdowns, e.g. dm. Use only a local, fact-based
+  // question and the published option labels; never read the selected value.
+  function dropdownFactQuestion(question) {
+    return checkboxFactQuestion(question) &&
+      !/\b(?:du|dein(?:e[rmns]?)?|euer(?:e[rmns]?)?|euch|ihr(?:e[rmns]?)?|sie)\s+(?:wohn\w*|leb\w*|arbeit\w*|heiß\w*|geb\w*|alt\b|kind\w*|adresse|geschlecht|alter|name|telefon\w*|e-mail\w*|konto\w*|land\b|nationalität|angebot\w*|daten\b|hast|haben|bist|sind)\b/i.test(question) &&
+      !/\b(?:wohnst|wohnort|wohnland|nationalität|staatsangehörigkeit|geschlecht|familienstand|anschrift|geburtsort|geburtsjahr|wie viele kinder|wie alt (?:ist|sind) (?:dein|ihr|euer)|wo (?:lebst|arbeitest)|welche sprache (?:sprichst|sprechen))\b/i.test(question);
+  }
+  function selectQuestionText(el) {
+    const clone = el.cloneNode(true);
+    clone.querySelectorAll('select,input,textarea,button,[role="combobox"],[data-winradar-quiz-card]').forEach(n=>n.remove());
+    return normalize(clone.textContent);
+  }
+  function findSelectQuestion(select) {
+    if(select.disabled||select.multiple||select.size>1||select.closest('nav,header,footer,[data-winradar-quiz-card]'))return null;
+    const metadata=[select.name,select.id].join(' ').replace(/([a-z])([A-Z])/g,'$1 $2').replace(/[^a-zäöüß0-9]+/gi,' ');
+    if(/\b(?:anrede|salutation|gender|geschlecht|country|land|nationality|birth|geburt|address|adresse|state|region|language|sprache|newsletter|consent|privacy|account|konto|profile|profil|payment|shipping|delivery|search|sort|filter|quantity|captcha)\b/i.test(metadata))return null;
+    if(select.autocomplete&&!/^(?:off|on)$/i.test(select.autocomplete))return null;
+    const labels=Array.from(select.labels||[]);
+    for(let box=select.parentElement,depth=0;box&&depth<7;box=box.parentElement,depth++){
+      if(box.matches('body,html,main,nav,header,footer'))break;
+      // Do not borrow a question from another control or the whole form.
+      const fields=Array.from(box.querySelectorAll('select,textarea,input:not([type="hidden"]):not([type="button"]):not([type="submit"]),[role="combobox"],[contenteditable="true"]'));
+      if(fields.length!==1||fields[0]!==select)break;
+      const candidates=labels.filter(l=>box.contains(l)).map(selectQuestionText);
+      const labelRefs=(select.getAttribute('aria-labelledby')||'').split(/\s+/).filter(Boolean).map(id=>select.ownerDocument.getElementById(id)).filter(e=>e&&box.contains(e));
+      if(labelRefs.length)candidates.push(normalize(labelRefs.map(selectQuestionText).join(' ')));
+      for(const e of box.querySelectorAll('legend,label,h1,h2,h3,h4,h5,h6,p,[data-question],.question-text,.question-title')){
+        if(e.matches('label[for]')&&e.htmlFor&&select.ownerDocument.getElementById(e.htmlFor)!==select)continue;
+        if(!e.contains(select)&&e.querySelector('input,select,textarea,button,[role="combobox"]'))continue;
+        candidates.push(selectQuestionText(e));
+      }
+      // A labelled question can also be a short plain-text sibling.
+      const optionsContainer=select.parentElement===box?select:select.parentElement;
+      for(let child=optionsContainer;child&&child!==box;child=child.parentElement){
+        const prev=child.previousElementSibling;
+        if(prev&&!prev.querySelector('input,textarea,select,button,form,[role="combobox"]'))candidates.push(selectQuestionText(prev));
+      }
+      const question=candidates.find(dropdownFactQuestion);
+      if(question&&normalize(box.textContent).includes(question)){
+        const options=Array.from(select.options).filter(o=>!o.disabled&&!o.hidden&&!o.closest('optgroup[disabled]')).map(o=>normalize(o.textContent)).filter(t=>t&&!/^(?:[-–—]+|bitte (?:auswählen|wählen)(?:\s*\.{3}|…)?|auswählen|auswahl treffen|select(?: an option)?|choose(?: an option)?)$/i.test(t));
+        if(options.length>=2&&options.length<=12&&options.every(t=>t.length<=220)&&new Set(options).size===options.length&&
+          !options.some(t=>/\b(?:ich stimme|ich akzeptiere|ich bin einverstanden|newsletter|datenschutz|teilnahmebedingungen|werbeeinwilligung|captcha)\b/i.test(t)))
+          return {box,question,options};
+        return null;
+      }
+      if(box.matches('form'))break;
+    }
+    return null;
+  }
   function publicArticleContext(box){
     // Known public editorial layout: Babyclub's text blocks immediately before
     // the contest. Do not collect user forms, comments, account pages or inputs.
     const loc=box.ownerDocument.defaultView?.location;
-    if(!loc||!/(^|\.)babyclub\.de$/i.test(loc.hostname)||!/^\/gewinnspiel\//i.test(loc.pathname))return '';
+    if(!loc)return '';
+    // dm publishes the relevant knowledge in paragraphs before the quiz.
+    // Only the known public editorial routes, before the actual participation
+    // form; exclude all inputs, account areas and user-generated content.
+    if(/(^|\.)dm\.de$/i.test(loc.hostname)&&/^\/(?:glueckskind\/gewinnspiele-und-produkttests|neu\/gewinnspiele)\//i.test(loc.pathname)){
+      const main=box.closest('main'), form=box.closest('form')||box;
+      if(!main)return '';
+      const parts=[];
+      for(const block of main.querySelectorAll('p')){
+        if(form.contains(block)||!(block.compareDocumentPosition(form)&4))continue;
+        if(block.closest('form,header,footer,nav,[contenteditable="true"],[role="dialog"]')||block.querySelector('input,textarea,select,button,[contenteditable="true"]'))continue;
+        const t=normalize(block.textContent);
+        if(t&&t.length<=2600)parts.push(t);
+      }
+      return parts.join('\n').slice(0,4000);
+    }
+    if(!/(^|\.)babyclub\.de$/i.test(loc.hostname)||!/^\/gewinnspiel\//i.test(loc.pathname))return '';
     const page=box.closest('#content .page');
     if(!page)return '';
     const parts=[];
@@ -141,6 +206,16 @@
       found.box.setAttribute(ATTR, marker);
       used.add(found.box);
       questions.push({id, marker, question:found.question, options, hint:safeHint(found.box)});
+      const article=publicArticleContext(found.box);if(article)articleContexts.set(id,article);
+    }
+    for(const select of doc.querySelectorAll('select')){
+      if(questions.length>=20)break;
+      const found=findSelectQuestion(select);
+      if(!found||used.has(found.box))continue;
+      const id='q'+(questions.length+1),marker=nonce+'-'+id;
+      found.box.setAttribute(ATTR,marker);
+      used.add(found.box);
+      questions.push({id,marker,question:found.question,options:found.options,hint:safeHint(found.box)});
       const article=publicArticleContext(found.box);if(article)articleContexts.set(id,article);
     }
   }

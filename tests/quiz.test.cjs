@@ -201,3 +201,48 @@ test('BioMarkt-style checkbox question is extracted and its answer displayed wit
   assert.equal(await p.locator('input[type=email]').inputValue(),'private@example.org');
  });
 });
+
+test('native dropdown detects tightly scoped public quiz and excludes personal, disabled and multi-select fields',()=>{
+ const vm=require('node:vm');
+ const helpers=extract.slice(extract.indexOf('  function checkboxFactQuestion('),extract.indexOf('  function publicArticleContext('));
+ const question='Wie lange gibt es die ORIGINAL Kinderhotels Europa schon?*';
+ const labels=[question];
+ const option=t=>({textContent:t,disabled:false,hidden:false,closest:()=>null});
+ const select={name:'quiz_answer',id:'quiz_answer',size:0,autocomplete:'',getAttribute:()=>null,closest:()=>null,options:[option('Bitte auswählen'),option('20 Jahre'),option('35 Jahre'),option('50 Jahre')],ownerDocument:{getElementById:()=>null}};
+ const label={cloneNode:()=>({textContent:labels[0],querySelectorAll:()=>[]})};
+ select.labels=[label];
+ const box={matches:()=>false,querySelectorAll:s=>s.startsWith('select,')?[select]:[],contains:e=>e===label,textContent:question+'Bitte auswählen20 Jahre35 Jahre50 Jahre'};
+ select.parentElement=box;
+ const run=()=>vm.runInNewContext(helpers+'\nfindSelectQuestion(select)',{select,normalize:s=>String(s||'').replace(/\s+/g,' ').trim(),questionLike:s=>s.includes('?')});
+ assert.deepEqual(JSON.parse(JSON.stringify(run().options)),['20 Jahre','35 Jahre','50 Jahre']);
+ select.disabled=true;assert.equal(run(),null);select.disabled=false;
+ select.multiple=true;assert.equal(run(),null);select.multiple=false;
+ select.name='shipping_country';assert.equal(run(),null);select.name='quiz_answer';
+ select.autocomplete='country';assert.equal(run(),null);select.autocomplete='';
+ labels[0]='In welchem Land wohnst du?';box.textContent=labels[0]+'20 Jahre35 Jahre50 Jahre';assert.equal(run(),null);
+ labels[0]='Welche Angebote möchtest du erhalten?';box.textContent=labels[0]+'20 Jahre35 Jahre50 Jahre';assert.equal(run(),null);
+ labels[0]=question;box.textContent=question+'20 Jahre35 Jahre50 Jahre';box.querySelectorAll=s=>s.startsWith('select,')?[select,{}]:[];assert.equal(run(),null);
+});
+test('dm article context only includes public paragraphs before form',()=>{
+ const vm=require('node:vm');
+ const helpers=extract.slice(extract.indexOf('  function publicArticleContext('),extract.indexOf('  const old = document.getElementById(STATE);'));
+ const block=(text,{before=true,privateForm=false,inside=false}={})=>({textContent:text,inside,compareDocumentPosition:()=>before?4:2,closest:()=>privateForm?{}:null,querySelector:()=>null});
+ const form={contains:e=>e.inside};
+ const main={querySelectorAll:()=>[block('Die Hotels gibt es seit mehr als 35 Jahren.'),block('PRIVATE', {privateForm:true}),block('INSIDE',{inside:true}),block('AFTER',{before:false})]};
+ const box={ownerDocument:{defaultView:{location:{hostname:'www.dm.de',pathname:'/glueckskind/gewinnspiele-und-produkttests/quiz'}}},closest:s=>s==='main'?main:form};
+ assert.equal(vm.runInNewContext(helpers+'\npublicArticleContext(box)',{box,normalize:s=>String(s||'').trim()}),'Die Hotels gibt es seit mehr als 35 Jahren.');
+});
+test('dm-style dropdown plus consent uses existing answer overlay without reading or changing the selected value',{skip:!canRunBrowser},async()=>{
+ await withPage(async p=>{
+  await p.setContent('<main><form><input type="hidden" value="PRIVATE_TOKEN"><div id="dm-quiz"><label for="quiz-dropdown">Wie lange gibt es die ORIGINAL Kinderhotels Europa schon?*</label><select id="quiz-dropdown" name="quiz_answer"><option value="PRIVATE_A">20 Jahre</option><option value="PRIVATE_B">35 Jahre</option><option value="PRIVATE_C">50 Jahre</option></select></div><label><input type="checkbox" name="terms">Teilnahmebedingungen gelesen</label><div><label for="country">In welchem Land wohnst du?</label><select id="country"><option>Deutschland</option><option>Österreich</option></select></div></form></main>');
+  await p.addScriptTag({content:extract});await p.waitForFunction(()=>window.wrCompletion);
+  const state=JSON.parse(await p.locator('#winradar-quiz-state-v1').textContent());
+  assert.equal(state.questions.length,1);assert.deepEqual(state.questions[0].options,['20 Jahre','35 Jahre','50 Jahre']);
+  assert.ok(!(await p.evaluate(()=>window.wrCompletion)).includes('PRIVATE_'));
+  const model='WRQ1:'+state.nonce+':q1=2H:END';
+  await p.addScriptTag({content:overlay.replace('HIER_BASE64_VARIABLE_EINFUEGEN',Buffer.from(model).toString('base64'))});
+  assert.equal(await p.locator('#dm-quiz [data-winradar-quiz-card] strong').innerText(),'35 Jahre');
+  assert.equal(await p.locator('#quiz-dropdown').inputValue(),'PRIVATE_A');
+  assert.equal(await p.locator('input:checked').count(),0);
+ });
+});
