@@ -56,7 +56,7 @@ test('observed matching redirect only, no guessed gateway or known bad destinati
  assert.equal(run("participationUrl({..."+entry+",directUrl:'https://organizer.example/form'})"),'https://organizer.example/form');
 });
 test('direct-only filter and one-tap session preference are present',()=>{
- assert.ok(source.includes("discoveryFilter==='direct'&&!!(directDestination(x)||mailInfo(x))"));
+ assert.ok(source.includes("filter==='direct'&&!!(directDestination(x)||mailInfo(x))"));
  assert.ok(source.includes('participationRank(b.x)-participationRank(a.x)'));
 });
 test('legacy contaminated metadata is hidden without changing marks or direct links',()=>{
@@ -105,8 +105,8 @@ test('mail metadata is accepted only from the same verified destination',()=>{
  assert.equal(run('mailInfo('+JSON.stringify(x)+').subject'),'Exakter Betreff');
  x.emailParticipation.source='https://different.example/contest';
  assert.equal(run('mailInfo('+JSON.stringify(x)+')'),null);
- assert.ok(run('participationActionHtml('+JSON.stringify(x)+',0,"open")').includes('E-Mail vorbereiten'));
- assert.ok(!run('participationActionHtml('+JSON.stringify(x)+',0,"done")').includes('E-Mail vorbereiten'));
+ assert.ok(run('manualMailActionHtml('+JSON.stringify(x)+',0,"open")').includes('E-Mail vorbereiten'));
+ assert.ok(!run('manualMailActionHtml('+JSON.stringify(x)+',0,"done")').includes('E-Mail vorbereiten'));
 });
 test('paste explicit instructions, never guess a subject or choose between addresses',()=>{
  const run=instance();
@@ -115,4 +115,23 @@ test('paste explicit instructions, never guess a subject or choose between addre
  assert.equal(got.to,'geniesserinnen@genussmaenner.de');assert.equal(got.subject,'Verlosung Koro Festive-Season-Geschenkbox');
  const uncertain=run('parseMailHint("Gewinnspiel: a@example.org oder b@example.org")');
  assert.equal(uncertain.to,'');assert.equal(uncertain.subject,'');assert.equal(uncertain.ambiguous,true);
+});
+
+test('overview stays quiet, with secondary helpers inside one card disclosure',()=>{
+ assert.ok(!source.includes('Teilnehmerzahl unbekannt'));
+ assert.ok(source.includes('Filter & Sortierung'));
+ assert.ok(source.includes('Details & weitere Aktionen'));
+ const helper=source.slice(source.indexOf('function cardMoreHtml'),source.indexOf('function renderWishes'));
+ for(const action of ['data-note','data-block','data-blockword','data-defer','data-report','data-s="duplicate"','cardExtras','manualMailActionHtml','featureCardHtml'])assert.ok(helper.includes(action),action);
+ const r=source.slice(source.indexOf('function render(){'),source.indexOf('const themeMedia'));
+ assert.ok(r.includes("participationActionHtml(x,i,target)+'<div class=\"actions\">"));
+ assert.ok(r.includes("cardMoreHtml(x,i,target)"));
+ assert.ok(!r.includes('data-tab="Instagram" class='));
+});
+test('value/effort uses an explicit valid value only, and keeps unknown last',()=>{
+ const run=instance();
+ assert.ok(run("valueEffort({prizeValue:'7.500 €'})")>run("valueEffort({prizeValue:'120 €'})"));
+ assert.equal(run("valueEffort({id:'12g-1',prizeValue:'7.500 €'})"),-1);
+ assert.equal(run("valueEffort({prizeValue:'bis zu 100 €'})"),-1);
+ assert.equal(run("valueEffort({})"),-1);
 });
