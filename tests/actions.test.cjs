@@ -6,12 +6,30 @@ const fs=require('node:fs');
 const path=require('node:path');
 const source=fs.readFileSync(path.join(__dirname,'..','index.html'),'utf8');
 const core=source.slice(source.indexOf('let readCache=null;'),source.indexOf('function celebrate()'));
-function instance(seed={}) {
-  const storage=new Map(Object.entries(seed).map(([k,v])=>[k,JSON.stringify(v)]));
-  const sandbox={localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v)},console:{warn(){}},alert:()=>{},confirm:()=>false,prompt:()=>null,document:{querySelector:()=>null,getElementById:()=>null},performance,URL,Intl,setTimeout,queueMicrotask};
+// Asynchronous transactional IndexedDB stub, with injectable failed commits.
+function fakeIndexedDB(database,options){
+  return {open(){
+    const req={result:{transaction(store,mode){
+      const writes=new Map(),tx={objectStore(){return {
+        get(key){return {result:structuredClone(database.get(key))}},
+        put(value,key){writes.set(key,structuredClone(value))}
+      }}};
+      // Individual reads complete before the transaction.
+      const orig=tx.objectStore;
+      tx.objectStore=()=>{const os=orig();const get=os.get;os.get=key=>{const q=get(key);queueMicrotask(()=>q.onsuccess?.());return q};return os};
+      setTimeout(()=>{if(mode==='readwrite'&&options.failDatabase){tx.onabort?.();return}for(const [k,v] of writes)database.set(k,v);tx.oncomplete?.()},0);
+      return tx;
+    }}};
+    queueMicrotask(()=>req.onsuccess?.());return req;
+  }}
+}
+function instance(seed={},options={}) {
+  const storage=options.storage||new Map(Object.entries(seed).map(([k,v])=>[k,JSON.stringify(v)])),alerts=[];
+  const sandbox={localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>{if(options.failKeys?.has(k))throw Error('QuotaExceededError');storage.set(k,v)},removeItem:k=>storage.delete(k)},console:{warn(){}},alert:m=>alerts.push(m),confirm:()=>false,prompt:()=>null,document:{querySelector:()=>null,getElementById:()=>null},performance,URL,Intl,setTimeout,queueMicrotask};
+  if(options.database)sandbox.indexedDB=fakeIndexedDB(options.database,options);
   vm.createContext(sandbox);
   vm.runInContext(core+'\nfunction render(){};function actionToast(){};function celebrate(){};',sandbox);
-  return {run:code=>vm.runInContext(code,sandbox),storage};
+  return {run:code=>vm.runInContext(code,sandbox),storage,alerts};
 }
 const item=(id,title='Gewinn '+id)=>({id,title,url:'https://example.com/'+id,end:'2099-12-31'});
 const normalize=v=>JSON.parse(JSON.stringify(v));
@@ -52,4 +70,55 @@ test('legacy aliases gain no made-up timestamp; new alias inherits original acti
 });
 test('last 20 actions only, timestamps survive history eviction, old backups accepted',async()=>{
   const x=instance({'wr.entries':Array.from({length:25},(_,i)=>item('a'+i))});for(let i=0;i<25;i++)await x.run(`applyMark(${i},'hidden')`);assert.equal(x.run('actionMeta().history.length'),20);assert.ok(x.run('hiddenTime(all()[0])'));assert.deepEqual(normalize(x.run('validActionMeta(undefined)')),{stamps:{},history:[]});assert.equal(x.run('validActionMeta(actionMeta()).history.length'),20);
+});
+
+
+test('storage quota: committed database fallback restores marks, timestamps and undo after restart',async()=>{
+  for(const keys of [['wr.actionMeta'],['wr.actionMeta','wr.states','wr.stats','wr.lastSwipe']]){
+    const database=new Map(),failKeys=new Set(keys),old=item('old'),a=item('a');
+    const x=instance({'wr.entries':[old,a],'wr.states':{old:'hidden'}},{database,failKeys});
+    await x.run('restoreState()');
+    await x.run("applyMark(all().findIndex(x=>x.id==='a'),'hidden')");
+    assert.deepEqual(x.alerts,[]);
+    const id=x.run('actionMeta().history[0].id'),at=x.run('hiddenTime(all().find(x=>x.id==="a"))');
+    assert.ok(Date.parse(at));assert.equal(database.get('actionMeta').meta.history[0].id,id);
+    const y=instance({}, {storage:x.storage,database,failKeys});
+    await y.run('restoreState()');
+    assert.equal(y.run("status(all().find(x=>x.id==='a'))"),'hidden');
+    assert.equal(y.run("hiddenTime(all().find(x=>x.id==='a'))"),at);
+    assert.equal(y.run("hiddenTime(all().find(x=>x.id==='old'))"),'');
+    await y.run('undoAction(actionMeta().history[0].id)');
+    assert.deepEqual(y.alerts,[]);
+    const z=instance({}, {storage:x.storage,database,failKeys});await z.run('restoreState()');
+    assert.equal(z.run("status(all().find(x=>x.id==='a'))"),'open');
+    assert.equal(z.run("status(all().find(x=>x.id==='old'))"),'hidden');
+    assert.ok(z.run('actionMeta().history[0].undoneAt'));
+  }
+});
+test('archive migration only removes local copy after database commit; restart retains old entries',async()=>{
+  for(const failDatabase of [false,true]){
+    const database=new Map(),old=item('old'),archive=[old,item('other')];
+    const x=instance({'wr.archive':archive,'wr.states':{old:'hidden'}},{database,failDatabase});
+    await x.run('restoreState()');
+    assert.equal(x.storage.has('wr.archive'),failDatabase);
+    assert.deepEqual(normalize(x.run("read('wr.archive',[])")),archive);
+    if(!failDatabase)assert.deepEqual(database.get('archive'),archive);
+    const y=instance({}, {storage:x.storage,database,failDatabase});await y.run('restoreState()');
+    assert.deepEqual(normalize(y.run("read('wr.archive',[])")),archive);
+    assert.equal(y.run("status(all().find(x=>x.id==='old'))"),'hidden');
+  }
+});
+test('if both stores fail, warn truthfully and retain data for export in memory',async()=>{
+  const x=instance({'wr.entries':[item('a')]},{database:new Map(),failDatabase:true,failKeys:new Set(['wr.states','wr.actionMeta'])});
+  await x.run("applyMark(0,'hidden')");
+  assert.equal(x.alerts.length,1);assert.match(x.alerts[0],/Datensicherung exportieren/);
+  assert.equal(x.run('status(all()[0])'),'hidden');assert.equal(x.run('actionMeta().history.length'),1);
+});
+test('a later successful local write is not overwritten by an older database fallback',async()=>{
+  const database=new Map(),failKeys=new Set(['wr.states','wr.actionMeta']),a=item('a'),old=item('old');
+  const x=instance({'wr.entries':[a,old],'wr.states':{old:'hidden'}},{database,failKeys});
+  await x.run("applyMark(0,'hidden')");
+  x.storage.set('wr.states',JSON.stringify({old:'hidden',a:'saved'}));
+  const y=instance({}, {storage:x.storage,database,failKeys});await y.run('restoreState()');
+  assert.equal(y.run('states.a'),'saved');assert.equal(y.run('states.old'),'hidden');
 });
