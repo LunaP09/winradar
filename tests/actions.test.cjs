@@ -160,3 +160,33 @@ test('new preferences and imported local entries survive quota fallback',async()
   assert.equal(y.run("all()[0].title"),'Test');
   assert.equal(y.run("repeatRule(all()[0])"),'calendarWeek');
 });
+test('a newly recognized weekly rule respects a real earlier participation in the current week',()=>{
+  const x=instance({'wr.entries':[item('a')],'wr.repeatRules':{a:'calendarWeek'},'wr.states':{a:'done'}});
+  const dates=x.run('repeatDays(all()[0])');
+  if(!dates.length)return;
+  x.run("save('wr.stats',{a:{date:repeatDays(all()[0])[0],title:'A'}})");
+  assert.equal(x.run("status(all()[0])"),'done');
+});
+test('original facts on a homepage can label the contest without mixing domains',()=>{
+  const a={...item('a'),url:'https://example.com/',qualityFacts:{schema:1,source:'https://example.com/',checkedAt:'2026-12-27T12:00:00Z',facts:{purchase:{value:false,quote:'Ohne Kaufpflicht'}}}};
+  const x=instance({'wr.entries':[a]});
+  assert.equal(x.run("fact(all()[0],'purchase')"),false);
+  assert.equal(x.run("fact({...all()[0],url:'https://other.example/'},'purchase')"),undefined);
+});
+test('mail recognition distinguishes confirmation receipt from required confirmation and flags payment risk',()=>{
+  const view=source.slice(source.indexOf('function mailClassify('),source.indexOf('function mailMatches('));
+  const box=vm.createContext({});vm.runInContext(view,box);
+  assert.equal(vm.runInContext("mailClassify('Teilnahmebestätigung','Danke für deine Teilnahme.').kind",box),'Teilnahmebestätigung');
+  assert.equal(vm.runInContext("mailClassify('Bitte bestätigen Sie Ihre E-Mail','').kind",box),'Bestätigung prüfen');
+  assert.equal(vm.runInContext("mailClassify('Herzlichen Glückwunsch, du hast gewonnen','Bitte Versandkosten überweisen').risk",box),true);
+  assert.equal(vm.runInContext("mailClassify('Leider haben Sie nicht gewonnen','').kind",box),'Absage');
+});
+test('import shortcut transports only a cleaned URL, title and explicit date',()=>{
+  const view=source.slice(source.indexOf('const shareShortcutCode='),source.indexOf('function renderAdd('));
+  const box=vm.createContext({});vm.runInContext(view,box);
+  const code=vm.runInContext('shareShortcutCode',box);
+  let result='';
+  vm.runInNewContext(code,{URL,location:{href:'https://example.org/a?utm_source=x&token=secret'},document:{querySelector:()=>({innerText:'Test-Verlosung'}),body:{innerText:'Teilnahmeschluss ist der 07.01.2027. Vorname: Test'}},completion:v=>result=v});
+  const p=JSON.parse(decodeURIComponent(result.split('#add=')[1]));
+  assert.equal(p.url,'https://example.org/a');assert.equal(p.title,'Test-Verlosung');assert.equal(p.end,'2027-01-07');assert.ok(!result.includes('secret'));assert.ok(!result.includes('Vorname'));
+});
