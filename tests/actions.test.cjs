@@ -122,3 +122,41 @@ test('a later successful local write is not overwritten by an older database fal
   const y=instance({}, {storage:x.storage,database,failKeys});await y.run('restoreState()');
   assert.equal(y.run('states.a'),'saved');assert.equal(y.run('states.old'),'hidden');
 });
+
+test('recurring 24-hour participation uses real entry time, not a later win time',()=>{
+  const a=item('a');
+  const x=instance({'wr.entries':[a],'wr.repeatRules':{a:'rolling24'}});
+  x.run("var previousDay=offsetDay(day(),-1);var k='a|'+previousDay;states[k]='won';save('wr.stats',{[k]:{date:previousDay,enteredAt:new Date(Date.now()-3600000).toISOString(),won:true}});save('wr.actionMeta',{stamps:{[k]:{at:new Date().toISOString(),state:'won',id:'win'}},history:[]})");
+  assert.equal(x.run("status(all()[0])"),'won');
+  assert.equal(x.run("Math.round((nextRepeatInfo(all()[0]).at-Date.now())/3600000)"),23);
+  x.run("save('wr.stats',{[k]:{date:previousDay,won:true,enteredAt:new Date(Date.now()-90000000).toISOString()}})");
+  assert.equal(x.run("status(all()[0])"),'open');
+});
+test('older recurring entries without an exact time are not given fake timestamps',()=>{
+  const x=instance({'wr.entries':[item('a')],'wr.repeatRules':{a:'rolling24'}});
+  x.run("states['a|'+offsetDay(day(),-1)]='done'");
+  assert.equal(x.run('status(all()[0])'),'done');
+  assert.equal(x.run('nextRepeatInfo(all()[0]).text'),'Letzte genaue Uhrzeit unbekannt');
+  assert.equal(x.run('Object.keys(actionMeta().stamps).length'),0);
+});
+test('verified facts are bound to their own original; unknown cannot pass strict filters',()=>{
+  const a={...item('a','Katzen Zubehör'),qualityFacts:{schema:1,source:'https://example.com/a',checkedAt:'2026-12-27T12:00:00Z',method:'form',facts:{purchase:{value:false,quote:'Ohne Kaufpflicht'},frequency:{value:'calendarWeek',quote:'Einmal pro Kalenderwoche'}}}};
+  const x=instance({'wr.entries':[a],'wr.wishes':['Tierbedarf','Katzen']});
+  assert.equal(x.run("repeatRule(all()[0])"),'calendarWeek');
+  assert.equal(x.run("filterParticipationPrefs(all()[0],{purchase:true})"),true);
+  assert.equal(x.run("filterParticipationPrefs({...all()[0],url:'https://other.example/b'},{purchase:true})"),false);
+  assert.ok(x.run("wishMatches(all()[0]).length")>0);
+  assert.ok(x.run("timedQueue([{x:all()[0]}],5).length")===1);
+});
+test('new preferences and imported local entries survive quota fallback',async()=>{
+  const database=new Map(),failKeys=new Set(['wr.wishes','wr.entries','wr.repeatRules']);
+  const x=instance({}, {database,failKeys});
+  await x.run("saveFeature('wr.wishes',['Saugroboter'])");
+  await x.run("entries=[{id:'a',url:'https://example.com/a',title:'Test'}];saveFeature('wr.entries',entries)");
+  await x.run("saveFeature('wr.repeatRules',{a:'calendarWeek'})");
+  const y=instance({}, {storage:x.storage,database,failKeys});
+  await y.run('restoreState()');
+  assert.deepEqual(normalize(y.run("wishWords()")),['Saugroboter']);
+  assert.equal(y.run("all()[0].title"),'Test');
+  assert.equal(y.run("repeatRule(all()[0])"),'calendarWeek');
+});

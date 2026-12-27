@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '17 * * * *'
   workflow_dispatch:
+    inputs:
+      search_query:
+        description: 'Optional: Produkt oder Marke für gezielte Gewinnspiel-Recherche'
+        required: false
+        type: string
 permissions:
   contents: write
 concurrency:
@@ -16,6 +21,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Validate research code
         run: |
+          node --test tests/*.cjs
           python3 -m py_compile research.py
           python3 -m unittest discover -s tests -p 'test_*.py'
           python3 - <<'PY'
@@ -35,6 +41,7 @@ jobs:
       - run: python3 research.py
         env:
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          WINRADAR_SEARCH_QUERY: ${{ inputs.search_query }}
       - run: |
           git config user.name "WinRadar Research"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -68,3 +75,4 @@ jobs:
           name: source-debug
           path: source-debug.html
           retention-days: 1
+

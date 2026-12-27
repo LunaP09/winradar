@@ -406,6 +406,50 @@ def quiz_details(html,x):
   result=a+b if m[2]=="+" else a*b if m[2] in ("×","*") else a-b
   x.update(answer=str(result),answerKind="suggestion",answerSource=x.get("directUrl") or x["url"])
  
+# Evidence is only extracted from the fetched original, not from search snippets
+# or unrelated portal cards. Unknown/conflicting values are intentionally absent.
+def participation_facts(html,source,now):
+ if not source or portal_url(source) or terms_link(source) or terms_link(FETCH_FINAL_URL.get(source,source)): return None
+ p=AnswerPage(); p.feed(html)
+ body=" ".join(" ".join(p.parts).split())
+ page=ParticipationPage(); page.feed(html)
+ evidence={}
+ def record(key,value,pattern):
+  match=re.search(pattern,body,re.I)
+  if match:
+   if key in evidence and evidence[key]["value"]!=value: evidence[key]={"value":None}
+   elif key not in evidence: evidence[key]={"value":value,"quote":match.group(0)[:200]}
+ # Explicit conditions only; avoid generic footer text, optional subscriptions and login links.
+ for key,yes,no in (
+  ("purchase",r"(?:Teilnahme (?:ist )?nur (?:mit|nach) (?:einem )?Kauf|für die Teilnahme (?:ist )?(?:ein )?Kauf erforderlich|(?<!keine )Kaufpflicht besteht|Kaufbeleg hochladen)",r"(?:kein Kauf erforderlich|keine Kaufpflicht besteht|ohne Kaufpflicht|Teilnahme ohne Kauf|Teilnahme (?:ist )?nicht an (?:einen )?Kauf gebunden)"),
+  ("newsletter",r"(?:Teilnahme (?:ist )?nur (?:mit|bei) (?:einem )?Newsletter(?:-Abo)?|(?<!kein )Newsletter(?:-Abo)? (?:ist )?(?:Teilnahmevoraussetzung|verpflichtend|erforderlich)|für die Teilnahme (?:musst du|müssen Sie) (?:den |unseren )?Newsletter abonnieren)",r"(?:kein Newsletter(?:-Abo)? erforderlich|Newsletter(?:-Abo)? (?:ist )?(?:freiwillig|optional|nicht erforderlich)|Teilnahme ohne Newsletter)"),
+  ("account",r"(?:Teilnahme (?:ist )?nur (?:mit|für) (?:einem )?(?:Kundenkonto|registrierte[nr]? (?:Nutzer|Kunden))|(?<!kein )(?<!keine )(?:Kundenkonto|Registrierung) (?:ist )?(?:Teilnahmevoraussetzung|erforderlich)|für die Teilnahme (?:musst du|müssen Sie) (?:dich |sich )?registrieren)",r"(?:kein Kundenkonto erforderlich|keine Registrierung erforderlich|Teilnahme ohne (?:Registrierung|Kundenkonto)|Registrierung (?:ist )?nicht erforderlich)"),
+  ("desktop",r"(?:Teilnahme (?:ist )?nur (?:am|auf dem|über einen) (?:Desktop|PC|Computer)|Gewinnspiel (?:ist )?nur (?:am|auf dem) (?:Desktop|PC|Computer) (?:nutzbar|verfügbar|möglich))",r"(?:Teilnahme (?:auch )?(?:per|mit dem|am) Smartphone möglich|Teilnahme (?:auch )?mobil möglich)"),
+ ):
+  record(key,True,yes); record(key,False,no)
+ record("germany",True,r"(?:Wohnsitz (?:in|innerhalb) (?:der Bundesrepublik )?Deutschland|Teilnahmeberechtigt sind[^.!?]{0,80}(?:in Deutschland wohnhaft|aus Deutschland))")
+ record("germany",False,r"(?:Teilnahme (?:ist )?nur (?:aus|in) (?:Österreich|der Schweiz) möglich|Teilnahmeberechtigt sind ausschließlich Personen mit Wohnsitz in (?:Österreich|der Schweiz))")
+ for value,pattern in (
+  ("calendarDay",r"(?:einmal|1\s*mal)\s+(?:pro (?:Kalender)?tag|täglich)|(?:Teilnahme|mitmachen)\s+(?:ist\s+)?(?:einmal\s+)?täglich\s+möglich"),
+  ("rolling24",r"(?:einmal|erneut|wieder)\s+(?:alle|nach|je)\s*24\s*Stunden|(?:alle|nach)\s+24\s*Stunden\s+(?:erneut\s+)?(?:teilnehmen|mitmachen)|(?:eine Teilnahme|1 Teilnahme)\s+pro\s+24\s*Stunden"),
+  ("calendarWeek",r"(?:einmal|eine Teilnahme|1 Teilnahme)\s+pro\s+Kalenderwoche"),
+  ("rolling7",r"(?:einmal|erneut|wieder)\s+(?:alle|nach)\s+(?:7|sieben)\s+Tagen?"),
+  ("calendarMonth",r"(?:einmal|eine Teilnahme|1 Teilnahme)\s+pro\s+Kalendermonat"),
+  ("once",r"(?:pro Person|je Person)\s+(?:ist\s+)?(?:nur\s+)?(?:eine Teilnahme|eine einmalige Teilnahme)\s+(?:erlaubt|möglich|zulässig)|(?:Teilnahme|mitmachen)\s+(?:ist\s+)?nur einmal\s+(?:möglich|erlaubt|zulässig)"),
+ ): record("frequency",value,pattern)
+ m=re.search(r"\b(\d{1,4})\s+(?:Gewinner(?:innen)?|Preise)\s+(?:werden (?:ausgelost|verlost)|zu gewinnen|gewinnen)\b|\b(?:wir verlosen|es gibt)\s+(\d{1,4})\s+(?:Preise|Gewinne)\b",body,re.I)
+ if m:
+  n=int(m[1] or m[2])
+  if n>0: evidence["prizes"]={"value":n,"quote":m[0][:200]}
+ m=re.search(r"\b(\d{1,2}|zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn)\s+(?:Gewinnspiel[- ]?|Quiz[- ]?|Preis[- ]?)?Fragen\s+(?:richtig\s+)?beantworten\b",body,re.I)
+ if m:
+  n=int(m[1]) if m[1].isdigit() else {"zwei":2,"drei":3,"vier":4,"fünf":5,"sechs":6,"sieben":7,"acht":8,"neun":9,"zehn":10}[m[1].lower()]
+  if 0<n<=50: evidence["questions"]={"value":n,"quote":m[0][:200]}
+ record("regional",True,r"(?:Teilnahmeberechtigt sind ausschließlich Personen mit Wohnsitz in (?:Augsburg|Schwaben|Bayern)|Gewinn (?:muss|ist) (?:in|vor Ort in) [A-Za-zÄÖÜäöüß -]{2,50} (?:abgeholt werden|abzuholen)|nur Selbstabholung)")
+ method="email" if extract_email_participation(html,source) else "form" if participation_form(page) else "unknown"
+ deadline=explicit_deadline(body,now)
+ return {"schema":1,"source":source,"checkedAt":now.isoformat(),"method":method,"deadline":deadline.isoformat() if deadline else "", "facts":{k:v for k,v in evidence.items() if v.get("value") is not None}}
+
 def verify_originals(items,old,now):
  import time
  prior={x.get("id"):x for x in old}
@@ -419,11 +463,13 @@ def verify_originals(items,old,now):
   if q.scheme!="https" or not q.hostname or q.username or q.password: continue
   if q.hostname in ("gewinnspielchecker.de","www.12gewinn.de","12gewinn.de"): continue
   prev=prior.get(x.get("id"),{})
+  if (prev.get("directUrl") or prev.get("url"))==u and isinstance(prev.get("qualityFacts"),dict) and prev["qualityFacts"].get("source")==u and "qualityFacts" not in x:
+   x["qualityFacts"]=prev["qualityFacts"]
   if (prev.get("directUrl") or prev.get("url"))==u and isinstance(prev.get("emailParticipation"),dict) and prev["emailParticipation"].get("source")==u:
    x["emailParticipation"]=prev["emailParticipation"]
    if prev.get("emailSchema")==1:x["emailSchema"]=1
-  if (prev.get("directUrl") or prev.get("url"))==u and prev.get("originalChecked")==today and prev.get("participationSchema")==1 and prev.get("emailSchema")==1:
-   for k in ("originalChecked","originalReview","originalVerified","participationSchema","participationIssue","answer","answerSource","answerKind","question","emailParticipation","emailSchema"):
+  if (prev.get("directUrl") or prev.get("url"))==u and prev.get("originalChecked")==today and prev.get("participationSchema")==1 and prev.get("emailSchema")==1 and isinstance(prev.get("qualityFacts"),dict):
+   for k in ("qualityFacts","originalChecked","originalReview","originalVerified","participationSchema","participationIssue","answer","answerSource","answerKind","question","emailParticipation","emailSchema"):
     if k in prev: x[k]=prev[k]
    if prev.get("originalVerified"): x["needsReview"]=False
    continue
@@ -446,6 +492,8 @@ def verify_originals(items,old,now):
     time.sleep(1)
     continue
    body=" ".join(" ".join(p.parts).split())
+   facts=participation_facts(html,u,now)
+   if facts: x["qualityFacts"]=facts
    deadline=explicit_deadline(body,now)
    if deadline and deadline<now.date():
     x["qualityRejected"]="Originalseite: Teilnahmefrist abgelaufen"
@@ -455,16 +503,19 @@ def verify_originals(items,old,now):
    form_page=ParticipationPage(); form_page.feed(html); form=participation_form(form_page)
    risk=bool(re.search(r"teilnahme (?:erfolgt )?ausschließlich (?:über|per) (?:whatsapp|instagram|facebook)|kostenpflichtige (?:sms|hotline)|kaufbeleg hochladen",body,re.I))
    x["originalChecked"]=today
-   x["originalVerified"]=bool(form and not risk and not probe["needsReview"])
+   x["originalVerified"]=bool((form or x.get("emailParticipation")) and not risk and not probe["needsReview"])
    x["originalReview"]="Originalseite geprüft; Bedingungen vollständig bestätigt" if x["originalVerified"] else "Originalseite geprüft; Bedingungen noch offen"
    if x["originalVerified"]: x["needsReview"]=False
-   elif risk: x["needsReview"]=True
+   elif risk or not (form or x.get("emailParticipation")):
+    x["needsReview"]=True
+    if not risk: x["originalReview"]="Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
    a=extract_answer(html)
    if a: x.update(answer=a,answerSource=u,answerKind="published")
    quiz_details(html,x)
   except Exception as e:
    if isinstance(e,urllib.error.HTTPError) and e.code in (404,410) and page_attempted:
     x["brokenDirectUrl"]=u
+   x.pop("qualityFacts",None)
    x["originalReview"]="Originalseite derzeit nicht erreichbar oder nicht prüfbar"
    x["needsReview"]=True
    x["originalVerified"]=False
@@ -818,6 +869,8 @@ def original_sources(now, discovered=()):
      if re.search(r"teilnahme (?:erfolgt )?ausschließlich (?:über|per) (?:whatsapp|instagram)|live im radio mitspielen",body,re.I): continue
      x=dict(id="orig-"+hashlib.sha256(u.encode()).hexdigest()[:20],title=title,url=u,directUrl=u,organizer=organizer,end=end.isoformat(),daily=False,source=source,needsReview=True,review="Originalquelle: Teilnahmebedingungen prüfen")
      update_email_participation(x,html,u)
+     facts=participation_facts(html,u,now)
+     if facts:x["qualityFacts"]=facts
      a=extract_answer(html)
      if a: x.update(answer=a,answerSource=u,answerKind="published")
      out.append(x); metric["accepted"]+=1
@@ -903,10 +956,10 @@ NICHE_BLOCKED=("gewinnspielchecker.de","12gewinn.de","gewinnhai.de","gewinnspiel
 def niche_url(u):
  try:
   q=urllib.parse.urlsplit(u); host=q.hostname or ""
-  return q.scheme=="https" and bool(host) and not q.username and not q.password and not any(host==d or host.endswith("."+d) for d in NICHE_BLOCKED)
+  return q.scheme=="https" and bool(re.fullmatch(r"[a-z0-9.-]+\.[a-z]{2,63}",host,re.I)) and q.port in (None,443) and not q.username and not q.password and not any(host==d or host.endswith("."+d) for d in NICHE_BLOCKED)
  except ValueError: return False
 
-def niche_search(now, old, health):
+def niche_search(now, old, health, targeted=""):
  import os, hashlib
  key=os.environ.get("TAVILY_API_KEY")
  if not key:
@@ -917,8 +970,10 @@ def niche_search(now, old, health):
  if budget.get("month")!=month: budget={"month":month,"used":0}
  old["nicheBudget"]=budget
  slot=now.strftime("%Y-%m-%d")+"-"+str(now.hour//8)
- if budget.get("slot")==slot or budget.get("used",0)>=900: return []
- budget["slot"]=slot
+ if budget.get("used",0)>=900:
+  health["Tavily"]="Monatsbudget ausgeschöpft"; return []
+ if not targeted and budget.get("slot")==slot:return []
+ if not targeted:budget["slot"]=slot
  queries=[
   '"wir verlosen" "Teilnahmeschluss" Augsburg Schwaben',
   '"zu gewinnen" "Einsendeschluss" Manufaktur Onlineshop',
@@ -929,15 +984,25 @@ def niche_search(now, old, health):
   '"unter allen Einsendungen" "Gewinnspiel" E-Mail',
   '"wir verlosen" "Einsendeschluss" Verlag',
   '"Gewinnspiel" "Teilnahmeschluss" Lokalradio Bayern',
-  '"Gewinnspiel" "Selbstabholung" "Teilnahmeschluss"']
+  '"Gewinnspiel" "Selbstabholung" "Teilnahmeschluss"',
+  '"Gewinnspiel" "Teilnahmeschluss" Katzenmagazin Tierbedarf',
+  '"wir verlosen" "Einsendeschluss" Heimtier Fachmagazin',
+  '"Gewinnspiel" "Einsendeschluss" Fachzeitschrift Verband',
+  '"Gewinnspiel" "Einsendeschluss" Augsburg Verein Stadtteil',
+  '"verlosen" "Teilnahmeschluss" Blog Buchhandlung',
+  '"Gewinnspiel" "Teilnahmeschluss" kleiner Onlineshop Kreativ',
+  '"Gewinnspiel" "Einsendeschluss" regional Museum Kultur',
+  '"wir verlosen" "Teilnahmeschluss" lokale Zeitung Schwaben',
+  '"Gewinnspiel" "Einsendeschluss" Haushaltsgeräte Fachhandel',
+  '"Verlosung" "Teilnahmeschluss" Familienmagazin']
  out=[]; seen=set(); checked=0; rejected=0
  offset=(now.day*3+now.hour//8)*3 % len(queries)
  months=("Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember")
- for query in (queries+queries)[offset:offset+3]:
+ for query in ([targeted+' "Gewinnspiel" "Teilnahmeschluss"',targeted+' "wir verlosen" "Einsendeschluss"'] if targeted else (queries+queries)[offset:offset+3]):
   if budget["used"]>=900: break
   budget["used"]+=1
   try:
-   payload=json.dumps({"query":query+" "+months[now.month-1]+" "+str(now.year),"search_depth":"basic","max_results":15,"include_answer":False,"include_raw_content":False,"exclude_domains":list(NICHE_BLOCKED)}).encode()
+   payload=json.dumps({"query":query if targeted else query+" "+months[now.month-1]+" "+str(now.year),"search_depth":"basic","max_results":15,"include_answer":False,"include_raw_content":False,"exclude_domains":list(NICHE_BLOCKED)}).encode()
    req=urllib.request.Request("https://api.tavily.com/search",data=payload,headers={"Authorization":"Bearer "+key,"Content-Type":"application/json"})
    with urllib.request.urlopen(req,timeout=20) as response: data=json.load(response)
    query_checked=0
@@ -968,9 +1033,18 @@ def niche_search(now, old, health):
     if not end or end<now.date() or not (email_info or re.search(r"teilnehmen|mitmachen|einsenden|teilnahmeformular|einsendung",body,re.I)):
      rejected+=1; continue
     if re.search(r"kaufbeleg hochladen|(?<!keine )(?<!ohne )kaufpflicht|kostenpflichtige teilnahme|nur für (?:österreich|die schweiz)",body,re.I): continue
+    if targeted:
+     terms=[w for w in re.findall(r"[\w-]+",targeted.lower()) if len(w)>1]
+     if not terms or not all(w in (title+" "+body).lower() for w in terms):continue
+    page=ParticipationPage();page.feed(html)
+    heading=next((h for h in page.headings if 8<=len(h)<=250 and re.search(r"gewinnspiel|verlos|gewinnen",h,re.I) and not warning_title(h)),None)
+    if heading:title=heading
     ident="niche-"+hashlib.sha256(u.encode()).hexdigest()[:20]
     x=dict(id=ident,title=title,url=u,directUrl=u,end=end.isoformat(),daily=False,source="Tavily Nischenrecherche",needsReview=True,review="Originalseite geprüft; Teilnahmebedingungen noch nicht vollständig bestätigt")
     update_email_participation(x,html,u)
+    facts=participation_facts(html,u,now)
+    if facts:x["qualityFacts"]=facts
+    if targeted:x["targetedQuery"]=targeted
     out.append(x)
   except Exception as e:
    health["Tavily"]="Suchfehler: "+type(e).__name__
@@ -999,11 +1073,36 @@ def source_statistics(items):
    row[field]+=int(bool(x.get(flag)))
  return stats
 
+def targeted_research(path,old,now,query):
+ query=" ".join(query.split())
+ if not 2<=len(query)<=100 or not re.fullmatch(r"[\wäöüÄÖÜß .+&'\-]+",query,re.UNICODE):
+  raise ValueError("Bitte einen Produktnamen (2–100 Zeichen), keine URLs oder persönlichen Daten eingeben")
+ health={}
+ hits=niche_search(now,old,health,query)
+ hits=[x for x in hits if (not seasonal(x) or advent_active(now)) and not warning_title(x.get("title"))]
+ blocks=current_participation_blocks(old,now)
+ hits=filter_participation(hits,blocks,now)
+ # Refresh only the added contests; never discard the existing inventory on a
+ # targeted search. The normal hourly run remains responsible for expiry.
+ before={x.get("id") for x in old["items"]}
+ merged=merge_candidates(old["items"],hits)
+ new=len({x.get("id") for x in hits}-before)
+ old.update(items=merged,updated=now.isoformat(),sourceStats=source_statistics(merged),newCount=new,
+            targetedSearch={"query":query,"updated":now.isoformat(),"found":len(hits),"new":new,"ids":[x["id"] for x in hits],"status":health.get("Tavily","Keine Suchanfrage ausgeführt")})
+ tmp=path.with_suffix(".tmp")
+ tmp.write_text(json.dumps(old,ensure_ascii=False,indent=2),encoding="utf-8")
+ tmp.replace(path)
+ print("Targeted search:",len(hits),"verified candidates;",new,"new")
+
 if __name__=="__main__":
- import time
+ import time,os
  started=time.monotonic()
  now=datetime.datetime.now(ZoneInfo("Europe/Berlin"))
  path=Path("giveaways.json"); old=json.loads(path.read_text(encoding="utf-8"))
+ query=os.environ.get("WINRADAR_SEARCH_QUERY","").strip()
+ if query:
+  targeted_research(path,old,now,query)
+  raise SystemExit(0)
  manual=[sanitize_twelve(dict(x)) for x in old["items"] if not x.get("id","").startswith("gsc-")]
  previous=[x for x in old["items"] if x.get("id","").startswith("gsc-")]
  items=[]; health={}
@@ -1102,7 +1201,7 @@ if __name__=="__main__":
    for x in combined:
     prev=prior.get(x.get("id"),{})
     if (x.get("directUrl") or x.get("url"))==(prev.get("directUrl") or prev.get("url")):
-     for k in ("originalChecked","originalReview","originalVerified","participationSchema","participationIssue","emailParticipation","emailSchema"):
+     for k in ("qualityFacts","originalChecked","originalReview","originalVerified","participationSchema","participationIssue","emailParticipation","emailSchema"):
       if k in prev: x[k]=prev[k]
      if prev.get("originalVerified"): x["needsReview"]=False
  except Exception as e: health["originalVerification"]=type(e).__name__
@@ -1166,6 +1265,6 @@ if __name__=="__main__":
  print("Source statistics:",json.dumps({"inventory":stats,"originalScan":SOURCE_RUN},ensure_ascii=False))
  if not combined: raise RuntimeError("Empty feed; previous file retained")
  tmp=path.with_suffix(".tmp")
- tmp.write_text(json.dumps({"updated":now.isoformat(),"items":combined,"sourceStats":stats,"originalScan":SOURCE_RUN,"health":health,"lastVerification":last_verify,"durationSeconds":round(time.monotonic()-started,1),"newCount":new_count,"candidateSources":dict(sorted(discovered.items(),key=lambda kv:-kv[1])[:100]),"sourcePerformance":performance,"researchHistory":history[-200:],"nicheBudget":old.get("nicheBudget",{}),"participationBlocks":participation_blocks},ensure_ascii=False,indent=2),encoding="utf-8")
+ tmp.write_text(json.dumps({"updated":now.isoformat(),"items":combined,"sourceStats":stats,"originalScan":SOURCE_RUN,"health":health,"lastVerification":last_verify,"durationSeconds":round(time.monotonic()-started,1),"newCount":new_count,"candidateSources":dict(sorted(discovered.items(),key=lambda kv:-kv[1])[:100]),"sourcePerformance":performance,"researchHistory":history[-200:],"nicheBudget":old.get("nicheBudget",{}),"participationBlocks":participation_blocks,"targetedSearch":old.get("targetedSearch",{})},ensure_ascii=False,indent=2),encoding="utf-8")
  tmp.replace(path)
 
