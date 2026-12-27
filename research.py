@@ -379,8 +379,40 @@ def assess_conditions(html,x):
  else:
   x.update(needsReview=True,review="Teilnahmebedingungen nicht vollständig bestätigt",conditionsSchema=2)
   if risk: x["review"]="Mögliche Teilnahmebeschränkung gefunden; Bedingungen prüfen"
+TWELVE_VERIFIED_LINKS={
+ "12g-72917": [
+  "https://www.12gewinn.de/gewinnspiel/72917-wetteronline-wintergewinnspiel-reise-im-wert-von-5-000-euro-gewinnen",
+  "2027-02-28",
+  "https://www.wetteronline.de/wetterticker/filmreife-momente-gesucht-mach-mit-beim-wintergewinnspiel--6c64021b-b8d9-4c45-9eb8-44676bd46621"
+ ],
+ "12g-72730": [
+  "https://www.12gewinn.de/gewinnspiel/72730-eatsmarter-gewinnspiel-mutti-tellerset-im-wert-von-310-euro-gewinnen",
+  "2027-02-28",
+  "https://eatsmarter.de/gewinnspiele/tomate-ist-nicht-gleich-tomate-der-produkt-check"
+ ],
+ "12g-67682": [
+  "https://www.12gewinn.de/gewinnspiel/67682-promodirekt-gewinnspiel-ipad-und-kopfhorer-gewinnen",
+  "2027-02-28",
+  "https://www.promodirekt.at/gewinnspiel2026/"
+ ],
+ "12g-64908": [
+  "https://www.12gewinn.de/gewinnspiel/64908-connect-professional-gewinnspiel-acer-notebook-travelmate-p6-gewinnen",
+  "2027-02-28",
+  "https://www.connect-professional.de/markt/leserumfrage-connect-professional-405682.html"
+ ],
+ "12g-72275": [
+  "https://www.12gewinn.de/gewinnspiel/72275-ostsee-holstein-tourismus-verlost-reisegutschein-fur-eine-winterauszeit-an-der-ostsee",
+  "2027-02-28",
+  "https://wintermagazin.ostsee-sh.de/de/2026-2027/gewinnspiel"
+ ]
+}
+
 def verified_link_repairs(items):
  for x in items:
+  known=TWELVE_VERIFIED_LINKS.get(x.get('id'))
+  if known and x.get('url')==known[0] and x.get('end')==known[1] and not x.get('directUrl') and not x.get('participationIssue'):
+   x['directUrl']=known[2]
+   x['directLinkSchema']=LINK_SCHEMA
   # User confirmed autofill works when this exact published iframe is opened directly.
   article="https://www.freundin.de/lifestyle/gewinnspiele/perwoll-renew-7-mydays-gutschein-gewinnen"
   if x.get("id")=="12g-71376" and x.get("url")=="https://www.12gewinn.de/gewinnspiel/71376-freundin-gewinnspiel-perwoll-renew-7-und-mydays-gutschein-uber-300-euro-gewinnen" and x.get("end")=="2027-01-07" and not x.get("directUrl") and not x.get("participationIssue"):
@@ -754,16 +786,44 @@ def twelve(now):
  print("12Gewinn candidates:",len(out))
  return list(out.values())
 
+class TwelveCTA(HTMLParser):
+ """Extract a public CTA explicitly bound to the exact 12Gewinn listing ID."""
+ def __init__(self,ident):
+  super().__init__(); self.ident=ident; self.current=None; self.links=[]
+ def handle_starttag(self,tag,attrs):
+  if tag=="a":
+   a=dict(attrs)
+   self.current=[a.get("href",""),""] if a.get("data-klick")==self.ident else None
+ def handle_data(self,t):
+  if self.current is not None: self.current[1]+=t
+ def handle_endtag(self,tag):
+  if tag=="a" and self.current is not None: self.links.append(self.current); self.current=None
+def twelve_cta(html,source,ident):
+ if twelve_id(source)!=ident: return None
+ p=TwelveCTA(ident); p.feed(html)
+ found=set()
+ for href,label in p.links:
+  if not is_participation_cta(label,source,True): continue
+  try:
+   u=urllib.parse.urljoin(source,href); q=urllib.parse.urlsplit(u)
+   if q.scheme=="https" and q.hostname and not q.username and not q.password and not portal_url(u) and not terms_link(u) and not any(q.hostname==h or q.hostname.endswith("."+h) for h in ("google.com","doubleclick.net","facebook.com","x.com","wa.me")): found.add(u)
+  except ValueError: continue
+ return next(iter(found)) if len(found)==1 else None
+def twelve_priority(x,prior):
+ prev=prior.get(x.get("id"),{})
+ if prev.get("url")!=x.get("url"): prev={}
+ return (bool(x.get("directUrl") or prev.get("directUrl")),prev.get("twelveLinkAttempted",""),prev.get("detailSchema")==TWELVE_DETAIL_SCHEMA,x.get("end") or "9999")
 def enrich_twelve(items,now,old):
  import time
  prior={x.get("id"):x for x in old}
  for x in items: sanitize_twelve(x)
  robots=urllib.robotparser.RobotFileParser(); robots.set_url("https://www.12gewinn.de/robots.txt"); robots.parse(get(robots.url).splitlines())
  checked=0
- for x in sorted(items,key=lambda x: (prior.get(x.get("id"),{}).get("detailSchema")==TWELVE_DETAIL_SCHEMA,link_priority(x,prior,"detailChecked"))):
+ for x in sorted(items,key=lambda x: twelve_priority(x,prior)):
   if not x.get("id","").startswith("12g-"): continue
   prev=prior.get(x["id"],{})
   if prev.get("url")!=x.get("url"): prev={}
+  if prev.get("twelveLinkAttempted"): x["twelveLinkAttempted"]=prev["twelveLinkAttempted"]
   if prev.get("directUrl") and (prev.get("directLinkSchema")==LINK_SCHEMA or prev.get("detailSchema") in (8,TWELVE_DETAIL_SCHEMA)):
    x.setdefault("directUrl",prev["directUrl"])
    x["directLinkSchema"]=LINK_SCHEMA
@@ -773,19 +833,25 @@ def enrich_twelve(items,now,old):
   if prev.get("detailSchema")==TWELVE_DETAIL_SCHEMA:
    for k in ("detailSchema","detailChecked","needsReview","conditionsSchema","review","daily","excluded","answerKind","answer","answerSource","linkExtractionSchema"):
     if k in prev: x[k]=prev[k]
-   if prev.get("detailChecked")==now.date().isoformat() and prev.get("linkExtractionSchema")==LINK_SCHEMA: continue
+   if x.get("directUrl") and prev.get("detailChecked")==now.date().isoformat() and prev.get("linkExtractionSchema")==LINK_SCHEMA: continue
   if checked>=60 or not robots.can_fetch(AGENT,x["url"]): continue
   checked+=1
   try:
-   html=get(x["url"])
+   x["twelveLinkAttempted"]=now.isoformat()
+   full_html=get(x["url"])
    if twelve_id(FETCH_FINAL_URL.get(x["url"],x["url"]))!=x["id"][4:]: continue
-   html=scoped_twelve_detail(html,x["url"],x["id"][4:])
+   direct=twelve_cta(full_html,x["url"],x["id"][4:])
+   if direct:
+    x["directUrl"]=direct
+    x["directLinkSchema"]=LINK_SCHEMA
+    x["linkExtractionSchema"]=LINK_SCHEMA
+   html=scoped_twelve_detail(full_html,x["url"],x["id"][4:])
    if not html: continue
    facts=ContestFacts(); facts.feed(html)
    if not facts.title: continue
    x.update(title=facts.title,metadataSchema=TWELVE_METADATA_SCHEMA,detailSchema=TWELVE_DETAIL_SCHEMA,detailChecked=now.date().isoformat())
    x.update(facts.metadata())
-   update_participation_link(x,html,x["url"],extra=True)
+   if not direct: update_participation_link(x,html,x["url"],extra=True)
    assess_conditions(html,x)
    a=extract_answer(html)
    if a: x.update(answer=a,answerSource=x["url"],answerKind="published")

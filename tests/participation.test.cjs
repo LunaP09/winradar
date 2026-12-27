@@ -167,3 +167,14 @@ test('FUNKE default applies once and preserves existing custom words and later o
  await run('configureFunkeBlock()');
  assert.equal(run("read('wr.blockedWords',[]).join(',')"),'bild');
 });
+
+test('unresolved 12Gewinn links are held out of participation by default',()=>{
+ const x={id:'12g-55',url:'https://12gewinn.de/gewinnspiel/55-test',end:'2099-12-31'};
+ const run=instance();const v=JSON.stringify(x);
+ assert.equal(run('available('+v+')'),false);
+ assert.ok(run('participationActionHtml('+v+',0,"open")').includes('Direktlink wird gesucht'));
+ assert.equal(run("available({..."+v+",directUrl:'https://organizer.example/contest',directLinkSchema:2})"),true);
+ const opt=instance({'wr.discoveryPrefs':{allowTwelvePortal:true}});
+ assert.equal(opt('available('+v+')'),true);
+ assert.equal(run("available({url:'https://gewinnspielchecker.de/gewinnspiel/test-1/',end:'2099-12-31'})"),true);
+});

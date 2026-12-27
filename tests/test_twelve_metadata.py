@@ -50,4 +50,24 @@ class MetadataTests(unittest.TestCase):
         self.assertEqual(x["directUrl"],TARGET)
         self.assertNotIn("answer",x)
 
+class TwelveLinkTests(unittest.TestCase):
+    def test_exact_cta_even_without_article(self):
+        html='<main><a data-klick="72721" href="'+TARGET+'">Jetzt kostenlos teilnehmen <span>↗</span></a><a data-klick="4" href="https://other.example/contest">Jetzt teilnehmen</a></main>'
+        self.assertEqual(research.twelve_cta(html,URL,"72721"),TARGET)
+        self.assertIsNone(research.twelve_cta(html,URL,"4"))
+        self.assertIsNone(research.twelve_cta(html.replace('data-klick="72721"','data-klick="3"'),URL,"72721"))
+        self.assertIsNone(research.twelve_cta(html+'<a data-klick="72721" href="https://other.example/contest">Zum Gewinnspiel</a>',URL,"72721"))
+        x={"id":"12g-72721","title":"Test","url":URL}
+        with patch.object(research,"get",side_effect=lambda u: "User-agent: *\nAllow: /" if u.endswith("robots.txt") else html),patch("time.sleep"):
+            research.enrich_twelve([x],NOW,[])
+        self.assertEqual(x["directUrl"],TARGET)
+        self.assertEqual(x["directLinkSchema"],research.LINK_SCHEMA)
+        self.assertEqual(x["twelveLinkAttempted"],NOW.isoformat())
+    def test_unattempted_missing_links_first(self):
+        a={"id":"a","url":URL,"end":"2027-01-01"}
+        b={"id":"b","url":URL,"end":"2027-02-01"}
+        c={"id":"c","url":URL,"directUrl":TARGET}
+        prior={"a":{**a,"twelveLinkAttempted":NOW.isoformat()}}
+        self.assertEqual(sorted([c,a,b],key=lambda x:research.twelve_priority(x,prior)),[b,a,c])
+
 if __name__=="__main__": unittest.main()
