@@ -70,5 +70,27 @@ class DirectLinkTests(unittest.TestCase):
         prior={"a":{**a,"directUrl":"https://official.example/contest"},"b":b}
         self.assertEqual(sorted([a,b],key=lambda x:research.link_priority(x,prior,"detailChecked")),[b,a])
 
+class EmbeddedFormTests(unittest.TestCase):
+    def test_burda_form_is_participation_evidence(self):
+        article="https://www.freundin.de/lifestyle/gewinnspiele/test"
+        form="https://cdn.leadgen.burda.com/campaign/5628/5628_plain.html"
+        html=f'<iframe id="hbmlg-campaign-iframe-5628" src="{form}"></iframe>'
+        self.assertEqual(research.embedded_form(html,article),{"source":article,"url":form})
+        self.assertEqual(research.page_participation(html,article,True),"")
+        row={"url":article}
+        research.update_embedded_form(row,html,article)
+        self.assertEqual(row["url"],article)
+        self.assertEqual(row["embeddedForm"]["url"],form)
+        self.assertIsNone(research.embedded_form(html.replace("cdn.leadgen.burda.com","cdn.leadgen.burda.com.evil.example"),article))
+        self.assertIsNone(research.embedded_form(html.replace("5628_plain","123_plain"),article))
+        self.assertIsNone(research.embedded_form(html.replace("hbmlg-campaign-iframe-5628","ads"),article))
+        self.assertIsNone(research.embedded_form(html+html.replace("5628_plain","123_plain").replace("campaign/5628","campaign/123"),article))
+        fresh={"url":article}
+        research.carry_embedded_form(fresh,row)
+        self.assertEqual(fresh["embeddedForm"],row["embeddedForm"])
+        different={"url":"https://example.org/other"}
+        research.carry_embedded_form(different,row)
+        self.assertNotIn("embeddedForm",different)
+
 if __name__=="__main__":
     unittest.main()

@@ -135,3 +135,35 @@ test('value/effort uses an explicit valid value only, and keeps unknown last',()
  assert.equal(run("valueEffort({prizeValue:'bis zu 100 €'})"),-1);
  assert.equal(run("valueEffort({})"),-1);
 });
+
+test('embedded Burda form wins but the article remains the stable destination',()=>{
+ const run=instance({},'2026-12-27T12:00:00Z');
+ const article='https://www.freundin.de/lifestyle/gewinnspiele/perwoll-renew-7-mydays-gutschein-gewinnen';
+ const form='https://cdn.leadgen.burda.com/campaign/5628/5628_plain.html';
+ const x={url:article,end:'2027-01-07'};
+ assert.equal(run('participationUrl('+JSON.stringify(x)+')'),form);
+ assert.equal(run('directDestination('+JSON.stringify(x)+')'),article);
+ const html=run('participationActionHtml('+JSON.stringify(x)+',0,"open")');
+ assert.ok(html.includes(form)&&html.includes(article)&&html.includes('Originalartikel öffnen'));
+ const y={url:'https://www.elle.de/gewinnspiel',embeddedForm:{source:'https://www.elle.de/gewinnspiel',url:'https://cdn.leadgen.burda.com/campaign/77/77_plain.html'}};
+ assert.equal(run('participationUrl('+JSON.stringify(y)+')'),y.embeddedForm.url);
+ y.embeddedForm.source=article;assert.equal(run('participationUrl('+JSON.stringify(y)+')'),y.url);
+ y.embeddedForm.source=y.url;y.embeddedForm.url='https://cdn.leadgen.burda.com.evil.example/campaign/77/77_plain.html';assert.equal(run('participationUrl('+JSON.stringify(y)+')'),y.url);
+});
+test('FUNKE matches platform URLs, compound name, duplicate evidence, and alternate URLs but not unrelated words',()=>{
+ const run=instance({'wr.blockedWords':['funke','rote schuhe']});
+ for(const x of [{organizer:'MySelf',directUrl:'https://www.funke.fun/gewinnspiele/myself/detail-20'},{title:'FUNKEMEDIENGRUPPE Gewinnspiel'},{organizer:'LandIDEE',qualityFacts:{source:'https://funke.fun/test'}},{title:'Test',blockEvidence:['FUNKE FUN']},{title:'Rote-Schuhe gewinnen'}])assert.equal(run('blocked('+JSON.stringify(x)+')'),true);
+ assert.equal(run("blocked({title:'Funkelnde Sterne gewinnen'})"),false);
+ assert.equal(run("blocked({title:'Andere Redaktion',url:'https://example.com/contest'})"),false);
+ const x={url:'https://example.com/test',redirectUrl:'https://www.funke.fun/contest'};
+ const domain=instance({'wr.blockedProviders':{'funke.fun':true}});
+ assert.equal(domain('blocked('+JSON.stringify(x)+')'),true);
+});
+test('FUNKE default applies once and preserves existing custom words and later opt-out',async()=>{
+ const run=instance({'wr.blockedWords':['bild']});
+ await run('configureFunkeBlock()');
+ assert.equal(run("read('wr.blockedWords',[]).join(',')"),'bild,funke');
+ run("save('wr.blockedWords',['bild'])");
+ await run('configureFunkeBlock()');
+ assert.equal(run("read('wr.blockedWords',[]).join(',')"),'bild');
+});

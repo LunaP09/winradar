@@ -176,6 +176,36 @@ def update_participation_link(x,html,base,extra=False,robots=None):
  x["linkExtractionSchema"]=LINK_SCHEMA
 
 
+# Campaign iframe links are kept separate from the article / canonical contest URL.
+# Only a known public form host and its exact campaign-specific path are accepted.
+class EmbeddedFormPage(HTMLParser):
+ def __init__(self):
+  super().__init__(); self.forms=[]
+ def handle_starttag(self,tag,attrs):
+  if tag!="iframe": return
+  a=dict(attrs)
+  if not re.fullmatch(r"hbmlg-campaign-iframe-\d+",a.get("id") or "") and "hbmlg-campaign-iframe" not in (a.get("class") or "").split(): return
+  self.forms.extend(a.get(k) for k in ("src","data-src","data-lazy-src") if a.get(k))
+def embedded_form(html,source):
+ if not source or portal_url(source) or terms_link(source): return None
+ p=EmbeddedFormPage(); p.feed(html)
+ found=set()
+ for raw in p.forms:
+  try:
+   u=urllib.parse.urljoin(source,raw); q=urllib.parse.urlsplit(u)
+   if q.scheme=="https" and q.netloc=="cdn.leadgen.burda.com" and not q.query and not q.fragment and re.fullmatch(r"/campaign/(\d+)/\1_plain\.html",q.path): found.add(u)
+  except ValueError: continue
+ if len(found)==1: return {"source":source,"url":found.pop()}
+ return None
+def update_embedded_form(x,html,source):
+ info=embedded_form(html,source)
+ if info: x["embeddedForm"]=info
+ elif x.get("embeddedForm",{}).get("source")==source: x.pop("embeddedForm",None)
+def carry_embedded_form(x,prev):
+ source=x.get("directUrl") or x.get("url")
+ info=prev.get("embeddedForm")
+ if isinstance(info,dict) and info.get("source")==source and "embeddedForm" not in x: x["embeddedForm"]=info
+
 class ParticipationPage(HTMLParser):
  def __init__(self):
   super().__init__(); self.headings=[]; self.heading=None; self.form=None; self.forms=[]
@@ -282,7 +312,7 @@ def page_participation(html,u,require_evidence=False):
  if terms_link(final) or terms_link(u): return "Originalseite führt zu Teilnahmebedingungen oder Rechtstext"
  page=ParticipationPage(); page.feed(html)
  p=AnswerPage(); p.feed(html); body=" ".join(" ".join(p.parts).split())
- form=participation_form(page)
+ form=participation_form(page) or bool(embedded_form(html,u))
  heading_terms=any(re.match(r"^(?:(?:allgemeine|offizielle|besondere)\s+)?(?:teilnahmebedingungen|gewinnspielbedingungen|terms\s+(?:and|&)\s+conditions|datenschutz(?:erklärung)?|impressum|agb)\b",h,re.I) for h in page.headings)
  # A normal participation page may contain a separate terms section or a legal footer.
  if heading_terms and not form: return "Originalseite enthält nur Teilnahmebedingungen oder Rechtstext"
@@ -351,6 +381,13 @@ def assess_conditions(html,x):
   if risk: x["review"]="Mögliche Teilnahmebeschränkung gefunden; Bedingungen prüfen"
 def verified_link_repairs(items):
  for x in items:
+  # User confirmed autofill works when this exact published iframe is opened directly.
+  article="https://www.freundin.de/lifestyle/gewinnspiele/perwoll-renew-7-mydays-gutschein-gewinnen"
+  if x.get("id")=="12g-71376" and x.get("url")=="https://www.12gewinn.de/gewinnspiel/71376-freundin-gewinnspiel-perwoll-renew-7-und-mydays-gutschein-uber-300-euro-gewinnen" and x.get("end")=="2027-01-07" and not x.get("directUrl") and not x.get("participationIssue"):
+   x["directUrl"]=article
+   x["directLinkSchema"]=LINK_SCHEMA
+  if (x.get("directUrl") or x.get("url"))==article and not x.get("participationIssue") and "embeddedForm" not in x:
+   x["embeddedForm"]={"source":article,"url":"https://cdn.leadgen.burda.com/campaign/5628/5628_plain.html"}
   if x.get("id")=="12g-70850" and x.get("url")=="https://www.12gewinn.de/gewinnspiel/70850-scm-verlagsgruppe-bestseller-verlosung-monatlich-ein-buch-gewinnen" and not x.get("directUrl") and not x.get("participationIssue"):
    # Source anchor publicly verified on 2026-12-26; never overwrite a later extracted target.
    x["directUrl"]="https://www.scm-shop.de/aktuelles/gewinnspiele/bestseller-verlosung"
@@ -451,7 +488,7 @@ def participation_facts(html,source,now):
   n=int(m[1]) if m[1].isdigit() else {"zwei":2,"drei":3,"vier":4,"fünf":5,"sechs":6,"sieben":7,"acht":8,"neun":9,"zehn":10}[m[1].lower()]
   if 0<n<=50: evidence["questions"]={"value":n,"quote":m[0][:200]}
  record("regional",True,r"(?:Teilnahmeberechtigt sind ausschließlich Personen mit Wohnsitz in (?:Augsburg|Schwaben|Bayern)|Gewinn (?:muss|ist) (?:in|vor Ort in) [A-Za-zÄÖÜäöüß -]{2,50} (?:abgeholt werden|abzuholen)|nur Selbstabholung)")
- method="email" if extract_email_participation(html,source) else "form" if participation_form(page) else "unknown"
+ method="email" if extract_email_participation(html,source) else "form" if participation_form(page) or embedded_form(html,source) else "unknown"
  deadline=explicit_deadline(body,now)
  return {"schema":1,"source":source,"checkedAt":now.isoformat(),"method":method,"deadline":deadline.isoformat() if deadline else "", "facts":{k:v for k,v in evidence.items() if v.get("value") is not None}}
 
@@ -461,13 +498,14 @@ def verify_originals(items,old,now):
  robots_cache={}
  checked=0
  today=now.date().isoformat()
- for x in sorted(items,key=lambda x: (prior.get(x.get("id"),{}).get("participationSchema")==1,prior.get(x.get("id"),{}).get("originalChecked",""))):
+ for x in sorted(items,key=lambda x: (not bool(re.search(r"(?:freundin|instyle|elle|harpersbazaar|esquire)\.de/",str(x.get("directUrl") or x.get("url")))) or bool(prior.get(x.get("id"),{}).get("embeddedForm")),prior.get(x.get("id"),{}).get("participationSchema")==1,prior.get(x.get("id"),{}).get("originalChecked",""))):
   u=x.get("directUrl") or x.get("url")
   if not u or portal_url(u) or x.get("instagram"): continue
   q=urllib.parse.urlsplit(u)
   if q.scheme!="https" or not q.hostname or q.username or q.password: continue
   if q.hostname in ("gewinnspielchecker.de","www.12gewinn.de","12gewinn.de"): continue
   prev=prior.get(x.get("id"),{})
+  carry_embedded_form(x,prev)
   if (prev.get("directUrl") or prev.get("url"))==u and isinstance(prev.get("qualityFacts"),dict) and prev["qualityFacts"].get("source")==u and "qualityFacts" not in x:
    x["qualityFacts"]=prev["qualityFacts"]
   if (prev.get("directUrl") or prev.get("url"))==u and isinstance(prev.get("emailParticipation"),dict) and prev["emailParticipation"].get("source")==u:
@@ -490,6 +528,7 @@ def verify_originals(items,old,now):
    page_attempted=True
    html=get(u); p=AnswerPage(); p.feed(html)
    x["participationSchema"]=1
+   update_embedded_form(x,html,u)
    update_email_participation(x,html,u)
    issue=page_participation(html,u,require_evidence=str(x.get("id","")).startswith(("orig-","niche-")))
    if issue:
@@ -505,7 +544,7 @@ def verify_originals(items,old,now):
    elif deadline and x.get("end") and deadline.isoformat()!=x["end"]:
     x["end"]=deadline.isoformat(); x["needsReview"]=True
    probe={**x}; assess_conditions(html,probe)
-   form_page=ParticipationPage(); form_page.feed(html); form=participation_form(form_page)
+   form_page=ParticipationPage(); form_page.feed(html); form=participation_form(form_page) or bool(x.get("embeddedForm"))
    risk=bool(re.search(r"teilnahme (?:erfolgt )?ausschließlich (?:über|per) (?:whatsapp|instagram|facebook)|kostenpflichtige (?:sms|hotline)|kaufbeleg hochladen",body,re.I))
    x["originalChecked"]=today
    x["originalVerified"]=bool((form or x.get("emailParticipation")) and not risk and not probe["needsReview"])
@@ -869,10 +908,11 @@ def original_sources(now, discovered=()):
      if end<now.date():
       metric["expired"]=metric.get("expired",0)+1; continue
      email_info=extract_email_participation(html,u)
-     if not email_info and not re.search(r"formular|online teilnehmen|online mitmachen|jetzt mitmachen|jetzt teilnehmen|hier teilnehmen|hier mitmachen",body,re.I) and not re.search(r"<form\b",html,re.I):
+     if not email_info and not re.search(r"formular|online teilnehmen|online mitmachen|jetzt mitmachen|jetzt teilnehmen|hier teilnehmen|hier mitmachen",body,re.I) and not re.search(r"<form\b",html,re.I) and not embedded_form(html,u):
       metric["noParticipation"]=metric.get("noParticipation",0)+1; continue
      if re.search(r"teilnahme (?:erfolgt )?ausschließlich (?:über|per) (?:whatsapp|instagram)|live im radio mitspielen",body,re.I): continue
      x=dict(id="orig-"+hashlib.sha256(u.encode()).hexdigest()[:20],title=title,url=u,directUrl=u,organizer=organizer,end=end.isoformat(),daily=False,source=source,needsReview=True,review="Originalquelle: Teilnahmebedingungen prüfen")
+     update_embedded_form(x,html,u)
      update_email_participation(x,html,u)
      facts=participation_facts(html,u,now)
      if facts:x["qualityFacts"]=facts
@@ -1046,6 +1086,7 @@ def niche_search(now, old, health, targeted=""):
     if heading:title=heading
     ident="niche-"+hashlib.sha256(u.encode()).hexdigest()[:20]
     x=dict(id=ident,title=title,url=u,directUrl=u,end=end.isoformat(),daily=False,source="Tavily Nischenrecherche",needsReview=True,review="Originalseite geprüft; Teilnahmebedingungen noch nicht vollständig bestätigt")
+    update_embedded_form(x,html,u)
     update_email_participation(x,html,u)
     facts=participation_facts(html,u,now)
     if facts:x["qualityFacts"]=facts
@@ -1205,6 +1246,7 @@ if __name__=="__main__":
    prior={x.get("id"):x for x in old["items"]}
    for x in combined:
     prev=prior.get(x.get("id"),{})
+    carry_embedded_form(x,prev)
     if (x.get("directUrl") or x.get("url"))==(prev.get("directUrl") or prev.get("url")):
      for k in ("qualityFacts","originalChecked","originalReview","originalVerified","participationSchema","participationIssue","emailParticipation","emailSchema"):
       if k in prev: x[k]=prev[k]
