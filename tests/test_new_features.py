@@ -47,5 +47,19 @@ class EvidenceTests(unittest.TestCase):
             self.assertEqual(data["targetedSearch"]["new"],1)
             self.assertEqual(data["targetedSearch"]["query"],"Dyson Airwrap")
 
+
+class SeasonalAndClosedTests(unittest.TestCase):
+    def test_advent_series_not_generic_winter_contest(self):
+        self.assertTrue(research.seasonal({"title":"Mathe im Advent 2026: 24 Aufgaben"}))
+        self.assertTrue(research.seasonal({"title":"Physik im Advent 2026"}))
+        self.assertFalse(research.seasonal({"title":"Weihnachtsgewinnspiel bis 10.01.2027"}))
+
+    def test_explicit_closed_page_not_generic_mention(self):
+        u="https://example.org/gewinnspiel"
+        self.assertIn("ausdrücklich beendet",research.page_participation("<h1>Das Gewinnspiel ist bereits beendet</h1>",u))
+        self.assertIn("ausdrücklich beendet",research.page_participation("<p>Das Gewinnspiel ist beendet.</p>",u))
+        html="<h1>Neues Gewinnspiel</h1><p>Das Gewinnspiel ist beendet.</p><form id='gewinnspiel'><input name='vorname'><input type='email'></form>"
+        self.assertFalse(research.page_participation(html,u,require_evidence=True))
+
 if __name__=="__main__":
     unittest.main()

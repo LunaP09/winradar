@@ -190,3 +190,59 @@ test('import shortcut transports only a cleaned URL, title and explicit date',()
   const p=JSON.parse(decodeURIComponent(result.split('#add=')[1]));
   assert.equal(p.url,'https://example.org/a');assert.equal(p.title,'Test-Verlosung');assert.equal(p.end,'2027-01-07');assert.ok(!result.includes('secret'));assert.ok(!result.includes('Vorname'));
 });
+
+test('pausing a normal contest is temporary, reversible, and preserves a saved status',async()=>{
+  const x=instance({'wr.entries':[item('a')],'wr.states':{a:'saved'}});
+  await x.run("applyMark(0,'pauseToday')");
+  assert.equal(x.run("status(all()[0])"),'saved');
+  assert.equal(x.run("pausedToday(all()[0])"),true);
+  assert.equal(x.run("actionMeta().history[0].next"),'pauseToday');
+  const next=normalize(x.run("todayPauseKeys(all()[0],offsetDay(day(),1))"));
+  assert.ok(next.every(k=>!Object.hasOwn(x.run('states'),k)));
+  await x.run("undoAction(actionMeta().history[0].id)");
+  assert.equal(x.run("pausedToday(all()[0])"),false);
+  assert.equal(x.run("status(all()[0])"),'saved');
+  await x.run("applyMark(0,'pauseToday')");
+  await x.run("applyMark(0,'resumeToday')");
+  assert.equal(x.run("pausedToday(all()[0])"),false);
+  assert.equal(x.run("status(all()[0])"),'saved');
+});
+test('round snapshot survives reload, never marks entries and rejects yesterday',()=>{
+  const x=instance({'wr.entries':[item('a'),item('b'),item('c')]});
+  x.run("query='Test'; session={tab:'Entdecken',ids:['a','b','c'],passed:new Set(['a']),deadline:Date.now()+10000};rememberRound()");
+  const y=instance(Object.fromEntries([...x.storage].map(([k,v])=>[k,JSON.parse(v)])));
+  assert.equal(y.run("resumeRound()"),true);
+  assert.equal(y.run("query"),'Test');
+  assert.deepEqual(normalize(y.run("[...session.passed]")),['a']);
+  assert.deepEqual(normalize(y.run("all().map(status)")),['open','open','open']);
+  assert.equal(y.run("validRound({...getRound(),date:offsetDay(day(),-1)})"),null);
+  assert.deepEqual(normalize(y.run("roundMatches([{x:{id:'b',url:'https://example.com/b'}},{x:{id:'new-c',url:'https://example.com/c',duplicateAliases:['c']}}],session.ids,session.passed)")),['b','new-c']);
+});
+test('all-day calendar export validates dates, escapes content and has no invented time',()=>{
+ const x=instance();
+ const out=x.run("calendarEvent('Gewinn: Äpfel, 1; Test\\nNächste Zeile','2027-01-03','example','https://example.org/a',new Date('2026-12-27T12:00Z'))");
+ assert.ok(out.includes('DTSTART;VALUE=DATE:20270103\r\n'));
+ assert.ok(out.includes('DTEND;VALUE=DATE:20270104\r\n'));
+ assert.ok(out.includes('TRIGGER:-P1D'));
+ assert.ok(out.includes('DTSTAMP:20261227T120000Z'));
+ assert.ok(out.includes('Äpfel\\, 1\\; Test\\nNächste Zeile'));
+ assert.equal(x.run("calendarEvent('Falsch','2027-02-31','a')"),'');
+});
+test('similarity is a warning, not a duplicate decision; different URL/date is excluded',()=>{
+ const a={...item('a','Dyson Airwrap Haarstyler gewinnen'),prize:'Dyson Airwrap Haarstyler'},b={...item('b','Dyson Airwrap Haarstyler Verlosung'),prize:'Dyson Airwrap Haarstyler'},c={...item('c','Dyson Airwrap Haarstyler'),end:'2099-12-30'},d={...item('d','Anderes Angebot'),url:a.url,end:'2099-12-29'};
+ const x=instance({'wr.entries':[a,b,c,d]});
+ assert.equal(x.run("duplicateCandidates(all()[0],all()).length"),2);
+ assert.ok(x.run("duplicateCandidates(all()[0],all()).some(v=>v.reason.includes('unterschiedliche'))"));
+ assert.deepEqual(normalize(x.run('states')),{});
+});
+test('favorite providers and sorting survive IndexedDB fallback',async()=>{
+ const database=new Map(),failKeys=new Set(['wr.followedProviders','wr.sortMode']);
+ const x=instance({'wr.entries':[item('a')]},{database,failKeys});
+ await x.run("saveFeature('wr.followedProviders',{'example.com':true})");
+ await x.run("saveFeature('wr.sortMode','deadline')");
+ const y=instance({}, {storage:x.storage,database,failKeys});await y.run('restoreState()');
+ assert.equal(y.run('followed(all()[0])'),true);
+ assert.equal(y.run('sortMode()'),'deadline');
+ assert.equal(y.run("followHost({url:'https://gewinnspielchecker.de/a'})"),'');
+ assert.equal(y.run("sortByMode({end:'2027-01-01'},{end:'2027-02-01'})")<0,true);
+});

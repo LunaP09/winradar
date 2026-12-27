@@ -74,7 +74,7 @@ def warning_title(title):
 def terms_link(u):
  return bool(re.search(r"teilnahme[-_ ]?bedingungen|gewinnspiel[-_ ]?bedingungen|terms[-_/]?and[-_/]?conditions|terms[-_/]of[-_/]entry|conditions[-_/]of[-_/]participation|(?:^|[/#?&=_-])(?:agb|impressum|datenschutz)(?:$|[/#?&=_.-])",urllib.parse.unquote(u or ""),re.I))
 def seasonal(x):
- return bool(re.search(r"adventskalender|adventsgewinnspiel|weihnachtskalender|advent\s*[-–·]",x.get("title",""),re.I) or "gute-adventskalender.de" in x.get("source",""))
+ return bool(re.search(r"adventskalender|adventsgewinnspiel|weihnachtskalender|mathe im advent|physik im advent|advent\s*[-–·]",x.get("title",""),re.I) or "gute-adventskalender.de" in x.get("source",""))
 def advent_active(now):
  return (11,15)<= (now.month,now.day) <= (12,24)
 PORTAL_HOSTS=("gewinnspielchecker.de","12gewinn.de","gewinnspielverzeichnis.de","gute-adventskalender.de","gewinnhai.de","gewinnguide.de","gewinnspiele-markt.de")
@@ -303,6 +303,11 @@ def page_participation(html,u,require_evidence=False):
   except ValueError: continue
  email=bool(extract_email_participation(html,final) or re.search(r"(?:einsend|teilnahm|mitmach|antwort|lösungswort).{0,130}(?:per e-mail|an [\w.+-]+@[\w.-]+\.[a-z]{2,})",body,re.I))
  if legal_cta and not (form or cta or email): return "Teilnahme-Schaltfläche führt nur zu Rechtstext"
+ # Do not keep demonstrably closed contest pages merely because a portal
+ # has a later date. A heading is stronger evidence than a generic footer.
+ closed_heading=any(re.match(r"^(?:(?:dieses|das)\s+)?(?:gewinnspiel|verlosung)\s+(?:(?:ist|wurde)\s+)?(?:bereits\s+)?(?:beendet|abgelaufen|geschlossen)\b|^teilnahme (?:ist )?nicht mehr möglich\b",h,re.I) for h in page.headings)
+ closed_text=bool(re.search(r"(?:^|[.!?]\s+)(?:dieses|das) (?:gewinnspiel|verlosung) (?:ist|wurde) (?:bereits )?(?:beendet|abgelaufen|geschlossen)[.!?]",body,re.I))
+ if closed_heading or closed_text and not (form or cta or email): return "Originalseite: Gewinnspiel ausdrücklich beendet"
  if require_evidence and not (form or cta or email): return "Keine konkrete Online-Teilnahme erkennbar"
  return ""
 
