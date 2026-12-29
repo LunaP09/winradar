@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T04:45:32.359660+01:00",
+  "updated": "2026-12-29T13:45:24.866214+01:00",
   "items": [
     {
       "id": "12g-65017",
@@ -52,7 +52,7 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.ewe.de/irfan-goek",
-        "checkedAt": "2026-12-28T02:19:02.196585+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "unknown",
         "deadline": "2026-12-31",
         "facts": {
@@ -61,7 +61,12 @@
             "quote": "Wohnsitz in der Bundesrepublik Deutschland"
           }
         }
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
     },
     {
       "id": "12g-66007",
@@ -101,7 +106,7 @@
       "id": "12g-70731",
       "title": "Hyundai IONIQ 3 Gewinnspiel: 6 Monate kostenlos Elektroauto fahren",
       "url": "https://www.12gewinn.de/gewinnspiel/70731-hyundai-ioniq-3-gewinnspiel-6-monate-kostenlos-elektroauto-fahren",
-      "end": "2027-01-04",
+      "end": "2027-01-11",
       "daily": false,
       "instagram": false,
       "needsReview": true,
@@ -116,11 +121,16 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.hyundai.com/de/de/hyundai-welt/sponsoring-und-events/fussball-sponsoring/ioniq-3-gewinnspiel.html",
-        "checkedAt": "2026-12-28T02:19:02.196585+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "unknown",
         "deadline": "2027-01-11",
         "facts": {}
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
     },
     {
       "id": "12g-70840",
@@ -141,11 +151,16 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.tour-magazin.de/leserumfrage-2026/",
-        "checkedAt": "2026-12-28T02:19:02.196585+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "unknown",
         "deadline": "",
         "facts": {}
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
     },
     {
       "id": "12g-65680",
@@ -166,7 +181,7 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://rewards.bing.com/sweeps/promotion?mkt=de-DE",
-        "checkedAt": "2026-12-28T02:19:02.196585+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "unknown",
         "deadline": "",
         "facts": {
@@ -175,7 +190,12 @@
             "quote": "KEIN KAUF ERFORDERLICH"
           }
         }
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
     },
     {
       "id": "12g-65975",
@@ -196,11 +216,16 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://wohnmobil.gewinnspiel.gratis/",
-        "checkedAt": "2026-12-28T02:19:02.196585+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "unknown",
         "deadline": "",
         "facts": {}
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
     },
     {
       "id": "12g-59232",
@@ -270,7 +295,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Auto Motor Sport",
@@ -281,11 +306,16 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.auto-motor-und-sport.de/verkehr/leserwahl-best-cars-2027-waehlen-sie-hier-die-besten-autos-des-jahres/",
-        "checkedAt": "2026-12-28T02:19:02.196585+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "unknown",
         "deadline": "2027-01-14",
         "facts": {}
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
     },
     {
       "id": "12g-66153",
@@ -306,11 +336,16 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://thalia-gewinnspiel.de/",
-        "checkedAt": "2026-12-28T02:19:02.196585+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "form",
         "deadline": "",
         "facts": {}
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "12g-70590",
@@ -494,7 +529,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Fischer Sports",
@@ -513,7 +548,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "AUDIO+stereoplay",
@@ -524,11 +559,16 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.connect.de/ratgeber/leserwahl-audio-stereoplay-2027-preise-gesamtwert-75000-euro-hifi-3214216.html",
-        "checkedAt": "2026-12-28T02:19:02.196585+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "unknown",
         "deadline": "2027-01-11",
         "facts": {}
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
     },
     {
       "id": "12g-71028",
@@ -538,7 +578,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Gameswelt.at",
@@ -549,11 +589,16 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.gameswelt.at/fortnite/gewinnspiel/sichere-dir-eine-geforce-rtx-5080-im-fortnite-design-335724",
-        "checkedAt": "2026-12-28T02:19:02.196585+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "form",
         "deadline": "",
         "facts": {}
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "12g-71378",
@@ -576,7 +621,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "SOKRATIV",
@@ -674,17 +719,21 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/News/Gaming-PC-im-Ork-Look-Warhammer-Gewinnspiel-1561824/",
-        "checkedAt": "2026-12-28T02:19:02.196585+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "email",
         "deadline": "",
         "facts": {}
       },
+      "emailSchema": 1,
+      "participationSchema": 1,
       "emailParticipation": {
         "to": "competitions@gwplc.com",
         "subject": "Warhammer+ Megagewinnspielaktion Dawn of War",
         "source": "https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/News/Gaming-PC-im-Ork-Look-Warhammer-Gewinnspiel-1561824/"
       },
-      "emailSchema": 1
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "12g-71441",
@@ -792,7 +841,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-28",
+      "extraChecked": "2026-12-29",
       "linkExtractionSchema": 2
     },
     {
@@ -805,7 +854,7 @@
       "needsReview": true,
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
-      "extraChecked": "2026-12-28",
+      "extraChecked": "2026-12-29",
       "linkExtractionSchema": 2
     },
     {
@@ -859,7 +908,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "LVM Versicherung",
@@ -870,11 +919,16 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://lvm-gaming.de/",
-        "checkedAt": "2026-12-28T02:19:02.196585+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "unknown",
         "deadline": "",
         "facts": {}
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
     },
     {
       "id": "12g-71566",
@@ -884,7 +938,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "EMP",
@@ -895,7 +949,7 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.emp.de/gewinnspiel/DE-00615.html?fdid=raffles&crefn1=countryVisibility&crefv1=DE",
-        "checkedAt": "2026-12-28T10:55:58.769235+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "form",
         "deadline": "2027-01-10",
         "facts": {
@@ -904,7 +958,12 @@
             "quote": "Registrierung erforderlich"
           }
         }
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "12g-71517",
@@ -978,11 +1037,16 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.ndr.de/n-joy/gewinnspiele/gewinnt-ein-smartphone-jetzt-in-der-ard-sounds-app-mitmachen,ardsounds-smartphone-gewinnspiel-108.html",
-        "checkedAt": "2026-12-28T02:19:02.196585+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "unknown",
         "deadline": "2027-01-10",
         "facts": {}
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
     },
     {
       "id": "12g-71436",
@@ -1043,7 +1107,7 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://escapegame-muenchen.de/gewinnspiel/",
-        "checkedAt": "2026-12-28T02:19:02.196585+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "unknown",
         "deadline": "",
         "facts": {
@@ -1056,7 +1120,12 @@
             "quote": "Wohnsitz in Deutschland"
           }
         }
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
     },
     {
       "id": "12g-70553",
@@ -1077,11 +1146,16 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.dbn.de/privatkunden/angebote/wintergewinnspiel/",
-        "checkedAt": "2026-12-28T02:19:02.196585+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "unknown",
         "deadline": "",
         "facts": {}
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
     },
     {
       "id": "12g-71979",
@@ -1091,7 +1165,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "SalzburgerLand",
@@ -1102,11 +1176,16 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.salzburgerland.com/de/via-culinaria-guide-gewinnspiel/",
-        "checkedAt": "2026-12-28T02:19:02.196585+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "form",
         "deadline": "",
         "facts": {}
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "12g-71993",
@@ -1116,7 +1195,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "HANSA-FLEX",
@@ -1127,28 +1206,40 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.hansa-flex.de/magazin/archiv/dezember-2026/gewinnspiel/",
-        "checkedAt": "2026-12-28T02:19:02.196585+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "unknown",
         "deadline": "",
         "facts": {}
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
     },
     {
       "id": "12g-71970",
-      "title": "Gewinnspiel · NDR ohne Newsletter/Social",
+      "title": "NDR Büttenwarder-Quiz: Hoodies gewinnen",
       "url": "https://www.12gewinn.de/gewinnspiel/71970-ndr-buttenwarder-quiz-hoodies-gewinnen",
       "end": "2027-01-03",
       "daily": false,
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
-      "review": "Gewinnspieldaten werden erneut geprüft",
-      "detailSchema": 8,
-      "detailChecked": "2026-12-20",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "detailSchema": 9,
+      "detailChecked": "2026-12-29",
       "directLinkSchema": 2,
       "brokenDirectUrl": "https://www.ndr.de/fernsehen/sendungen/neues_aus_buettenwarder/buettenwarder-106.html",
       "originalReview": "Originalseite derzeit nicht erreichbar oder nicht prüfbar",
-      "originalVerified": false
+      "originalVerified": false,
+      "twelveLinkAttempted": "2026-12-29T13:45:24.866214+01:00",
+      "linkExtractionSchema": 2,
+      "metadataSchema": 1,
+      "organizer": "NDR",
+      "prize": "Hoodie",
+      "prizeValue": "ca. 80 €",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-67917",
@@ -1169,11 +1260,16 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.kaufhaus-stolz.com/gewinnspiel-spielwaren-prospekt-2026",
-        "checkedAt": "2026-12-28T02:19:02.196585+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "unknown",
         "deadline": "",
         "facts": {}
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
     },
     {
       "id": "12g-71949",
@@ -1207,7 +1303,20 @@
       "prize": "E-Bike",
       "prizeValue": "8.999 €",
       "directUrl": "https://www.tour-magazin.de/rennraeder/gravel-bike/andreas-wellinger-mondraker-dusty-rr-gewinnspiel/",
-      "directLinkSchema": 2
+      "directLinkSchema": 2,
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "qualityFacts": {
+        "schema": 1,
+        "source": "https://www.tour-magazin.de/rennraeder/gravel-bike/andreas-wellinger-mondraker-dusty-rr-gewinnspiel/",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
+        "method": "unknown",
+        "deadline": "",
+        "facts": {}
+      },
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
     },
     {
       "id": "12g-72024",
@@ -1304,11 +1413,16 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://reisemobil-international.de/news-termine/gewinnspiele/cmt-selbstausbau-2027-daten-fakten-und-freikarten/",
-        "checkedAt": "2026-12-28T02:19:02.196585+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "form",
         "deadline": "2027-01-06",
         "facts": {}
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "12g-72115",
@@ -1329,7 +1443,7 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.mydealz.de/magazin/lidl-punkte-wrapped-quiz-gewinnspiel-78388",
-        "checkedAt": "2026-12-28T02:19:02.196585+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "unknown",
         "deadline": "",
         "facts": {
@@ -1338,7 +1452,12 @@
             "quote": "Wohnsitz in Deutschland"
           }
         }
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
     },
     {
       "id": "12g-72077",
@@ -1359,11 +1478,16 @@
       "qualityFacts": {
         "schema": 1,
         "source": "https://barettastudios.com/de/pages/giveaway",
-        "checkedAt": "2026-12-28T10:55:58.769235+01:00",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
         "method": "form",
         "deadline": "",
         "facts": {}
-      }
+      },
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
     },
     {
       "id": "12g-72094",
@@ -1450,9 +1574,7 @@
       "prize": "Fernseher",
       "prizeValue": "10.049 €",
       "directUrl": "https://www.pyroland-gewinnspiel.de/",
-      "directLinkSchema": 2,
-      "originalReview": "Originalseite derzeit nicht erreichbar oder nicht prüfbar",
-      "originalVerified": false
+      "directLinkSchema": 2
     },
     {
       "id": "12g-72227",
@@ -1462,7 +1584,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Bergsteiger",
@@ -1507,7 +1629,7 @@
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
       "linkExtractionSchema": 2,
-      "extraChecked": "2026-12-28"
+      "extraChecked": "2026-12-29"
     },
     {
       "id": "12g-71862",
@@ -1657,7 +1779,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "CHIP",
@@ -1704,9 +1826,7 @@
       "prize": "Hotelgutschein",
       "prizeValue": "1.250 €",
       "directUrl": "https://www.bestwestern.de/winterzeit26.html",
-      "directLinkSchema": 2,
-      "originalReview": "Originalseite derzeit nicht erreichbar oder nicht prüfbar",
-      "originalVerified": false
+      "directLinkSchema": 2
     },
     {
       "id": "12g-71624",
@@ -1716,7 +1836,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Lecker",
@@ -1761,7 +1881,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "TQ E-Bike",
@@ -1786,7 +1906,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Kleine Zeitung",
@@ -1831,7 +1951,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "GÜMA",
@@ -1861,7 +1981,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "TV Movie",
@@ -1986,7 +2106,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Nordkurier",
@@ -2011,7 +2131,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "famila",
@@ -2071,7 +2191,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Union Investment",
@@ -2121,7 +2241,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Hyundai",
@@ -2281,7 +2401,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Caravaning",
@@ -2476,9 +2596,7 @@
       "prize": "VIP-Tickets",
       "prizeValue": "250 €",
       "directUrl": "https://www.rewe.de/aktionen/gewinnspiele/preussen-muenster",
-      "directLinkSchema": 2,
-      "originalReview": "Originalseite derzeit nicht erreichbar oder nicht prüfbar",
-      "originalVerified": false
+      "directLinkSchema": 2
     },
     {
       "id": "12g-72510",
@@ -2516,7 +2634,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "REWE Reisen",
@@ -2566,7 +2684,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Astrowoche",
@@ -2591,7 +2709,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "LandIDEE",
@@ -2616,16 +2734,14 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Velomotion",
       "prize": "E-Bike",
       "prizeValue": "5.000 €",
       "directUrl": "https://velomotion.de/2026/12/santa-cruz-vala-al-deore/",
-      "directLinkSchema": 2,
-      "originalReview": "Originalseite derzeit nicht erreichbar oder nicht prüfbar",
-      "originalVerified": false
+      "directLinkSchema": 2
     },
     {
       "id": "12g-63644",
@@ -2752,9 +2868,7 @@
       "prize": "Reise",
       "prizeValue": "1.400 €",
       "directUrl": "https://catalog.xxxlutz.de/frontend/catalogs/1293395/26/pdf/save/bk_15.pdf",
-      "directLinkSchema": 2,
-      "originalReview": "Originalseite derzeit nicht erreichbar oder nicht prüfbar",
-      "originalVerified": false
+      "directLinkSchema": 2
     },
     {
       "id": "12g-72687",
@@ -2764,7 +2878,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Mein Schiff",
@@ -2789,7 +2903,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Oui",
@@ -2814,7 +2928,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Alternate",
@@ -2839,7 +2953,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Astrowoche",
@@ -2847,8 +2961,6 @@
       "prizeValue": "560 €",
       "directUrl": "https://www.astrowoche.de/gewinnspiele/nintendo-switch-2-mit-modernem-zelda-klassiker",
       "directLinkSchema": 2,
-      "participationSchema": 1,
-      "emailSchema": 1,
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.astrowoche.de/gewinnspiele/nintendo-switch-2-mit-modernem-zelda-klassiker",
@@ -2858,8 +2970,10 @@
         "facts": {}
       },
       "originalChecked": "2026-12-29",
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt",
       "originalVerified": false,
-      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
+      "participationSchema": 1,
+      "emailSchema": 1
     },
     {
       "id": "12g-72693",
@@ -2877,8 +2991,6 @@
       "prizeValue": "4.700 €",
       "directUrl": "https://www.tesdorpf.de/gewinnspiel-alt/",
       "directLinkSchema": 2,
-      "participationSchema": 1,
-      "emailSchema": 1,
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.tesdorpf.de/gewinnspiel-alt/",
@@ -2888,8 +3000,10 @@
         "facts": {}
       },
       "originalChecked": "2026-12-29",
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt",
       "originalVerified": false,
-      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
+      "participationSchema": 1,
+      "emailSchema": 1
     },
     {
       "id": "12g-72717",
@@ -2899,16 +3013,14 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Louis",
       "prize": "Geschenkgutschein",
       "prizeValue": "1.200 €",
       "directUrl": "https://www.louis.eu/de-eu/magazin/gewinnspiel",
-      "directLinkSchema": 2,
-      "originalReview": "Originalseite derzeit nicht erreichbar oder nicht prüfbar",
-      "originalVerified": false
+      "directLinkSchema": 2
     },
     {
       "id": "12g-72212",
@@ -2918,7 +3030,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Saucy",
@@ -2926,8 +3038,6 @@
       "prizeValue": "2.299 €",
       "directUrl": "https://www.ssaucy.com/giveaway",
       "directLinkSchema": 2,
-      "participationSchema": 1,
-      "emailSchema": 1,
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.ssaucy.com/giveaway",
@@ -2937,8 +3047,10 @@
         "facts": {}
       },
       "originalChecked": "2026-12-29",
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt",
       "originalVerified": false,
-      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
+      "participationSchema": 1,
+      "emailSchema": 1
     },
     {
       "id": "12g-72709",
@@ -2973,8 +3085,6 @@
       "prizeValue": "3.047 €",
       "directUrl": "https://service.bnn.de/gewinnspiel-news-app",
       "directLinkSchema": 2,
-      "participationSchema": 1,
-      "emailSchema": 1,
       "qualityFacts": {
         "schema": 1,
         "source": "https://service.bnn.de/gewinnspiel-news-app",
@@ -2989,8 +3099,10 @@
         }
       },
       "originalChecked": "2026-12-29",
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen",
       "originalVerified": false,
-      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
+      "participationSchema": 1,
+      "emailSchema": 1
     },
     {
       "id": "12g-72808",
@@ -3007,9 +3119,7 @@
       "prize": "Kaffeevollautomat",
       "prizeValue": "1.932 €",
       "directUrl": "https://www.melitta.de/gewinnspiele",
-      "directLinkSchema": 2,
-      "originalReview": "Originalseite derzeit nicht erreichbar oder nicht prüfbar",
-      "originalVerified": false
+      "directLinkSchema": 2
     },
     {
       "id": "12g-72722",
@@ -3027,8 +3137,6 @@
       "prizeValue": "1.500 €",
       "directUrl": "https://gewinnspielwelt.net/gewinnspiele/aw-magazin-auszeit-im-glockna-gewinnen",
       "directLinkSchema": 2,
-      "participationSchema": 1,
-      "emailSchema": 1,
       "qualityFacts": {
         "schema": 1,
         "source": "https://gewinnspielwelt.net/gewinnspiele/aw-magazin-auszeit-im-glockna-gewinnen",
@@ -3047,8 +3155,10 @@
         }
       },
       "originalChecked": "2026-12-29",
+      "originalReview": "Originalseite geprüft; Bedingungen noch offen",
       "originalVerified": false,
-      "originalReview": "Originalseite geprüft; Bedingungen noch offen"
+      "participationSchema": 1,
+      "emailSchema": 1
     },
     {
       "id": "12g-72193",
@@ -3065,9 +3175,7 @@
       "prize": "E-Gitarren-Paket",
       "prizeValue": "4.255 €",
       "directUrl": "https://es.fender.com/pages/american-professional-bundle-giveaway?shpxid=4ede5583-21f8-43dd-9b2e-a2f3d9312dbe",
-      "directLinkSchema": 2,
-      "originalReview": "Originalseite derzeit nicht erreichbar oder nicht prüfbar",
-      "originalVerified": false
+      "directLinkSchema": 2
     },
     {
       "id": "12g-72721",
@@ -3077,7 +3185,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "sôltē Studios",
@@ -3085,8 +3193,6 @@
       "prizeValue": "6.930 €",
       "directUrl": "https://soltestudios.de/pages/gewinnspiel",
       "directLinkSchema": 2,
-      "participationSchema": 1,
-      "emailSchema": 1,
       "qualityFacts": {
         "schema": 1,
         "source": "https://soltestudios.de/pages/gewinnspiel",
@@ -3101,8 +3207,10 @@
         }
       },
       "originalChecked": "2026-12-29",
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt",
       "originalVerified": false,
-      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
+      "participationSchema": 1,
+      "emailSchema": 1
     },
     {
       "id": "niche-652f357eba5d7f20f6a0",
@@ -3143,9 +3251,7 @@
       "prize": "Reise",
       "prizeValue": "8.000 €",
       "directUrl": "https://www.sport-conrad.com/blog/gewinnspiel-head-freeride-safari-kanada",
-      "directLinkSchema": 2,
-      "originalReview": "Originalseite derzeit nicht erreichbar oder nicht prüfbar",
-      "originalVerified": false
+      "directLinkSchema": 2
     },
     {
       "id": "12g-72727",
@@ -3155,7 +3261,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "BUNTE",
@@ -3163,8 +3269,6 @@
       "prizeValue": "3.400 €",
       "directUrl": "https://de.nachrichten.yahoo.com/erpfendorf-kitzb%C3%BCheler-alpen-bunte-gewinnspiel-154000836.html",
       "directLinkSchema": 2,
-      "participationSchema": 1,
-      "emailSchema": 1,
       "qualityFacts": {
         "schema": 1,
         "source": "https://de.nachrichten.yahoo.com/erpfendorf-kitzb%C3%BCheler-alpen-bunte-gewinnspiel-154000836.html",
@@ -3174,8 +3278,10 @@
         "facts": {}
       },
       "originalChecked": "2026-12-29",
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt",
       "originalVerified": false,
-      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
+      "participationSchema": 1,
+      "emailSchema": 1
     },
     {
       "id": "extra-8198590b30c8c53bd12c",
@@ -3188,7 +3294,7 @@
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
       "linkExtractionSchema": 2,
-      "extraChecked": "2026-12-28"
+      "extraChecked": "2026-12-29"
     },
     {
       "id": "extra-1887fd881d8342d3c85c",
@@ -3201,7 +3307,7 @@
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
       "linkExtractionSchema": 2,
-      "extraChecked": "2026-12-28"
+      "extraChecked": "2026-12-29"
     },
     {
       "id": "12g-72839",
@@ -3218,9 +3324,7 @@
       "prize": "Einkaufsgutschein",
       "prizeValue": "20.000 €",
       "directUrl": "https://bk-publish.blaetterkatalog.de/frontend/mvc/elementVersion/doublePage?elementId=1386027&versionNumber=2&type=save&pageNumbers=6,7",
-      "directLinkSchema": 2,
-      "originalReview": "Originalseite derzeit nicht erreichbar oder nicht prüfbar",
-      "originalVerified": false
+      "directLinkSchema": 2
     },
     {
       "id": "12g-72851",
@@ -3238,8 +3342,6 @@
       "prizeValue": "20.000 €",
       "directUrl": "https://filiale.kaufland.de/highlights/gewinnspiele/silvester.html",
       "directLinkSchema": 2,
-      "participationSchema": 1,
-      "emailSchema": 1,
       "qualityFacts": {
         "schema": 1,
         "source": "https://filiale.kaufland.de/highlights/gewinnspiele/silvester.html",
@@ -3258,8 +3360,10 @@
         }
       },
       "originalChecked": "2026-12-29",
+      "originalReview": "Originalseite geprüft; Bedingungen vollständig bestätigt",
       "originalVerified": true,
-      "originalReview": "Originalseite geprüft; Bedingungen vollständig bestätigt"
+      "participationSchema": 1,
+      "emailSchema": 1
     },
     {
       "id": "12g-72861",
@@ -3277,8 +3381,6 @@
       "prizeValue": "5.300 €",
       "directUrl": "https://www.twl.de/privatkunden",
       "directLinkSchema": 2,
-      "participationSchema": 1,
-      "emailSchema": 1,
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.twl.de/privatkunden",
@@ -3288,8 +3390,10 @@
         "facts": {}
       },
       "originalChecked": "2026-12-29",
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt",
       "originalVerified": false,
-      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
+      "participationSchema": 1,
+      "emailSchema": 1
     },
     {
       "id": "12g-72819",
@@ -3299,7 +3403,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Nvidia",
@@ -3307,8 +3411,6 @@
       "prizeValue": "2.500 €",
       "directUrl": "https://www.notebookcheck.com/Nvidia-verlost-eine-GeForce-RTX-5090-zum-Jahresende.1486972.0.html",
       "directLinkSchema": 2,
-      "participationSchema": 1,
-      "emailSchema": 1,
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.notebookcheck.com/Nvidia-verlost-eine-GeForce-RTX-5090-zum-Jahresende.1486972.0.html",
@@ -3318,8 +3420,10 @@
         "facts": {}
       },
       "originalChecked": "2026-12-29",
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt",
       "originalVerified": false,
-      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
+      "participationSchema": 1,
+      "emailSchema": 1
     },
     {
       "id": "12g-72846",
@@ -3329,7 +3433,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Grafschafter Nachrichten",
@@ -3352,8 +3456,6 @@
       "prizeValue": "680 €",
       "directUrl": "https://hiphop.de/voting",
       "directLinkSchema": 2,
-      "participationSchema": 1,
-      "emailSchema": 1,
       "qualityFacts": {
         "schema": 1,
         "source": "https://hiphop.de/voting",
@@ -3363,8 +3465,10 @@
         "facts": {}
       },
       "originalChecked": "2026-12-29",
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt",
       "originalVerified": false,
-      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
+      "participationSchema": 1,
+      "emailSchema": 1
     },
     {
       "id": "12g-72847",
@@ -3374,7 +3478,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "TV Movie",
@@ -3382,8 +3486,6 @@
       "prizeValue": "1.650 €",
       "directUrl": "https://www.tvmovie.de/gewinnspiele/gewinne-aufenthalt-im-europa-park-erlebnis-resort",
       "directLinkSchema": 2,
-      "participationSchema": 1,
-      "emailSchema": 1,
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.tvmovie.de/gewinnspiele/gewinne-aufenthalt-im-europa-park-erlebnis-resort",
@@ -3393,8 +3495,10 @@
         "facts": {}
       },
       "originalChecked": "2026-12-29",
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt",
       "originalVerified": false,
-      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
+      "participationSchema": 1,
+      "emailSchema": 1
     },
     {
       "id": "12g-72780",
@@ -3412,8 +3516,6 @@
       "prizeValue": "20.730 €",
       "directUrl": "https://www.kleinezeitung.at/artikel/41559258/30-kurzurlaube-fuer-zwei-personen-zu-gewinnen",
       "directLinkSchema": 2,
-      "participationSchema": 1,
-      "emailSchema": 1,
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.kleinezeitung.at/artikel/41559258/30-kurzurlaube-fuer-zwei-personen-zu-gewinnen",
@@ -3423,8 +3525,10 @@
         "facts": {}
       },
       "originalChecked": "2026-12-29",
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt",
       "originalVerified": false,
-      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
+      "participationSchema": 1,
+      "emailSchema": 1
     },
     {
       "id": "12g-71357",
@@ -3468,7 +3572,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Microsoft",
@@ -3485,7 +3589,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Sagasser",
@@ -3502,7 +3606,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Bayern Digital Radio",
@@ -3587,7 +3691,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Real Madrid",
@@ -3604,7 +3708,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Weinviertel",
@@ -3655,7 +3759,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "NN.de",
@@ -3689,7 +3793,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Müller",
@@ -3723,7 +3827,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Rossmann",
@@ -3740,7 +3844,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Wellnessfinder",
@@ -3891,7 +3995,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "SplashGames",
@@ -3908,7 +4012,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Thule",
@@ -3919,17 +4023,19 @@
     },
     {
       "id": "12g-71565",
-      "title": "Gewinnspiel · EMP ohne Newsletter/Social",
+      "title": "EMP Gewinnspiel: 2x2 Tickets Rock am Ring 2027",
       "url": "https://www.12gewinn.de/gewinnspiel/71565-emp-gewinnspiel-2x2-tickets-rock-am-ring-2027",
       "end": "2027-01-10",
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
-      "review": "Gewinnspieldaten werden erneut geprüft",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "metadataSchema": 1,
+      "organizer": "EMP",
+      "prize": "Festival-Tickets",
+      "prizeValue": "1.400 €",
       "directUrl": "https://www.emp.de/gewinnspiel/DE-00614.html?fdid=raffles&crefn1=countryVisibility&crefv1=DE",
-      "detailSchema": 8,
-      "detailChecked": "2026-12-25",
       "directLinkSchema": 2
     },
     {
@@ -3940,7 +4046,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Absolut Fussball",
@@ -3957,7 +4063,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Microsoft",
@@ -3974,7 +4080,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Recruiting NOW",
@@ -3991,7 +4097,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Leipzig",
@@ -4008,7 +4114,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Gameswelt",
@@ -4042,7 +4148,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Giga",
@@ -4074,7 +4180,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Dr. Haas GmbH",
@@ -4095,7 +4201,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "MeinBezirk",
@@ -4151,7 +4257,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Snowboarder MBM",
@@ -4198,7 +4304,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Schwetzinger Zeitung",
@@ -4219,7 +4325,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "MyCare",
@@ -4243,7 +4349,7 @@
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
       "linkExtractionSchema": 2,
-      "extraChecked": "2026-12-28"
+      "extraChecked": "2026-12-29"
     },
     {
       "id": "extra-97ba3303b3c4bd577fd8",
@@ -4256,7 +4362,7 @@
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
       "linkExtractionSchema": 2,
-      "extraChecked": "2026-12-28"
+      "extraChecked": "2026-12-29"
     },
     {
       "id": "extra-1090273913325a4e7dff",
@@ -4269,7 +4375,7 @@
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
       "linkExtractionSchema": 2,
-      "extraChecked": "2026-12-28"
+      "extraChecked": "2026-12-29"
     },
     {
       "id": "extra-b8b3c89382e007fc8732",
@@ -4282,7 +4388,7 @@
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
       "linkExtractionSchema": 2,
-      "extraChecked": "2026-12-28"
+      "extraChecked": "2026-12-29"
     },
     {
       "id": "extra-e3d4779935499341b27e",
@@ -4295,7 +4401,7 @@
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
       "linkExtractionSchema": 2,
-      "extraChecked": "2026-12-28"
+      "extraChecked": "2026-12-29"
     },
     {
       "id": "extra-1332c1314a93df5510fd",
@@ -4308,7 +4414,7 @@
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
       "linkExtractionSchema": 2,
-      "extraChecked": "2026-12-28"
+      "extraChecked": "2026-12-29"
     },
     {
       "id": "12g-72911",
@@ -4443,7 +4549,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Duracell",
@@ -4464,7 +4570,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "metadataSchema": 1,
       "organizer": "Penninger",
@@ -4485,7 +4591,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Hapag-Lloyd Cruises",
@@ -4527,7 +4633,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Rewe",
@@ -4608,7 +4714,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Lecker",
@@ -4623,7 +4729,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "PlayStation",
@@ -4638,7 +4744,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Lecker",
@@ -4653,7 +4759,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "MySelf",
@@ -4689,7 +4795,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Harenberg Kalender",
@@ -4707,7 +4813,7 @@
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
       "linkExtractionSchema": 2,
-      "extraChecked": "2026-12-28"
+      "extraChecked": "2026-12-29"
     },
     {
       "id": "12g-72933",
@@ -4717,7 +4823,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "ARMBANDUHREN – Das Magazin",
@@ -4747,7 +4853,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Spieletester.de",
@@ -4789,7 +4895,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Lavazza",
@@ -4846,7 +4952,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "NextGenGamersNet",
@@ -4879,7 +4985,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "SCM Verlagsgruppe",
@@ -4911,7 +5017,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Openbank",
@@ -4932,7 +5038,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Autozentrum Dobler",
@@ -4953,7 +5059,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Aurimentum",
@@ -5040,7 +5146,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Gameswelt",
@@ -5102,7 +5208,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "metadataSchema": 1,
       "organizer": "EatSmarter",
@@ -5267,7 +5373,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Bike-Magazin",
@@ -5350,7 +5456,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "The Watchmaker",
@@ -5371,7 +5477,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "ARMBANDUHREN – Das Magazin",
@@ -5437,7 +5543,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "CHECK24",
@@ -5520,7 +5626,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Raiffeisen Niederösterreich-Wien",
@@ -5574,15 +5680,15 @@
       "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
-      "detailSchema": 9,
-      "detailChecked": "2026-12-27",
       "organizer": "Thienemann",
       "prize": "Handpuppe",
-      "prizeValue": "ca. 425 €",
+      "prizeValue": "425 €",
       "directUrl": "https://www.thienemann.de/gewinnspiele/30-jahre-kleiner-rabe-socke-gewinnspiel",
       "directLinkSchema": 2,
-      "linkExtractionSchema": 2,
-      "conditionsSchema": 2
+      "detailSchema": 9,
+      "detailChecked": "2026-12-27",
+      "conditionsSchema": 2,
+      "linkExtractionSchema": 2
     },
     {
       "id": "12g-71023",
@@ -5592,7 +5698,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Bau-Welt",
@@ -5651,7 +5757,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Wochenspiegel Online",
@@ -5714,7 +5820,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Elle",
@@ -5772,7 +5878,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Deutsches Weininstitut",
@@ -5805,7 +5911,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "DEX Magazin",
@@ -5820,7 +5926,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "M. DuMont Schauberg",
@@ -5858,11 +5964,18 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "MediaMarkt",
       "prize": "Notebook",
-      "prizeValue": "1.550 €"
+      "prizeValue": "ca. 1.550 €",
+      "twelveLinkAttempted": "2026-12-29T13:45:24.866214+01:00",
+      "directUrl": "https://www.mediamarkt.de/de/content/it-informatik/software-apps/microsoft-365-abo-modelle-erklaert",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "detailSchema": 9,
+      "detailChecked": "2026-12-29",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-72959",
@@ -5939,7 +6052,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "KNAX",
@@ -5976,7 +6089,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Billabong",
@@ -6079,7 +6192,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Literaturcafe",
@@ -6100,7 +6213,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Beyond Pixels",
@@ -6115,7 +6228,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "FUNKE FUN",
@@ -6130,7 +6243,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Tennis Magazin",
@@ -6145,7 +6258,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Gefako",
@@ -6182,7 +6295,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Familyflair",
@@ -6204,7 +6317,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "WEINBERGMAIER",
@@ -6234,7 +6347,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "WMN",
@@ -6271,7 +6384,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Snow Space Salzburg",
@@ -6308,7 +6421,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Homeplaza",
@@ -6323,7 +6436,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Hardware-Inside",
@@ -6345,7 +6458,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "FUNKE FUN",
@@ -6360,7 +6473,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Beurer",
@@ -6404,7 +6517,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "FUNKE FUN",
@@ -6464,7 +6577,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "SnowOnline",
@@ -6486,7 +6599,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Stadtwerke Zeitung",
@@ -6521,14 +6634,14 @@
       "metadataSchema": 1,
       "organizer": "Mankau Verlag",
       "prize": "Buch",
-      "prizeValue": "ca. 56 €",
+      "prizeValue": "56 €",
       "twelveLinkAttempted": "2026-12-28T02:19:02.196585+01:00",
       "directUrl": "https://mankau-verlag.de/pages/newsletter-umfrage",
       "directLinkSchema": 2,
-      "linkExtractionSchema": 2,
       "detailSchema": 9,
       "detailChecked": "2026-12-28",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "linkExtractionSchema": 2
     },
     {
       "id": "12g-68218",
@@ -6538,7 +6651,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Agrarfrost",
@@ -6599,7 +6712,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "BioMarkt",
@@ -6658,7 +6771,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "LandIDEE",
@@ -6710,7 +6823,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "metadataSchema": 1,
       "organizer": "Nestlé",
@@ -6732,7 +6845,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Getränkepost",
@@ -6753,7 +6866,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Cosmopolitan",
@@ -6874,7 +6987,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Lecker",
@@ -6889,7 +7002,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Lecker",
@@ -6910,7 +7023,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Leipzig Tourismus",
@@ -6953,7 +7066,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "eoto",
@@ -7019,7 +7132,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "TV Digital",
@@ -7130,7 +7243,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "DIALOG telekom",
@@ -7145,7 +7258,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Reiseplaza",
@@ -7160,7 +7273,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "mucki Protein",
@@ -7242,7 +7355,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Boesche",
@@ -7257,7 +7370,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Landessparkasse zu Oldenburg",
@@ -7272,7 +7385,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "metadataSchema": 1,
       "organizer": "go.Rheinland",
@@ -7294,7 +7407,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Sartiaperitivo",
@@ -7357,7 +7470,7 @@
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
       "linkExtractionSchema": 2,
-      "extraChecked": "2026-12-28"
+      "extraChecked": "2026-12-29"
     },
     {
       "id": "extra-9949b3247b81c3f2de2d",
@@ -7370,7 +7483,7 @@
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
       "linkExtractionSchema": 2,
-      "extraChecked": "2026-12-28"
+      "extraChecked": "2026-12-29"
     },
     {
       "id": "extra-616307ceea9344967c2e",
@@ -7383,7 +7496,7 @@
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
       "linkExtractionSchema": 2,
-      "extraChecked": "2026-12-28"
+      "extraChecked": "2026-12-29"
     },
     {
       "id": "extra-c302d5ea52f3cc8e77f0",
@@ -7396,7 +7509,7 @@
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
       "linkExtractionSchema": 2,
-      "extraChecked": "2026-12-28"
+      "extraChecked": "2026-12-29"
     },
     {
       "id": "12g-72771",
@@ -7406,7 +7519,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Onmeda",
@@ -7444,11 +7557,18 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Uelzener Presse",
       "prize": "Buch",
-      "prizeValue": "85 €"
+      "prizeValue": "85 €",
+      "twelveLinkAttempted": "2026-12-29T13:45:24.866214+01:00",
+      "directUrl": "https://uelzener-presse.de/2026/12/20/buchverlosung-von-liebe-und-kummer-von-andrea-lauer/",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "detailSchema": 9,
+      "detailChecked": "2026-12-29",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-72297",
@@ -7555,7 +7675,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Hitradio antenne 1",
@@ -7577,7 +7697,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Bebivita",
@@ -7600,11 +7720,18 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "PAYBACK",
       "prize": "Extra-Punkte",
-      "prizeValue": "1.012 €"
+      "prizeValue": "ca. 1.012 €",
+      "twelveLinkAttempted": "2026-12-29T13:45:24.866214+01:00",
+      "directUrl": "https://www.payback.de/info/tnb/gewinnspiel-thalia",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "detailSchema": 9,
+      "detailChecked": "2026-12-29",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-67544",
@@ -7636,7 +7763,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "connect professional",
@@ -7681,22 +7808,15 @@
         "to": "info@lapk-bayern.de",
         "subject": "",
         "source": "https://www.lapk-bayern.de/das-apk-weihnachtsraetsel-gewinnspiel-2026"
+      },
+      "qualityFacts": {
+        "schema": 1,
+        "source": "https://www.lapk-bayern.de/das-apk-weihnachtsraetsel-gewinnspiel-2026",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
+        "method": "email",
+        "deadline": "2026-12-31",
+        "facts": {}
       }
-    },
-    {
-      "id": "12g-73089",
-      "title": "Canon verlost EOS R6 Mark III Kamera und weitere Preise",
-      "url": "https://www.12gewinn.de/gewinnspiel/73089-canon-verlost-eos-r6-mark-iii-kamera-und-weitere-preise",
-      "end": "2027-01-03",
-      "daily": false,
-      "instagram": false,
-      "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele-ohne-newsletter",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
-      "metadataSchema": 1,
-      "organizer": "Canon",
-      "prize": "Kamera",
-      "prizeValue": "4.860 €"
     },
     {
       "id": "12g-73103",
@@ -7715,10 +7835,10 @@
       "twelveLinkAttempted": "2026-12-29T04:45:32.359660+01:00",
       "directUrl": "https://www.tvmovie.de/gewinnspiele/perwoll-renew-7-und-mydays-gutschein-gewinnen",
       "directLinkSchema": 2,
-      "linkExtractionSchema": 2,
       "detailSchema": 9,
       "detailChecked": "2026-12-29",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "linkExtractionSchema": 2
     },
     {
       "id": "12g-73109",
@@ -7743,7 +7863,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "BLICK.de",
@@ -7788,7 +7908,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Genussmänner",
@@ -7847,7 +7967,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Gardenplaza",
@@ -7862,7 +7982,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Bergwelten",
@@ -7877,7 +7997,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "heine",
@@ -7892,7 +8012,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Luxusbetten24",
@@ -7907,7 +8027,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "SportFits",
@@ -7929,7 +8049,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Falstaff HappyLife",
@@ -7989,7 +8109,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Mixx Online",
@@ -8004,7 +8124,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Finkbeiner",
@@ -8041,7 +8161,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "KölnerLeben",
@@ -8063,7 +8183,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Schmallenberger Sauerland Tourismus",
@@ -8086,11 +8206,18 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Das Haus",
       "prize": "Reise",
-      "prizeValue": "1.200 €"
+      "prizeValue": "1.200 €",
+      "twelveLinkAttempted": "2026-12-29T13:45:24.866214+01:00",
+      "directUrl": "https://www.haus.de/magazin/kwr-dezember-40212",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "detailSchema": 9,
+      "detailChecked": "2026-12-29",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-67734",
@@ -8211,7 +8338,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "AGIL Das Magazin",
@@ -8241,7 +8368,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Bergzeit",
@@ -8293,7 +8420,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Rindchen",
@@ -8359,7 +8486,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "LandesSportBund Niedersachsen",
@@ -8374,7 +8501,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=2",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Rottler",
@@ -8389,7 +8516,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "FUNKE FUN",
@@ -8404,7 +8531,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Ostsee-Holstein-Tourismus",
@@ -8465,7 +8592,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "GameStar",
@@ -8480,7 +8607,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Sole Felsen Welt",
@@ -8502,7 +8629,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "TV Spielfilm",
@@ -8546,7 +8673,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "DC Shoes",
@@ -8626,7 +8753,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Couchstyle",
@@ -8641,19 +8768,19 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Prisma",
       "prize": "Streaming-Paket",
-      "prizeValue": "ca. 804 €",
+      "prizeValue": "804 €",
       "twelveLinkAttempted": "2026-12-29T04:45:32.359660+01:00",
       "directUrl": "https://www.prisma.de/magazin/gewinnspiele/Das-grosse-prisma-Silvestergewinnspiel,58613475",
       "directLinkSchema": 2,
-      "linkExtractionSchema": 2,
       "detailSchema": 9,
       "detailChecked": "2026-12-29",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "linkExtractionSchema": 2
     },
     {
       "id": "12g-70909",
@@ -8663,7 +8790,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "metadataSchema": 1,
       "organizer": "AXA",
@@ -8685,7 +8812,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Label Kitchen",
@@ -8744,7 +8871,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Mucke und mehr",
@@ -8759,7 +8886,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Kölner Stadt-Anzeiger",
@@ -8811,7 +8938,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "AMAZONA",
@@ -8833,7 +8960,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Dr. Haas GmbH",
@@ -8842,10 +8969,10 @@
       "twelveLinkAttempted": "2026-12-28T10:55:58.769235+01:00",
       "directUrl": "https://www.mannheimer-morgen.de/leben_artikel,-freizeit-fred-fuchs-familiengewinnspiel-2026-_arid,1614458.html",
       "directLinkSchema": 2,
-      "linkExtractionSchema": 2,
       "detailSchema": 9,
       "detailChecked": "2026-12-28",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "linkExtractionSchema": 2
     },
     {
       "id": "12g-71746",
@@ -8864,10 +8991,10 @@
       "twelveLinkAttempted": "2026-12-28T10:55:58.769235+01:00",
       "directUrl": "https://www.ava-may.de/pages/werde-teil-unserer-community-b",
       "directLinkSchema": 2,
-      "linkExtractionSchema": 2,
       "detailSchema": 9,
       "detailChecked": "2026-12-28",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "linkExtractionSchema": 2
     },
     {
       "id": "12g-68180",
@@ -8877,7 +9004,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "AOK Baden-Württemberg",
@@ -8984,7 +9111,7 @@
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
       "linkExtractionSchema": 2,
-      "extraChecked": "2026-12-28"
+      "extraChecked": "2026-12-29"
     },
     {
       "id": "extra-307485b92ceccb1a3a5f",
@@ -8997,7 +9124,7 @@
       "instagram": false,
       "review": "Neue Quelle: Teilnahmebedingungen prüfen",
       "linkExtractionSchema": 2,
-      "extraChecked": "2026-12-28"
+      "extraChecked": "2026-12-29"
     },
     {
       "id": "12g-73130",
@@ -9059,7 +9186,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=4",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "O2",
@@ -9089,7 +9216,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "metadataSchema": 1,
       "organizer": "dm",
@@ -9155,7 +9282,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Heute",
@@ -9170,7 +9297,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Patriotenshop",
@@ -9216,10 +9343,10 @@
       "twelveLinkAttempted": "2026-12-28T21:53:01.145508+01:00",
       "directUrl": "https://emmis-feinkost.de/gewinnspiel-dr-emkus/",
       "directLinkSchema": 2,
-      "linkExtractionSchema": 2,
       "detailSchema": 9,
       "detailChecked": "2026-12-28",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "linkExtractionSchema": 2
     },
     {
       "id": "12g-72900",
@@ -9266,7 +9393,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "LandIDEE",
@@ -9296,7 +9423,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "TV Digital",
@@ -9333,7 +9460,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Gardenplaza",
@@ -9348,7 +9475,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "FUNKE FUN",
@@ -9363,7 +9490,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Piper",
@@ -9415,7 +9542,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Vintage.com",
@@ -9431,11 +9558,18 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Rewe",
       "prize": "Produkttestpaket",
-      "prizeValue": "30.000 €"
+      "prizeValue": "ca. 30.000 €",
+      "twelveLinkAttempted": "2026-12-29T13:45:24.866214+01:00",
+      "directUrl": "https://produkttests.rewe.de/test/ja/joghurtnachgriechischerart",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "detailSchema": 9,
+      "detailChecked": "2026-12-29",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-73153",
@@ -9445,19 +9579,19 @@
       "daily": false,
       "instagram": false,
       "needsReview": false,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
       "review": "Quelle bestätigt kostenlose Teilnahme, Wohnsitz Deutschland",
       "metadataSchema": 1,
       "organizer": "Ahoi Leipzig",
       "prize": "Reise",
-      "prizeValue": "ca. 240 €",
+      "prizeValue": "240 €",
       "twelveLinkAttempted": "2026-12-29T04:45:32.359660+01:00",
       "directUrl": "https://ahoi-leipzig.de/artikel/1-x-2-uebernachtungen-fuer-2-personen-im-doppelzimmer-inklusive-fruehstueck-im-hotel-am-buehl-6796/",
       "directLinkSchema": 2,
-      "linkExtractionSchema": 2,
       "detailSchema": 9,
       "detailChecked": "2026-12-29",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "linkExtractionSchema": 2
     },
     {
       "id": "12g-69336",
@@ -9467,7 +9601,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Tecworld",
@@ -9476,10 +9610,10 @@
       "twelveLinkAttempted": "2026-12-29T04:45:32.359660+01:00",
       "directUrl": "https://www.tecworld.com/gewinnspiel-besserwisser-quiz-dezember-2026/",
       "directLinkSchema": 2,
-      "linkExtractionSchema": 2,
       "detailSchema": 9,
       "detailChecked": "2026-12-29",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "linkExtractionSchema": 2
     },
     {
       "id": "12g-57210",
@@ -9489,7 +9623,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "77 Diamonds",
@@ -9498,10 +9632,10 @@
       "twelveLinkAttempted": "2026-12-29T04:45:32.359660+01:00",
       "directUrl": "https://www.77diamonds.com/de/nehmen-sie-an-unserer-verlosung-teil",
       "directLinkSchema": 2,
-      "linkExtractionSchema": 2,
       "detailSchema": 9,
       "detailChecked": "2026-12-29",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "linkExtractionSchema": 2
     },
     {
       "id": "12g-66263",
@@ -9548,7 +9682,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Autozeitung",
@@ -9563,12 +9697,19 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "DAZN",
       "prize": "Fitness-First-Mitgliedschaft",
-      "prizeValue": "1.980 €"
+      "prizeValue": "ca. 1.980 €",
+      "twelveLinkAttempted": "2026-12-29T13:45:24.866214+01:00",
+      "directUrl": "https://www.dazn.com/de-DE/news/darts/fitness-first-x-dazn-gewinnspiel-teilnahme-und-wettbewerbsbedingungen/a6vv3rhhxab21m5k9gmjdgm8j",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "detailSchema": 9,
+      "detailChecked": "2026-12-29",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-62651",
@@ -9578,7 +9719,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Esmark",
@@ -9587,10 +9728,10 @@
       "twelveLinkAttempted": "2026-12-29T04:45:32.359660+01:00",
       "directUrl": "https://esmark.de/newsletter/",
       "directLinkSchema": 2,
-      "linkExtractionSchema": 2,
       "detailSchema": 9,
       "detailChecked": "2026-12-29",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "linkExtractionSchema": 2
     },
     {
       "id": "12g-62257",
@@ -9616,11 +9757,18 @@
       "instagram": false,
       "needsReview": true,
       "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "ALEX",
       "prize": "Gutschein",
-      "prizeValue": "25 €"
+      "prizeValue": "ca. 25 €",
+      "twelveLinkAttempted": "2026-12-29T13:45:24.866214+01:00",
+      "directUrl": "https://wiesbaden.port01.com/gewinnspiele/Wiesbaden/Se_Aussichten_im_ALEX_So_lecker_wirds_in_der_kalten_Jahreszeit-33-2711.htm",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "detailSchema": 9,
+      "detailChecked": "2026-12-29",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-62163",
@@ -9652,7 +9800,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Burger King",
@@ -9667,7 +9815,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Weekend",
@@ -9682,12 +9830,19 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=5",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=6",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Autozeitung",
       "prize": "Gutschein",
-      "prizeValue": "262 €"
+      "prizeValue": "262 €",
+      "twelveLinkAttempted": "2026-12-29T13:45:24.866214+01:00",
+      "directUrl": "https://www.autozeitung.de/gewinnspiele/perwoll-renew-7-und-mydays-gutschein-gewinnen",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "detailSchema": 9,
+      "detailChecked": "2026-12-29",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-73191",
@@ -9697,7 +9852,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=3",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Tenorshare",
@@ -9712,7 +9867,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Erwachsenenhotels.com",
@@ -9727,19 +9882,19 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Tag24",
       "prize": "Eintrittskarten",
-      "prizeValue": "ca. 74 €",
+      "prizeValue": "74 €",
       "twelveLinkAttempted": "2026-12-29T04:45:32.359660+01:00",
       "directUrl": "https://www.tag24.de/anzeige/intersport-gue-sport-skiwand-angebote-alpin-ski-salomon-blizzard-angebote-fis-weltcup-klingenthal-3559252",
       "directLinkSchema": 2,
-      "linkExtractionSchema": 2,
       "detailSchema": 9,
       "detailChecked": "2026-12-29",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "linkExtractionSchema": 2
     },
     {
       "id": "12g-73166",
@@ -9749,7 +9904,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "SWR4",
@@ -9764,7 +9919,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=10",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "SHZ",
@@ -9773,10 +9928,10 @@
       "twelveLinkAttempted": "2026-12-29T04:45:32.359660+01:00",
       "directUrl": "https://www.shz.de/deutschland-welt/schleswig-holstein/artikel/quiz-zu-80-jahren-schleswig-holstein-staedtetrip-als-gewinn-51223245",
       "directLinkSchema": 2,
-      "linkExtractionSchema": 2,
       "detailSchema": 9,
       "detailChecked": "2026-12-29",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "linkExtractionSchema": 2
     },
     {
       "id": "12g-62057",
@@ -9786,7 +9941,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Spezi Haus",
@@ -9801,19 +9956,19 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=11",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "IN München",
       "prize": "Tickets",
-      "prizeValue": "ca. 90 €",
+      "prizeValue": "90 €",
       "twelveLinkAttempted": "2026-12-29T04:45:32.359660+01:00",
       "directUrl": "https://www.in-muenchen.de/verlosungen/muffat-winterfest-am-5-1-27-im-muffatwerk.html",
       "directLinkSchema": 2,
-      "linkExtractionSchema": 2,
       "detailSchema": 9,
       "detailChecked": "2026-12-29",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "linkExtractionSchema": 2
     },
     {
       "id": "12g-70584",
@@ -9823,7 +9978,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Freundin",
@@ -9838,7 +9993,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "MySwitzerland",
@@ -9853,19 +10008,19 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "ALDI Nord",
       "prize": "Lautsprecher",
-      "prizeValue": "ca. 4.040 €",
+      "prizeValue": "4.040 €",
       "twelveLinkAttempted": "2026-12-29T04:45:32.359660+01:00",
       "directUrl": "https://www.aldi-glueckskorb.de/",
       "directLinkSchema": 2,
-      "linkExtractionSchema": 2,
       "detailSchema": 9,
       "detailChecked": "2026-12-29",
-      "conditionsSchema": 2
+      "conditionsSchema": 2,
+      "linkExtractionSchema": 2
     },
     {
       "id": "12g-73093",
@@ -9875,12 +10030,19 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
-      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
       "metadataSchema": 1,
       "organizer": "Queer.de",
       "prize": "Theaterkarten",
-      "prizeValue": "162 €"
+      "prizeValue": "ca. 162 €",
+      "twelveLinkAttempted": "2026-12-29T13:45:24.866214+01:00",
+      "directUrl": "https://www.queer.de/rubrik.php?rubrik=gewinn&alt=ja",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "detailSchema": 9,
+      "detailChecked": "2026-12-29",
+      "conditionsSchema": 2
     },
     {
       "id": "12g-65705",
@@ -9890,7 +10052,7 @@
       "daily": false,
       "instagram": false,
       "needsReview": true,
-      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
       "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
       "metadataSchema": 1,
       "organizer": "Toppen af Danmark",
@@ -9941,6 +10103,200 @@
       "organizer": "Eltern",
       "prize": "Reise",
       "prizeValue": "1.300 €"
+    },
+    {
+      "id": "12g-73188",
+      "title": "Thomann-Gewinnspiel: VIP-Reise zum Montreux Jazz Festival 2027",
+      "url": "https://www.12gewinn.de/gewinnspiel/73188-thomann-gewinnspiel-vip-reise-zum-montreux-jazz-festival-2027",
+      "end": "2027-01-04",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=7",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "metadataSchema": 1,
+      "organizer": "Thomann",
+      "prize": "Reise",
+      "prizeValue": "2.000 €"
+    },
+    {
+      "id": "12g-73205",
+      "title": "Gewinnspiel: Hallo München verlost Tickets für FC Bayern gegen Leverkusen",
+      "url": "https://www.12gewinn.de/gewinnspiel/73205-gewinnspiel-hallo-munchen-verlost-tickets-fur-fc-bayern-gegen-leverkusen",
+      "end": "2027-01-07",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=8",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "metadataSchema": 1,
+      "organizer": "Hallo München",
+      "prize": "Tickets",
+      "prizeValue": "320 €"
+    },
+    {
+      "id": "12g-73178",
+      "title": "Blick Gewinnspiel: Tickets für Die Fantastischen Vier in Zürich",
+      "url": "https://www.12gewinn.de/gewinnspiel/73178-blick-gewinnspiel-tickets-fur-die-fantastischen-vier-in-zurich",
+      "end": "2027-01-03",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=9",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "metadataSchema": 1,
+      "organizer": "Blick",
+      "prize": "Konzerttickets",
+      "prizeValue": "1.100 €"
+    },
+    {
+      "id": "12g-73198",
+      "title": "RADIO BOB! verlost Konzerttickets bei Himmel oder Hölle 2027",
+      "url": "https://www.12gewinn.de/gewinnspiel/73198-radio-bob-verlost-konzerttickets-bei-himmel-oder-holle-2027",
+      "end": "2027-02-05",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "metadataSchema": 1,
+      "organizer": "RADIO BOB",
+      "prize": "Konzerttickets",
+      "prizeValue": "1.380 €"
+    },
+    {
+      "id": "12g-73209",
+      "title": "Clever reisen! verlost fünf Reisepakete für Duisburg",
+      "url": "https://www.12gewinn.de/gewinnspiel/73209-clever-reisen-verlost-funf-reisepakete-fur-duisburg",
+      "end": "2027-03-15",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "metadataSchema": 1,
+      "organizer": "Markt Control Multimedia",
+      "prize": "Reise",
+      "prizeValue": "1.250 €"
+    },
+    {
+      "id": "12g-73189",
+      "title": "Familyflair Silvestergewinnspiel: Familienurlaub im Sonnenlandpark gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/73189-familyflair-silvestergewinnspiel-familienurlaub-im-sonnenlandpark-gewinnen",
+      "end": "2026-12-31",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=12",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "metadataSchema": 1,
+      "organizer": "Familyflair",
+      "prize": "Reise",
+      "prizeValue": "380 €",
+      "twelveLinkAttempted": "2026-12-29T13:45:24.866214+01:00",
+      "directUrl": "https://familyflair.de/artikel/silvestergewinnspiel-sonnenlandpark.html",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "detailSchema": 9,
+      "detailChecked": "2026-12-29",
+      "conditionsSchema": 2
+    },
+    {
+      "id": "12g-73197",
+      "title": "FUNKE FUN verlost Kinofreikarten für den Film Verdächtig nette Nachbarn",
+      "url": "https://www.12gewinn.de/gewinnspiel/73197-funke-fun-verlost-kinofreikarten-fur-den-film-verdachtig-nette-nachbarn",
+      "end": "2027-01-18",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "metadataSchema": 1,
+      "organizer": "FUNKE FUN",
+      "prize": "Kinofreikarten",
+      "prizeValue": "200 €"
+    },
+    {
+      "id": "12g-43663",
+      "title": "Rock Antenne Hamburg Gewinnspiel: ONE VISION OF QUEEN Ticket",
+      "url": "https://www.12gewinn.de/gewinnspiel/43663-rock-antenne-hamburg-gewinnspiel-one-vision-of-queen-ticket",
+      "end": "2026-12-30",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "metadataSchema": 1,
+      "organizer": "Rock Antenne Hamburg",
+      "prize": "Ticket",
+      "prizeValue": "60 €",
+      "twelveLinkAttempted": "2026-12-29T13:45:24.866214+01:00",
+      "directUrl": "https://www.rockantenne.hamburg/mitrocken/aktionen/schmidtwoch",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "detailSchema": 9,
+      "detailChecked": "2026-12-29",
+      "conditionsSchema": 2
+    },
+    {
+      "id": "12g-72355",
+      "title": "Robinson Club Gewinnspiel: THALGO Pflegesets gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/72355-robinson-club-gewinnspiel-thalgo-pflegesets-gewinnen",
+      "end": "2027-01-31",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "metadataSchema": 1,
+      "organizer": "Robinson Club",
+      "prize": "Pflegeset",
+      "prizeValue": "1.465 €"
+    },
+    {
+      "id": "12g-73143",
+      "title": "Blick verlost Tickets für Divertimento «Bucket List»",
+      "url": "https://www.12gewinn.de/gewinnspiel/73143-blick-verlost-tickets-fur-divertimento-bucket-list",
+      "end": "2027-01-03",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=13",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "metadataSchema": 1,
+      "organizer": "Blick",
+      "prize": "Tickets",
+      "prizeValue": "3.600 €"
+    },
+    {
+      "id": "12g-72604",
+      "title": "TV Movie Gewinnspiel: Sennheiser MOMENTUM True Wireless 5 Kopfhörer gewinnen",
+      "url": "https://www.12gewinn.de/gewinnspiel/72604-tv-movie-gewinnspiel-sennheiser-momentum-true-wireless-5-kopfhorer-gewinnen",
+      "end": "2027-01-13",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "metadataSchema": 1,
+      "organizer": "TV Movie",
+      "prize": "Kopfhörer",
+      "prizeValue": "299 €"
+    },
+    {
+      "id": "12g-73165",
+      "title": "Plattform J Gewinnspiel: Tickets für die Lauberhornabfahrt in Wengen",
+      "url": "https://www.12gewinn.de/gewinnspiel/73165-plattform-j-gewinnspiel-tickets-fur-die-lauberhornabfahrt-in-wengen",
+      "end": "2027-01-03",
+      "daily": false,
+      "instagram": false,
+      "needsReview": true,
+      "source": "https://www.12gewinn.de/gewinnspiele?seite=14",
+      "review": "Wohnsitz und Teilnahmebedingungen noch prüfen",
+      "metadataSchema": 1,
+      "organizer": "Plattform J",
+      "prize": "Tickets",
+      "prizeValue": "1.360 €"
     },
     {
       "id": "gsv-8b09f59e319fc193d441",
@@ -15918,11 +16274,11 @@
         "deadline": "",
         "facts": {}
       },
-      "participationSchema": 1,
-      "emailSchema": 1,
       "originalChecked": "2026-12-29",
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt",
       "originalVerified": false,
-      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
+      "participationSchema": 1,
+      "emailSchema": 1
     },
     {
       "id": "gsc-6626",
@@ -16032,11 +16388,11 @@
           }
         }
       },
-      "participationSchema": 1,
-      "emailSchema": 1,
       "originalChecked": "2026-12-29",
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt",
       "originalVerified": false,
-      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
+      "participationSchema": 1,
+      "emailSchema": 1
     },
     {
       "id": "gsc-7049",
@@ -16400,12 +16756,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.hamburg-magazin.de/artikel/der-vielseitige-hamburger-kuenstler-bernd-muss",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7138",
@@ -16417,12 +16773,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.hamburg-magazin.de/artikel/dein-baby-tagebuch-vom-startup-dear-noah-aus-hamburg",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-4898",
@@ -16434,12 +16790,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://prinz.de/gewinnspiel/the-sound-of-james-bond-berlin-2027-tickets-gewinnen/",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-5968",
@@ -16451,12 +16807,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.hitchecker.de/tv-film/neuigkeiten/maxton-hall-start-der-finalen-staffel.html",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-5970",
@@ -16468,12 +16824,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.hitchecker.de/tv-film/neuigkeiten/only-murders-in-london-neu-bei-disneyplus.html",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-6110",
@@ -16485,12 +16841,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.autozeitung.de/gewinnspiele/weihnachtsstimmung-liegt-in-der-luft",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-6140",
@@ -16502,12 +16858,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.funke.fun/gewinnspiele/myself/detail-22",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-6141",
@@ -16519,12 +16875,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.funke.fun/gewinnspiele/myself/detail-23",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-6143",
@@ -16536,14 +16892,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.freundin.de/lifestyle/gewinnspiele/weihnachtsgenuss-mit-mionetto-gewinnen",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
-      "linkChecked": "2026-12-29",
       "answerChecked": "2026-12-29",
-      "participationSchema": 1,
-      "emailSchema": 1,
+      "linkChecked": "2026-12-29",
+      "conditionsSchema": 2,
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.freundin.de/lifestyle/gewinnspiele/weihnachtsgenuss-mit-mionetto-gewinnen",
@@ -16553,8 +16907,10 @@
         "facts": {}
       },
       "originalChecked": "2026-12-29",
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt",
       "originalVerified": false,
-      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
+      "participationSchema": 1,
+      "emailSchema": 1
     },
     {
       "id": "gsc-6144",
@@ -16566,14 +16922,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.freundin.de/lifestyle/gewinnspiele/2x-1-tempurr-duo-decke-im-wert-von-max-549-eur",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
-      "linkChecked": "2026-12-29",
       "answerChecked": "2026-12-29",
-      "participationSchema": 1,
-      "emailSchema": 1,
+      "linkChecked": "2026-12-29",
+      "conditionsSchema": 2,
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.freundin.de/lifestyle/gewinnspiele/2x-1-tempurr-duo-decke-im-wert-von-max-549-eur",
@@ -16583,8 +16937,10 @@
         "facts": {}
       },
       "originalChecked": "2026-12-29",
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt",
       "originalVerified": false,
-      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
+      "participationSchema": 1,
+      "emailSchema": 1
     },
     {
       "id": "gsc-6622",
@@ -16596,14 +16952,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.freundin.de/lifestyle/gewinnspiele/magische-weihnachten-mit-harry-potter-revell",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
-      "linkChecked": "2026-12-29",
       "answerChecked": "2026-12-29",
-      "participationSchema": 1,
-      "emailSchema": 1,
+      "linkChecked": "2026-12-29",
+      "conditionsSchema": 2,
       "qualityFacts": {
         "schema": 1,
         "source": "https://www.freundin.de/lifestyle/gewinnspiele/magische-weihnachten-mit-harry-potter-revell",
@@ -16613,8 +16967,10 @@
         "facts": {}
       },
       "originalChecked": "2026-12-29",
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt",
       "originalVerified": false,
-      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
+      "participationSchema": 1,
+      "emailSchema": 1
     },
     {
       "id": "gsc-7042",
@@ -16626,12 +16982,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.lecker.de/gewinnspiele/weihnachtsstimmung-liegt-in-der-luft",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7124",
@@ -16643,12 +16999,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.tvmovie.de/gewinnspiele/weihnachtsstimmung-liegt-in-der-luft",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7287",
@@ -16660,12 +17016,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.cosmopolitan.de/gewinnspiele/weihnachtsstimmung-liegt-in-der-luft",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7303",
@@ -16677,12 +17033,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.astrowoche.de/gewinnspiele/weihnachtsstimmung-liegt-in-der-luft",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7378",
@@ -16694,12 +17050,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.essen-und-trinken.de/gewinnspiele/mit-dem-winzerverein-hagnau-gewinnen-14123270.html",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7445",
@@ -16711,12 +17067,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.funke.fun/gewinnspiele/4p/detail-3",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7453",
@@ -16728,12 +17084,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.funke.fun/gewinnspiele/eatclub/detail-8",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7459",
@@ -16745,12 +17101,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.funke.fun/gewinnspiele/hoerzu/detail-4",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7465",
@@ -16762,12 +17118,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.funke.fun/gewinnspiele/landidee/detail-3",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7474",
@@ -16779,12 +17135,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.funke.fun/gewinnspiele/tvdirekt/detail-3",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-6874",
@@ -16796,12 +17152,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.europapark.de/en/overnight/info/take-part-competition-after-europa-park-hotel-survey",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7137",
@@ -16813,12 +17169,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.hamburg-magazin.de/artikel/sweet-beat-fruchtgummis-fuer-kinder-selber-machen",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-5965",
@@ -16830,12 +17186,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.hitchecker.de/tv-film/neuigkeiten/der-zuerich-krimi-zwei-neue-filme-zum-zehnjaehrigen.html",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-6108",
@@ -16847,12 +17203,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.autozeitung.de/gewinnspiele/gewinne-italienische-molinari-kaffees-mit-zubehor",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-6126",
@@ -16864,12 +17220,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.lecker.de/gewinnspiele/gewinne-italienische-molinari-kaffees-mit-zubehor",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-6433",
@@ -16881,12 +17237,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://logistik-heute.de/jahres-gewinnspiel.html",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-6805",
@@ -16898,12 +17254,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.hitchecker.de/tv-film/neuigkeiten/drei-maenner-fuer-vilma-gewinnspiel-zum-heimkinostart.html",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7046",
@@ -16915,12 +17271,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.tvmovie.de/gewinnspiele/gewinne-italienische-molinari-kaffees-mit-zubehor",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7286",
@@ -16932,12 +17288,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.cosmopolitan.de/gewinnspiele/gewinne-italienische-molinari-kaffees-mit-zubehor",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-7302",
@@ -16949,12 +17305,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.astrowoche.de/gewinnspiele/gewinne-italienische-molinari-kaffees-mit-zubehor",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-5862",
@@ -16966,12 +17322,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://mucke-und-mehr.de/film/film-stories/paw-patrol-der-dino-film-2026/",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-6107",
@@ -16983,12 +17339,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.autozeitung.de/gewinnspiele/mehr-zeit-fur-weihnachten-dank-meaco-airdryer",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-6131",
@@ -17000,12 +17356,12 @@
       "instagram": false,
       "needsReview": true,
       "review": "Teilnahmebedingungen nicht vollständig bestätigt",
-      "conditionsSchema": 2,
       "directUrl": "https://www.lecker.de/gewinnspiele/mehr-zeit-fur-weihnachten-dank-meaco-airdryer",
       "directLinkSchema": 2,
       "linkExtractionSchema": 2,
+      "answerChecked": "2026-12-29",
       "linkChecked": "2026-12-29",
-      "answerChecked": "2026-12-29"
+      "conditionsSchema": 2
     },
     {
       "id": "gsc-6265",
@@ -17016,7 +17372,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.armbanduhren-online.de/gewinnspiel-jacob-jensen-aekvator-1006/",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-6442",
@@ -17027,7 +17389,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.hitchecker.de/tv-film/neuigkeiten/neu-bei-paramount-plus-wer-zum-teufel-ist-hamish.html",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-7047",
@@ -17038,7 +17406,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.tvmovie.de/gewinnspiele/mehr-zeit-fur-weihnachten-dank-meaco-airdryer",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-7285",
@@ -17049,7 +17423,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.cosmopolitan.de/gewinnspiele/mehr-zeit-fur-weihnachten-dank-meaco-airdryer",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-7301",
@@ -17060,7 +17440,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.astrowoche.de/gewinnspiele/mehr-zeit-fur-weihnachten-dank-meaco-airdryer",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-6106",
@@ -17071,7 +17457,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.autozeitung.de/gewinnspiele/gewinne-die-sandisk-creator-phone-ssd-mit-1-tb",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-6130",
@@ -17082,7 +17474,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.lecker.de/gewinnspiele/Gewinne-die-SANDISK-Creator-Phone-SSD-mit-1-TB",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-6142",
@@ -17093,7 +17491,26 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.freundin.de/lifestyle/gewinnspiele/gewinnen-anti-aging-bundle-von-therabody",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29",
+      "participationSchema": 1,
+      "emailSchema": 1,
+      "qualityFacts": {
+        "schema": 1,
+        "source": "https://www.freundin.de/lifestyle/gewinnspiele/gewinnen-anti-aging-bundle-von-therabody",
+        "checkedAt": "2026-12-29T13:45:24.866214+01:00",
+        "method": "unknown",
+        "deadline": "2027-01-21",
+        "facts": {}
+      },
+      "originalChecked": "2026-12-29",
+      "originalVerified": false,
+      "originalReview": "Originalseite geprüft; konkrete Online-Teilnahme nicht erkannt"
     },
     {
       "id": "gsc-6362",
@@ -17104,7 +17521,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.hitchecker.de/tv-film/neuigkeiten/immer-wieder-weihnachten-freitagsfilm-im-ersten.html",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-6422",
@@ -17115,7 +17538,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.hitchecker.de/tv-film/neuigkeiten/die-chefin-start-der-siebzehnten-staffel-im-zdf.html",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-6938",
@@ -17126,7 +17555,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.in-muenchen.de/verlosungen/dave-hause-the-mermaid-am-28-1-27-im-technikum.html",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-7044",
@@ -17137,7 +17572,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.tvmovie.de/gewinnspiele/Gewinne-die-SANDISK-Creator-Phone-SSD-mit-1-TB",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-7284",
@@ -17148,7 +17589,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.cosmopolitan.de/gewinnspiele/Gewinne-die-SANDISK-Creator-Phone-SSD-mit-1-TB",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-7300",
@@ -17159,7 +17606,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.astrowoche.de/gewinnspiele/Gewinne-die-SANDISK-Creator-Phone-SSD-mit-1-TB",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-6105",
@@ -17170,7 +17623,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.autozeitung.de/gewinnspiele/ferrero-bringt-festliche-freude-auf-den-tisch",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-6129",
@@ -17181,7 +17640,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.lecker.de/gewinnspiele/ferrero-bringt-festliche-freude-auf-den-tisch",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-6304",
@@ -17192,7 +17657,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.hitchecker.de/tv-film/neuigkeiten/eisgrab-das-haus-am-gletscher-tv-thriller-im-ersten.html",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-6333",
@@ -17203,7 +17674,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.hitchecker.de/tv-film/neuigkeiten/this-city-is-ours-staffel-2-bei-sky-und-wow.html",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-6426",
@@ -17214,7 +17691,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.arte.tv/de/profile/events/01a1d595-71fa-7af8-84d9-c4ca24acfbd5",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-6441",
@@ -17225,7 +17708,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.hitchecker.de/tv-film/neuigkeiten/heilung-tatort-aus-dortmund.html",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-6447",
@@ -17236,7 +17725,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.arte.tv/de/profile/events/01a21c9b-cd51-7d66-97ad-8aeaadb8e5d1",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-6532",
@@ -17247,7 +17742,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.hitchecker.de/tv-film/neuigkeiten/soko-potsdam-start-der-neunten-staffel.html",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-7045",
@@ -17258,7 +17759,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.tvmovie.de/gewinnspiele/ferrero-bringt-festliche-freude-auf-den-tisch",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-7283",
@@ -17269,7 +17776,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.cosmopolitan.de/gewinnspiele/ferrero-bringt-festliche-freude-auf-den-tisch",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-7299",
@@ -17280,7 +17793,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.astrowoche.de/gewinnspiele/ferrero-bringt-festliche-freude-auf-den-tisch",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-6128",
@@ -17291,7 +17810,13 @@
       "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
       "instagram": false,
       "needsReview": true,
-      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.lecker.de/gewinnspiele/auf-eine-eine-schone-zeit",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
     },
     {
       "id": "gsc-6371",
@@ -19230,6 +19755,205 @@
       "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
     },
     {
+      "id": "gsc-6552",
+      "title": "Playmate-des-Jahres-Wahl 2027: Preise im Gesamtwert von über 40.000 Euro (eFoil, Uhr, Beamer u. a.) (Playboy)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/playmate-wahl-2027-preise-ueber-40-000-6552/",
+      "end": "2027-03-10",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen",
+      "dailyAttempt": ""
+    },
+    {
+      "id": "gsc-4897",
+      "title": "2×2 Tickets „The Sound of Hans Zimmer & John Williams“ Philharmonie Berlin (31.03./01.04.2027)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/sound-of-hans-zimmer-john-williams-berlin-2-2-4897/",
+      "end": "2027-03-15",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-6630",
+      "title": "2×2 Tickets DIE CLEMENTA „Avocado sucht Persönlichkeit“, Tourstopp nach Wahl (PRINZ)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/die-clementa-tickets-6630/",
+      "end": "2027-03-22",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-2795",
+      "title": "Winterpokal 2026/2027 powered by SHIMANO: Mitmachen und gewinnen",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/mitmachen-und-2795/",
+      "end": "2027-03-28",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": false,
+      "review": "Laut Quelle kostenlos und für Deutschland; Veranstalterbedingungen prüfen"
+    },
+    {
+      "id": "gsc-2093",
+      "title": "Aperol Ice Cubes Gewinnspiel",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/aperol-spritz-glaeserset-600x-2093/",
+      "end": "2027-03-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-3604",
+      "title": "1 von 600 Campari 4er-Gläsersets (Garantie: Cocktail-Guide)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/600-campari-4er-glaesersets-3604/",
+      "end": "2027-03-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-3605",
+      "title": "1 von 600 Crodino 4er-Gläsersets + Rezeptkarte (Garantie: Cocktail-Guide)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/600-crodino-4er-glaesersets-rezeptkarte-3605/",
+      "end": "2027-03-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-5858",
+      "title": "CATAN x Juri Knorr: 20x CATAN-Deutschland-Fan-Trikot und 5x Meet & Play mit Juri Knorr",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/catan-juri-knorr-20-fan-trikots-meet-play-5858/",
+      "end": "2027-03-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-5946",
+      "title": "Toni Kaiser: 2x Skiurlaub in Tux-Finkenberg (2 Personen, 3 Nächte, Halbpension, Skipass)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/toni-kaiser-2x-skiurlaub-tux-finkenberg-5946/",
+      "end": "2027-03-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-6135",
+      "title": "2 Gutscheine über je 500 Euro für Bauernhofurlaub und 10 Prinzessin-Lillifee-Fanpakete",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/lillifee-500-euro-bauernhofurlaub-gutscheine-6135/",
+      "end": "2027-03-31",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-1953",
+      "title": "Astronomie-Buchpaket",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/astronomie-buchpaket-bei-kosmos-1953/",
+      "end": "2027-04-01",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-3267",
+      "title": "Tickets für die NHL Global Series 2027 (Monday Night Hockey)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/nhl-global-series-tickets-3267/",
+      "end": "2027-04-05",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-4896",
+      "title": "2×2 Tickets „Der Herr der Ringe: Die zwei Türme – In Concert“ Uber Arena Berlin (24.04.2027)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/herr-der-ringe-in-concert-berlin-2-2-4896/",
+      "end": "2027-04-05",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-6377",
+      "title": "6 Übernachtungen mit Halbpension für 2 im Ansitz Steinbock, Südtirol, inkl. 300 € Anreisepauschale (BUNTE)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/luxusurlaub-ansitz-steinbock-suedtirol-6377/",
+      "end": "2027-04-14",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-4895",
+      "title": "2×2 Tickets „EPIC – Legendäre Soundtracks“ Philharmonie Berlin (04.05.2027)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/epic-legendaere-soundtracks-berlin-2-2-4895/",
+      "end": "2027-04-19",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-5615",
+      "title": "Rundreisen.de: 15 Tage Sri Lanka für 2 inklusive Flug",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/sri-lanka-reise-fuer-2-mit-flug-5615/",
+      "end": "2027-04-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-6918",
+      "title": "15-tägige Rundreise Sri Lanka für 2 Personen inkl. Flug (Rundreisen.de)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/sri-lanka-rundreise-fuer-2-inkl-flug-6918/",
+      "end": "2027-04-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
+      "id": "gsc-3294",
+      "title": "Tribünenkarten für Fortuna Düsseldorf (Möbel Schaffrath)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/schaffrath-fortuna-tickets-3294/",
+      "end": "2027-05-19",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Kaufpflicht oder weitere Bedingungen noch prüfen"
+    },
+    {
       "id": "gsc-2397",
       "title": "hitchecker.de Verlosung: Reiseführer „Rio de Janeiro“ von Dumont",
       "url": "https://gewinnspielchecker.de/gewinnspiel/reisefuehrer-rio-de-janeiro-von-dumont-2397/",
@@ -19324,37 +20048,72 @@
       "linkExtractionSchema": 2,
       "answerChecked": "2026-12-28",
       "linkChecked": "2026-12-28"
+    },
+    {
+      "id": "gsc-5245",
+      "title": "6x2 Karten VfB Stuttgart gegen FC Augsburg am 09.01.2027 (VVS)",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/6x2-karten-fuer-vfb-stuttgart-gegen-augsburg-5245/",
+      "end": "2026-12-30",
+      "daily": false,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.vvs.de/gewinnspiel-portal/detail/vfb-stuttgart-gegen-fc-augsburg-am-0901",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29"
+    },
+    {
+      "id": "gsc-5668",
+      "title": "Beautyjunkies Weihnachtsgewinnspiel 2026: Türchen für Forum-Mitglieder",
+      "url": "https://gewinnspielchecker.de/gewinnspiel/beautyjunkies-adventskalender-5668/",
+      "end": "2026-12-30",
+      "daily": true,
+      "source": "https://gewinnspielchecker.de/kostenlose-gewinnspiele/",
+      "instagram": false,
+      "needsReview": true,
+      "review": "Teilnahmebedingungen nicht vollständig bestätigt",
+      "conditionsSchema": 2,
+      "directUrl": "https://www.beautyjunkies.de/weihnachtsgewinnspiel",
+      "directLinkSchema": 2,
+      "linkExtractionSchema": 2,
+      "linkChecked": "2026-12-29",
+      "answerChecked": "2026-12-29",
+      "dailyAttempt": "2026-12-29T13:45:24.866214+01:00"
     }
   ],
   "sourceStats": {
     "https://www.12gewinn.de/gewinnspiele-ohne-newsletter": {
-      "active": 23,
-      "review": 23,
-      "direct": 15,
+      "active": 19,
+      "review": 19,
+      "direct": 13,
       "redirect": 0,
       "answers": 0,
       "verified": 0
     },
     "https://www.12gewinn.de/gewinnspiele?seite=3": {
-      "active": 26,
-      "review": 25,
+      "active": 27,
+      "review": 26,
       "direct": 18,
       "redirect": 0,
       "answers": 0,
       "verified": 0
     },
     "https://www.12gewinn.de/gewinnspiele?seite=7": {
-      "active": 29,
-      "review": 29,
-      "direct": 17,
+      "active": 32,
+      "review": 32,
+      "direct": 21,
       "redirect": 0,
       "answers": 0,
       "verified": 0
     },
     "https://www.12gewinn.de/gewinnspiele?seite=9": {
-      "active": 26,
-      "review": 25,
-      "direct": 15,
+      "active": 28,
+      "review": 28,
+      "direct": 19,
       "redirect": 0,
       "answers": 0,
       "verified": 0
@@ -19362,31 +20121,23 @@
     "https://www.12gewinn.de/gewinnspiele?seite=4": {
       "active": 27,
       "review": 27,
-      "direct": 18,
+      "direct": 20,
       "redirect": 0,
       "answers": 0,
       "verified": 0
     },
     "https://www.12gewinn.de/gewinnspiele?seite=13": {
-      "active": 57,
-      "review": 54,
-      "direct": 35,
+      "active": 55,
+      "review": 51,
+      "direct": 32,
       "redirect": 0,
       "answers": 0,
       "verified": 0
     },
     "https://www.12gewinn.de/gewinnspiele?seite=14": {
-      "active": 95,
-      "review": 91,
-      "direct": 51,
-      "redirect": 0,
-      "answers": 0,
-      "verified": 0
-    },
-    "https://www.12gewinn.de/gewinnspiele?seite=5": {
-      "active": 25,
-      "review": 24,
-      "direct": 16,
+      "active": 109,
+      "review": 104,
+      "direct": 63,
       "redirect": 0,
       "answers": 0,
       "verified": 0
@@ -19415,13 +20166,13 @@
       "answers": 0,
       "verified": 0
     },
-    "https://www.12gewinn.de/gewinnspiele?seite=2": {
-      "active": 28,
-      "review": 26,
-      "direct": 19,
+    "https://www.12gewinn.de/gewinnspiele?seite=8": {
+      "active": 26,
+      "review": 25,
+      "direct": 17,
       "redirect": 0,
       "answers": 0,
-      "verified": 1
+      "verified": 0
     },
     "https://filiale.kaufland.de/": {
       "active": 1,
@@ -19431,9 +20182,9 @@
       "answers": 0,
       "verified": 0
     },
-    "https://www.12gewinn.de/gewinnspiele?seite=6": {
+    "https://www.12gewinn.de/gewinnspiele?seite=5": {
       "active": 27,
-      "review": 26,
+      "review": 27,
       "direct": 17,
       "redirect": 0,
       "answers": 0,
@@ -19447,34 +20198,42 @@
       "answers": 1,
       "verified": 0
     },
-    "https://www.12gewinn.de/gewinnspiele?seite=12": {
-      "active": 34,
-      "review": 32,
+    "https://www.12gewinn.de/gewinnspiele?seite=2": {
+      "active": 29,
+      "review": 27,
       "direct": 20,
       "redirect": 0,
       "answers": 0,
-      "verified": 0
+      "verified": 1
     },
-    "https://www.12gewinn.de/gewinnspiele?seite=8": {
-      "active": 29,
-      "review": 29,
-      "direct": 20,
+    "https://www.12gewinn.de/gewinnspiele?seite=12": {
+      "active": 32,
+      "review": 30,
+      "direct": 18,
       "redirect": 0,
       "answers": 0,
       "verified": 0
     },
     "https://www.12gewinn.de/gewinnspiele?seite=11": {
-      "active": 25,
+      "active": 26,
+      "review": 25,
+      "direct": 17,
+      "redirect": 0,
+      "answers": 0,
+      "verified": 0
+    },
+    "https://www.12gewinn.de/gewinnspiele?seite=6": {
+      "active": 24,
       "review": 22,
-      "direct": 12,
+      "direct": 16,
       "redirect": 0,
       "answers": 0,
       "verified": 0
     },
     "https://www.12gewinn.de/gewinnspiele?seite=10": {
-      "active": 25,
-      "review": 24,
-      "direct": 18,
+      "active": 26,
+      "review": 25,
+      "direct": 11,
       "redirect": 0,
       "answers": 0,
       "verified": 0
@@ -19512,9 +20271,9 @@
       "verified": 0
     },
     "https://gewinnspielchecker.de/kostenlose-gewinnspiele/": {
-      "active": 681,
-      "review": 626,
-      "direct": 208,
+      "active": 701,
+      "review": 645,
+      "direct": 236,
       "redirect": 0,
       "answers": 0,
       "verified": 0
@@ -19586,15 +20345,13 @@
       "checked": 0,
       "accepted": 0
     },
-    "https://radiofrankfurt.de/": {
+    "https://rewards.bing.com/": {
       "status": "completed",
-      "links": 2,
-      "checked": 2,
-      "accepted": 0,
-      "noDeadline": 1,
-      "noParticipation": 1
+      "links": 0,
+      "checked": 0,
+      "accepted": 0
     },
-    "https://reisemobil-international.de/": {
+    "https://sportfits.de/": {
       "status": "completed",
       "links": 0,
       "checked": 0,
@@ -19604,35 +20361,35 @@
   "health": {
     "https://gewinnspielchecker.de/kostenlose-gewinnspiele/": "ok",
     "https://gewinnspielchecker.de/gewinnspiele/": "ok",
-    "Tavily": "1 Kandidaten; 18 Originalseiten geprüft; 15 ohne eindeutige Frist/Teilnahme; 138 Suchversuche im Monat",
+    "Tavily": "1 Kandidaten; 18 Originalseiten geprüft; 13 ohne eindeutige Frist/Teilnahme; 141 Suchversuche im Monat",
     "qualityControl": "0 bestätigte abgelaufene Treffer entfernt; 5 ungeeignete Teilnahmeziele entfernt; Original-Links auf 404/410 geprüft",
-    "candidateSources": "302 mögliche Veranstalterdomains"
+    "candidateSources": "313 mögliche Veranstalterdomains"
   },
-  "lastVerification": "2026-12-29T04:45:32.359660+01:00",
-  "durationSeconds": 418.3,
-  "newCount": 17,
+  "lastVerification": "2026-12-29T13:45:24.866214+01:00",
+  "durationSeconds": 440.9,
+  "newCount": 32,
   "candidateSources": {
     "https://www.funke.fun": 48,
-    "https://www.hitchecker.de": 24,
-    "https://www.lecker.de": 12,
-    "https://www.astrowoche.de": 12,
-    "https://www.autozeitung.de": 11,
-    "https://www.tvmovie.de": 11,
-    "https://www.in-muenchen.de": 9,
-    "https://www.cosmopolitan.de": 8,
-    "https://www.freundin.de": 7,
+    "https://www.hitchecker.de": 31,
+    "https://www.lecker.de": 15,
+    "https://www.astrowoche.de": 15,
+    "https://www.autozeitung.de": 14,
+    "https://www.tvmovie.de": 14,
+    "https://www.cosmopolitan.de": 11,
+    "https://www.in-muenchen.de": 10,
+    "https://www.freundin.de": 8,
     "https://www.hamburg-magazin.de": 7,
+    "https://www.arte.tv": 6,
     "https://www.emp.de": 4,
     "https://finkbeiner.biz": 4,
+    "https://familyflair.de": 4,
     "https://www2.moritz.de": 4,
-    "https://www.arte.tv": 4,
     "https://www.hyundai.com": 3,
     "https://www.tour-magazin.de": 3,
     "https://rewards.bing.com": 3,
     "https://filiale.kaufland.de": 3,
     "https://eatsmarter.de": 3,
     "https://www.beyondpixels.de": 3,
-    "https://familyflair.de": 3,
     "https://www.tvspielfilm.de": 3,
     "https://gewinnspiele.klambt.services": 3,
     "https://www.onetz.de": 3,
@@ -19663,6 +20420,7 @@
     "https://www.1000thingsmagazine.com": 2,
     "https://sportfits.de": 2,
     "https://www.energy.de": 2,
+    "https://www.queer.de": 2,
     "https://ahoi-leipzig.de": 2,
     "https://genussmaenner.de": 2,
     "https://www.freiepresse.de": 2,
@@ -19710,75 +20468,74 @@
     "https://bergsteiger.de": 1,
     "https://link.madame.de": 1,
     "https://www.grazia-magazin.de": 1,
-    "https://www.autobild.de": 1,
-    "https://www.anova-schuhe.ch": 1
+    "https://www.autobild.de": 1
   },
   "sourcePerformance": {
     "https://www.fantasy.de/aktionen-events/aktuelle-programm-aktionen": {
-      "last": "2026-12-29T04:45:32.359660+01:00",
+      "last": "2026-12-29T13:45:24.866214+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "HTTPError"
     },
     "https://www.br.de/radio/bayern1/": {
-      "last": "2026-12-29T04:45:32.359660+01:00",
+      "last": "2026-12-29T13:45:24.866214+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.radioarabella.de/": {
-      "last": "2026-12-29T04:45:32.359660+01:00",
+      "last": "2026-12-29T13:45:24.866214+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.rockantenne.de/aktionen/": {
-      "last": "2026-12-29T04:45:32.359660+01:00",
+      "last": "2026-12-29T13:45:24.866214+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.fuersie.de/gewinnspiele": {
-      "last": "2026-12-29T04:45:32.359660+01:00",
+      "last": "2026-12-29T13:45:24.866214+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.essen-und-trinken.de/gewinnspiele": {
-      "last": "2026-12-29T04:45:32.359660+01:00",
+      "last": "2026-12-29T13:45:24.866214+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.freundin.de/lifestyle/gewinnspiele": {
-      "last": "2026-12-29T04:45:32.359660+01:00",
+      "last": "2026-12-29T13:45:24.866214+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 2,
       "status": "completed"
     },
     "https://buechermenschen.de/gewinnspiel/": {
-      "last": "2026-12-29T04:45:32.359660+01:00",
+      "last": "2026-12-29T13:45:24.866214+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.antenne.de/programm/aktionen/": {
-      "last": "2026-12-29T04:45:32.359660+01:00",
+      "last": "2026-12-29T13:45:24.866214+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
       "status": "completed"
     },
     "https://www.starradio.bayern/winzone/": {
-      "last": "2026-12-29T04:45:32.359660+01:00",
+      "last": "2026-12-29T13:45:24.866214+01:00",
       "new": 0,
       "emptyStreak": 20,
       "totalNew": 0,
@@ -20665,15 +21422,23 @@
       "emptyStreak": 1,
       "totalNew": 0,
       "status": "completed"
+    },
+    "https://rewards.bing.com/": {
+      "last": "2026-12-29T13:45:24.866214+01:00",
+      "new": 0,
+      "emptyStreak": 1,
+      "totalNew": 0,
+      "status": "completed"
+    },
+    "https://sportfits.de/": {
+      "last": "2026-12-29T13:45:24.866214+01:00",
+      "new": 0,
+      "emptyStreak": 1,
+      "totalNew": 0,
+      "status": "completed"
     }
   },
   "researchHistory": [
-    {
-      "updated": "2026-12-22T11:26:53.338590+01:00",
-      "total": 1399,
-      "newCount": 26,
-      "durationSeconds": 382.4
-    },
     {
       "updated": "2026-12-22T19:00:37.069915+01:00",
       "total": 1421,
@@ -20811,12 +21576,18 @@
       "total": 1222,
       "newCount": 17,
       "durationSeconds": 418.3
+    },
+    {
+      "updated": "2026-12-29T13:45:24.866214+01:00",
+      "total": 1253,
+      "newCount": 32,
+      "durationSeconds": 440.9
     }
   ],
   "nicheBudget": {
     "month": "2026-12",
-    "used": 138,
-    "slot": "2026-12-29-0"
+    "used": 141,
+    "slot": "2026-12-29-1"
   },
   "participationBlocks": {
     "https://www.12gewinn.de/gewinnspiel/68832-lingener-sterntaler-gewinnspiel-ein-jahr-mietwagen-im-seat-ibiza-gewinnen": {
@@ -20856,6 +21627,10 @@
       "until": "2027-01-04"
     },
     "https://gewinnspielchecker.de/gewinnspiel/nici-25-glubschis-pakete-6326/": {
+      "reason": "Teilnahmelink führt zu Teilnahmebedingungen oder Rechtstext",
+      "until": "2027-01-05"
+    },
+    "https://www.12gewinn.de/gewinnspiel/73089-canon-verlost-eos-r6-mark-iii-kamera-und-weitere-preise": {
       "reason": "Teilnahmelink führt zu Teilnahmebedingungen oder Rechtstext",
       "until": "2027-01-05"
     }
