@@ -1,0 +1,52 @@
+{
+  "updated": "2027-01-01T19:55:00+01:00",
+  "items": [
+    {
+      "id": "puzzle-vr-obb-so-2027-01-15",
+      "title": "VR Journal: Kreuzworträtsel – Tickets fürs Open Air am Königssee",
+      "organizer": "Volksbank Raiffeisenbank Oberbayern Südost",
+      "prize": "3 × 2 Tickets für einen Tag des Open Air am Königssee (11.–13. Juni 2027)",
+      "url": "https://atruvia.scene7.com/is/content/atruvia/VR_Journal_032026_webpdf#page=24",
+      "directUrl": "https://atruvia.scene7.com/is/content/atruvia/VR_Journal_032026_webpdf#page=24",
+      "end": "2027-01-15",
+      "daily": false,
+      "source": "WinRadar Rätselrecherche",
+      "puzzleKind": "Kreuzworträtsel",
+      "puzzleIssue": "2027-01-15",
+      "puzzleSolutionStatus": "solved",
+      "answer": "FREIHEIT",
+      "answerKind": "suggestion",
+      "answerSource": "https://atruvia.scene7.com/is/content/atruvia/VR_Journal_032026_webpdf#page=24",
+      "puzzleEvidence": "Ausgabe November 2026, Seite 24: Die acht markierten Felder ergeben F–R–E–I–H–E–I–T; bestätigt durch den Satz zur Altersvorsorge.",
+      "emailParticipation": {"to": "vr-journal@vrbank-obb-so.de", "subject": "", "source": "https://atruvia.scene7.com/is/content/atruvia/VR_Journal_032026_webpdf#page=24"},
+      "emailSchema": 1
+    },
+    {
+      "id": "puzzle-top-bodensee-2027-01-31",
+      "title": "top magazin BODENSEE: Kreuzworträtsel Winterausgabe",
+      "organizer": "top magazin BODENSEE",
+      "url": "https://www.top-magazin-bodensee.de/gewinnspiel/#winradar-2027-01-31",
+      "directUrl": "https://www.top-magazin-bodensee.de/gewinnspiel/",
+      "end": "2027-01-31",
+      "daily": false,
+      "source": "WinRadar Rätselrecherche",
+      "puzzleKind": "Kreuzworträtsel",
+      "puzzleIssue": "2027-01-31",
+      "puzzleSolutionStatus": "pending"
+    },
+    {
+      "id": "puzzle-kiba-2027-01-24",
+      "title": "Stiftung KiBa: Preisrätsel 4/2026",
+      "organizer": "Stiftung KiBa",
+      "prize": "Kurzurlaub im Kloster Loccum, Zeitschriftenabos und Überraschungspreise",
+      "url": "https://stiftung-kiba.de/raetsel.php#winradar-2027-01-24",
+      "directUrl": "https://stiftung-kiba.de/raetsel.php",
+      "end": "2027-01-24",
+      "daily": false,
+      "source": "WinRadar Rätselrecherche",
+      "puzzleKind": "Preisrätsel",
+      "puzzleIssue": "2027-01-24",
+      "puzzleSolutionStatus": "pending"
+    }
+  ]
+}
