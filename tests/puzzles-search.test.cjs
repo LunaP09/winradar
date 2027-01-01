@@ -33,3 +33,14 @@ test('search filters a cached list without rescoring each keypress',()=>{
  for(const q of ['t','ti','tic','tick','tickets']){ctx.query=q;assert.equal(vm.runInContext('search()',ctx),600)}
  assert.equal(scoreCalls,1200);assert.equal(filterCalls,1200);assert.equal(campaignCalls,1);
 });
+test('puzzle discovery includes pending crosswords but keeps them out of the regular list',()=>{
+ const fragment=source.slice(source.indexOf('function discoveryMatches('),source.indexOf('function sortHtml('));
+ vm.runInContext(fragment,context);
+ assert.equal(run("discoveryMatches(data.items[0],'puzzles')"),true);
+ assert.equal(run("discoveryMatches(data.items[1],'puzzles')"),true);
+ assert.equal(run("discoveryMatches({title:'Kreuzworträtsel – Hotel gewinnen'},'puzzles')"),true);
+ assert.equal(run("discoveryMatches({title:'Tickets gewinnen'},'puzzles')"),false);
+ assert.equal(run("discoveryMatches(data.items[1],'all')"),false);
+ assert.match(run('puzzlePendingHtml(data.items[1])'),/Noch keine Lösung/);
+ assert.match(run('puzzlePendingHtml(data.items[1])'),/Screenshot/);
+});
